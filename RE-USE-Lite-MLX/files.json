@@ -1,0 +1,64 @@
+{
+ "name": "RE-USE-Lite-MLX",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/RE-USE-Lite-MLX",
+ "revision": "7a1441b7b7e83b8464d40ebded02a7c88fe0bafe",
+ "license": "openmdw-1.1",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 3211,
+   "sha256": "a3d882953f026d3e2fdd57842d9c522c8320d4c0388af2278bcf4d438d255a2c",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 1649,
+   "sha256": "6097a344b56e7a065aff7f2580c6cc7c909ff7b13dcb02927db8333ecc4636f5",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 7202,
+   "sha256": "b91503c9b0757b72059ba9e5db226689ce6f3232be17cb3c7f7421547ee93bfc",
+   "in": "git"
+  },
+  {
+   "path": "config.json",
+   "size": 1011,
+   "sha256": "61a9bca5809043ceb1c72702f35e26d51817231a08b172edd1d22f784957b809",
+   "in": "git"
+  },
+  {
+   "path": "eval/gate.json",
+   "size": 3391,
+   "sha256": "b66c9d369c9da32adc8b73648360cd3e223611608c86482033f9e2b52dc4881d",
+   "in": "git"
+  },
+  {
+   "path": "eval/report.json",
+   "size": 2388,
+   "sha256": "6b4b157554e513456475f16b61ef3d2a43f07624457cddac04e8ce7ab1de09f4",
+   "in": "git"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 9560754,
+   "sha256": "86c63fc9e7ca92c0899d6ba5c38fea6df141227322692f4f4be1e4dd6c24022d",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model.safetensors",
+     "size": 9560754,
+     "sha256": "86c63fc9e7ca92c0899d6ba5c38fea6df141227322692f4f4be1e4dd6c24022d"
+    }
+   ]
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 20961,
+   "sha256": "37f49e9c4c24ed73f0cfb56dd8a0897070b170b3f76c1bec8f290ec77fb3f507",
+   "in": "git"
+  }
+ ]
+}
