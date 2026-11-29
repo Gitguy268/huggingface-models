@@ -1,0 +1,40 @@
+{
+ "name": "Qwen3.5-2B-Mermaid-LoRA-GGUF",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/Qwen3.5-2B-Mermaid-LoRA-GGUF",
+ "revision": "864b7d541259f2fd70cedaa366aefa454353c594",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 11544,
+   "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "in": "git"
+  },
+  {
+   "path": "Qwen3.5-2B-Mermaid-LoRA-F16.gguf",
+   "size": 16844896,
+   "sha256": "1c81a9df08feb4772fa491b0027359fae56ef26d674c5b6b3ece4e2ca0d79a38",
+   "in": "release",
+   "assets": [
+    {
+     "name": "Qwen3.5-2B-Mermaid-LoRA-F16.gguf",
+     "size": 16844896,
+     "sha256": "1c81a9df08feb4772fa491b0027359fae56ef26d674c5b6b3ece4e2ca0d79a38"
+    }
+   ]
+  },
+  {
+   "path": "README.md",
+   "size": 2542,
+   "sha256": "3fa633ed932aedcd1515ec86932486bc8e985a1c23632cde345c16edd3feadeb",
+   "in": "git"
+  },
+  {
+   "path": "mlx_lora_to_peft.py",
+   "size": 2387,
+   "sha256": "3eea42990dc6bb5059f07c61547f22f79f50a6473f995899c3008a3f3d5247b4",
+   "in": "git"
+  }
+ ]
+}
