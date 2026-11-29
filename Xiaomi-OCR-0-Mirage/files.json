@@ -1,0 +1,88 @@
+{
+ "name": "Xiaomi-OCR-0-Mirage",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-Mirage",
+ "revision": "b8cca5412d8e1359cefe8e635898aeef05bec88a",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "GUIDE.md",
+   "size": 9956,
+   "sha256": "6e67db5867cce64f760a04fd15111047de948da840bd1860cd6ccf68cc49d74e",
+   "in": "git"
+  },
+  {
+   "path": "LICENSE",
+   "size": 10173,
+   "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 1328,
+   "sha256": "6f5d236a73a33144dad4ac61c474a9d4948e0c26133166a0ff3fdf69c4cb5aaa",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 6604,
+   "sha256": "0e20b356370259fda2d4989d9f70d9c27ce5a44f20beb4473c081132a2995d3e",
+   "in": "git"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 7755,
+   "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+   "in": "git"
+  },
+  {
+   "path": "config.json",
+   "size": 2747,
+   "sha256": "2eb95982069a24336fe66b3a0869ea5a711aba7566787d4a599654907ecc070c",
+   "in": "git"
+  },
+  {
+   "path": "mirage_ocr.py",
+   "size": 9185,
+   "sha256": "01286af643813f9c654f679a5d5555edda1ace467a939562105b377206cf24eb",
+   "in": "git"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 1746937856,
+   "sha256": "d4551e9f6127ac9e35cff7b4f7a72a90410e03e6c8676a36f0e2b7eaeb5d5348",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model.safetensors",
+     "size": 1746937856,
+     "sha256": "d4551e9f6127ac9e35cff7b4f7a72a90410e03e6c8676a36f0e2b7eaeb5d5348"
+    }
+   ]
+  },
+  {
+   "path": "processor_config.json",
+   "size": 1191,
+   "sha256": "d89ef49ce9cd37fbf510158e13c1ef063d9286411c1ec9049932dbe0487143b1",
+   "in": "git"
+  },
+  {
+   "path": "requirements.txt",
+   "size": 829,
+   "sha256": "9360a9d45a4a25dd0b70c6068a7a153c95faf374b44b7d03e06d1e943fcb46fe",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 19989325,
+   "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 1165,
+   "sha256": "792fa3f0cb88b111e54ef3134c873531008c4df471d108da17903426e308aa7b",
+   "in": "git"
+  }
+ ]
+}
