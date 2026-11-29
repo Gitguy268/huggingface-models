@@ -1,0 +1,126 @@
+{
+ "name": "Fleet-Clean-0.36B",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/Fleet-Clean-0.36B",
+ "revision": "e7e5ec3147aff52ffb884d226e1d7ff387ba6786",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 765,
+   "sha256": "32371c887a6c162bfe1549c777a8fdc3787f59d42e59e66b6a4b06b90b5df068",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 7534,
+   "sha256": "2b182836d8b5fff3142eadfc99fc04b32957838cfd4c7098572c5b5560e68027",
+   "in": "git"
+  },
+  {
+   "path": "fleet_clean.py",
+   "size": 5007,
+   "sha256": "8ab6c17ea8fc61a14872221ad8c342cd76916a4a5e3ca6516dab187c3530410a",
+   "in": "git"
+  },
+  {
+   "path": "fleet_clean_words.py",
+   "size": 4413,
+   "sha256": "c2af4e043d5ee38586cdd568508fde64d580eaf7ecc798686e38d39bfd5fdd8d",
+   "in": "git"
+  },
+  {
+   "path": "requirements.txt",
+   "size": 49,
+   "sha256": "534802075d8c4d08b62ca6bb21f364f90573f04bddb70b7ceda241ebc718f368",
+   "in": "git"
+  },
+  {
+   "path": "results/calibrate.json",
+   "size": 3123,
+   "sha256": "b5edca279c2d2a8d445faaa38790da8a7af1b1f02650fd4f77da268b00c9147b",
+   "in": "git"
+  },
+  {
+   "path": "results/eval.json",
+   "size": 9500,
+   "sha256": "035e6c80ef0866bb77885569e2b86f685cbca5209bdd6d074d54fda67b4646ee",
+   "in": "git"
+  },
+  {
+   "path": "results/train.json",
+   "size": 2200,
+   "sha256": "7dd2abd3391b838b65805b6facd2785dcb3811186acd840fe4e73196bb60a60b",
+   "in": "git"
+  },
+  {
+   "path": "tagger/config.json",
+   "size": 1933,
+   "sha256": "c1110e00bdce149ca843a115f603f156b7d8217c97947f10b2112f295b02c1bf",
+   "in": "git"
+  },
+  {
+   "path": "tagger/head.safetensors",
+   "size": 30896,
+   "sha256": "24a473e01162ce9a2ad0586983d8d9b6c6cd6611e62a6a169b7400667cecb8b9",
+   "in": "release",
+   "assets": [
+    {
+     "name": "tagger__head.safetensors",
+     "size": 30896,
+     "sha256": "24a473e01162ce9a2ad0586983d8d9b6c6cd6611e62a6a169b7400667cecb8b9"
+    }
+   ]
+  },
+  {
+   "path": "tagger/labels.json",
+   "size": 994,
+   "sha256": "a3176f5336289c9627be3b4c7ba58bd809a08c21cacc0f806428661a3fcbc16f",
+   "in": "git"
+  },
+  {
+   "path": "tagger/model.safetensors",
+   "size": 1227771776,
+   "sha256": "627aced6cf34dbff1c35abc80d5119d6777db612f31d4456070efdd8c985891c",
+   "in": "release",
+   "assets": [
+    {
+     "name": "tagger__model.safetensors",
+     "size": 1227771776,
+     "sha256": "627aced6cf34dbff1c35abc80d5119d6777db612f31d4456070efdd8c985891c"
+    }
+   ]
+  },
+  {
+   "path": "tagger/tokenizer.json",
+   "size": 34363286,
+   "sha256": "f34b44a6dc8a0eef651bfa10e8325057530152606a69d9c3b6ae02efb1558f0a",
+   "in": "git"
+  },
+  {
+   "path": "tagger/tokenizer_config.json",
+   "size": 573,
+   "sha256": "02055b886266b1a475bc324da83e273fe96e4974002f9d970f26e94aa73e5885",
+   "in": "git"
+  },
+  {
+   "path": "whistle.cact",
+   "size": 30009274,
+   "sha256": "5379f387fed44c6093a627d124a67dc0a5dc40a1e2bc41f270d041e5b6662898",
+   "in": "release",
+   "assets": [
+    {
+     "name": "whistle.cact",
+     "size": 30009274,
+     "sha256": "5379f387fed44c6093a627d124a67dc0a5dc40a1e2bc41f270d041e5b6662898"
+    }
+   ]
+  }
+ ]
+}

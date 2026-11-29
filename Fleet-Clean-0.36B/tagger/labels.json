@@ -1,0 +1,36 @@
+{
+ "delete": [
+  "keep",
+  "delete"
+ ],
+ "punct": [
+  "",
+  ",",
+  ".",
+  "?",
+  "!"
+ ],
+ "case": [
+  "keep",
+  "upper_first",
+  "lower_first"
+ ],
+ "layout": "logits[0:2] delete, [2:7] punct, [7:10] case",
+ "label_token": "first sub-token of each whitespace-separated word",
+ "step": 528,
+ "validation": {
+  "delete_f1": 0.928709055876686,
+  "delete_precision": 0.9168478260869565,
+  "delete_recall": 0.9408812046848857,
+  "false_delete_rate": 0.004597355769230769,
+  "punct_macro_f1": 0.7164910954761785,
+  "case_acc": 0.988927960395813,
+  "score": 0.8780427039162259,
+  "step": 528
+ },
+ "base": "convaiinnovations/laya-multilingual encoder",
+ "delete_threshold": 0.5,
+ "delete_threshold_rule": "smallest of 0.5..0.95 with <= 0.5% of fluent validation words deleted in every language",
+ "punct_mode": "boundary",
+ "punct_mode_rule": "chosen on DisfluencySpeech validation (scripts/punct_modes.py): full re-punctuation scored below Fleet-2's own marks there; 'full' is available as an option"
+}

@@ -1,0 +1,4 @@
+cactus-compute
+torch
+transformers>=5
+safetensors
