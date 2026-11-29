@@ -1,0 +1,46 @@
+{
+ "name": "Xiaomi-OCR-0-CORD-LoRA-GGUF",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-CORD-LoRA-GGUF",
+ "revision": "666037af4f88173ab518622912268f7e81815c55",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 11544,
+   "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 592,
+   "sha256": "62b30b743522b2c0894f56847b68d9e837ad676b03f112368ef54dcf337df0fc",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 2923,
+   "sha256": "142ccb6bd5401cc917ba5350274486a8c04a7d52feae29ca0734ecab6c61f5a3",
+   "in": "git"
+  },
+  {
+   "path": "Xiaomi-OCR-0-CORD-LoRA-F16.gguf",
+   "size": 10848352,
+   "sha256": "1dcb4b35c6ebe925d42de112f06e6ea4dd8e7a64d903c82a19b67929c757e6d2",
+   "in": "release",
+   "assets": [
+    {
+     "name": "Xiaomi-OCR-0-CORD-LoRA-F16.gguf",
+     "size": 10848352,
+     "sha256": "1dcb4b35c6ebe925d42de112f06e6ea4dd8e7a64d903c82a19b67929c757e6d2"
+    }
+   ]
+  },
+  {
+   "path": "mlx_lora_to_peft.py",
+   "size": 2387,
+   "sha256": "3eea42990dc6bb5059f07c61547f22f79f50a6473f995899c3008a3f3d5247b4",
+   "in": "git"
+  }
+ ]
+}

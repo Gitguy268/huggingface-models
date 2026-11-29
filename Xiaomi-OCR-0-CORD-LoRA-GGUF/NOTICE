@@ -1,0 +1,9 @@
+Xiaomi-OCR-0 CORD receipt LoRA adapter
+Published by Lucasgitguy-co. Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Base model: xiaomi-research/Xiaomi-OCR-0 (https://huggingface.co/xiaomi-research/Xiaomi-OCR-0), Apache-2.0.
+The adapter needs that base model and does not include it.
+
+Training data: CORD v2 by NAVER CLOVA (https://huggingface.co/datasets/naver-clova-ix/cord-v2),
+licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Images were resized and
+gt_parse annotations converted to JSON targets. The data itself is not included in this repository.
