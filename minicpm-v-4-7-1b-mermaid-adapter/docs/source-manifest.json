@@ -1,0 +1,22 @@
+{
+  "repo": "Lucasgitguy-co/minicpm-v-4-7-1b-mermaid-adapter",
+  "reviewed_revision": "a67818cafe37bedccaea505d4ff53947b9e7a8eb",
+  "review_date": "2026-11-07",
+  "sources": [
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/minicpm-v-4-7-1b-mermaid-adapter/blob/a67818cafe37bedccaea505d4ff53947b9e7a8eb/README.md",
+      "sha256": "7826ef9b3aa0c8979ae325a9afee20867756d46a49e12fc653b1ef52dd48d244"
+    },
+    {
+      "path": "adapter_config.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/minicpm-v-4-7-1b-mermaid-adapter/blob/a67818cafe37bedccaea505d4ff53947b9e7a8eb/adapter_config.json",
+      "sha256": "891314ab39e424a5881b02af02c812d0a6ce2edd02fbd2e5a1f607cf83116142"
+    },
+    {
+      "path": "docs/PROVENANCE.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/minicpm-v-4-7-1b-mermaid-adapter/blob/a67818cafe37bedccaea505d4ff53947b9e7a8eb/docs/PROVENANCE.md",
+      "sha256": "71a9db4905a01748731356438182ffb3574f5c366d9c26a995b80004535e28f1"
+    }
+  ]
+}
