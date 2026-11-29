@@ -1,0 +1,107 @@
+{
+ "name": "LvW-Ming-TTS-0.5B-MLX-8bit",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/LvW-Ming-TTS-0.5B-MLX-8bit",
+ "revision": "90b01ad2a14a15a68146877d146622f739414d0e",
+ "license": "mit",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 1067,
+   "sha256": "2872f1918dfc04fdeb7f5d66d8d1b773594c9375e7c8f7bda39780bb97ad4fba",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 2177,
+   "sha256": "0968f2407193c9f00f58c71f79419e3ef0415538a760232c4292a438bc92a899",
+   "in": "git"
+  },
+  {
+   "path": "added_tokens.json",
+   "size": 1785,
+   "sha256": "34394b1e16d7da2db16618bd43a0f970902ade0075480bcd812fe62d559ec319",
+   "in": "git"
+  },
+  {
+   "path": "campplus.safetensors",
+   "size": 27699096,
+   "sha256": "a479586bd8f8f96cdb414eaa2fa07c6cd54d6d1636562e2d75a0211cb3b0a6fd",
+   "in": "release",
+   "assets": [
+    {
+     "name": "campplus.safetensors",
+     "size": 27699096,
+     "sha256": "a479586bd8f8f96cdb414eaa2fa07c6cd54d6d1636562e2d75a0211cb3b0a6fd"
+    }
+   ]
+  },
+  {
+   "path": "config.json",
+   "size": 6176,
+   "sha256": "9314b95b7f23b5c6c593804c9a23ae75a35b5efafdb7230ed10c824c0d1c30ea",
+   "in": "git"
+  },
+  {
+   "path": "configuration.json",
+   "size": 51,
+   "sha256": "6720b8448f6ad5b4631689a60857bdeb238053a37f6cc6a5936eb50c2a3b9296",
+   "in": "git"
+  },
+  {
+   "path": "merges.txt",
+   "size": 1671853,
+   "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+   "in": "git"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 1573366591,
+   "sha256": "455a9d77814de98d503eddac8386a2faf3de92558322052d55cd0359002207ad",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model.safetensors",
+     "size": 1573366591,
+     "sha256": "455a9d77814de98d503eddac8386a2faf3de92558322052d55cd0359002207ad"
+    }
+   ]
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 201850,
+   "sha256": "f59991abebed1a4f798a9488568af496d925e6eea507450aa8051a06f475a2ce",
+   "in": "git"
+  },
+  {
+   "path": "sft_provenance.json",
+   "size": 200,
+   "sha256": "ad2703030b72f62ae4d5b3c733f01e98bcdf5925fff0a883722c75d369998586",
+   "in": "git"
+  },
+  {
+   "path": "special_tokens_map.json",
+   "size": 2726,
+   "sha256": "2c2ec51b9da5db654ac20de8310350d0c9c1a65918ae0181b80dacd2919b4fc3",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 11431389,
+   "sha256": "87d54ca3b44ea2f822ba39a0a45cb1b61644bd6606d9d3536dea75367bffb06d",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 16260,
+   "sha256": "12d6162c815edef24f8606e65b60d43fe0d92b0a4e150a0db8fa01c523aaf36a",
+   "in": "git"
+  },
+  {
+   "path": "vocab.json",
+   "size": 2776833,
+   "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+   "in": "git"
+  }
+ ]
+}
