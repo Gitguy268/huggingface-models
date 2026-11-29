@@ -1,0 +1,106 @@
+{
+ "name": "LvW-Ming-TTS-0.5B",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/LvW-Ming-TTS-0.5B",
+ "revision": "50c6f52dd6d54d92c8cf0928c69084b4d510106f",
+ "license": "mit",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 1067,
+   "sha256": "2872f1918dfc04fdeb7f5d66d8d1b773594c9375e7c8f7bda39780bb97ad4fba",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 6337,
+   "sha256": "ebf9732606d57288b7e70f18c2f7762fbf4e7648e22e32f515ac96b56ea3b1d7",
+   "in": "git"
+  },
+  {
+   "path": "added_tokens.json",
+   "size": 1785,
+   "sha256": "34394b1e16d7da2db16618bd43a0f970902ade0075480bcd812fe62d559ec319",
+   "in": "git"
+  },
+  {
+   "path": "campplus.onnx",
+   "size": 28303423,
+   "sha256": "a6ac6a63997761ae2997373e2ee1c47040854b4b759ea41ec48e4e42df0f4d73",
+   "in": "release",
+   "assets": [
+    {
+     "name": "campplus.onnx",
+     "size": 28303423,
+     "sha256": "a6ac6a63997761ae2997373e2ee1c47040854b4b759ea41ec48e4e42df0f4d73"
+    }
+   ]
+  },
+  {
+   "path": "config.json",
+   "size": 4754,
+   "sha256": "2fb0767361b3cd3f41dc9392709fc23fe5b40a39f19d70a38d04acabe991822c",
+   "in": "git"
+  },
+  {
+   "path": "configuration.json",
+   "size": 51,
+   "sha256": "6720b8448f6ad5b4631689a60857bdeb238053a37f6cc6a5936eb50c2a3b9296",
+   "in": "git"
+  },
+  {
+   "path": "merges.txt",
+   "size": 1671853,
+   "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+   "in": "git"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 2959055504,
+   "sha256": "d520b859acf1fbdd3c844cd7c7bae7b0394e79198de705c64587c68bba168f29",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model.safetensors.part00",
+     "size": 1900000000,
+     "sha256": "0184a9d9a3938e89c1484a4df27d37f2b5e171e4dde70a2aef60876bd52b65c6"
+    },
+    {
+     "name": "model.safetensors.part01",
+     "size": 1059055504,
+     "sha256": "cc1420b6cddaf480c5cec862a0c619c6e82ca60d1c58d8fb72a5b86e5c4d0443"
+    }
+   ]
+  },
+  {
+   "path": "sft_provenance.json",
+   "size": 200,
+   "sha256": "ad2703030b72f62ae4d5b3c733f01e98bcdf5925fff0a883722c75d369998586",
+   "in": "git"
+  },
+  {
+   "path": "special_tokens_map.json",
+   "size": 2726,
+   "sha256": "2c2ec51b9da5db654ac20de8310350d0c9c1a65918ae0181b80dacd2919b4fc3",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 11431389,
+   "sha256": "87d54ca3b44ea2f822ba39a0a45cb1b61644bd6606d9d3536dea75367bffb06d",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 16260,
+   "sha256": "12d6162c815edef24f8606e65b60d43fe0d92b0a4e150a0db8fa01c523aaf36a",
+   "in": "git"
+  },
+  {
+   "path": "vocab.json",
+   "size": 2776833,
+   "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+   "in": "git"
+  }
+ ]
+}

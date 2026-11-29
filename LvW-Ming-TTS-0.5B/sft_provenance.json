@@ -1,0 +1,12 @@
+{
+  "changed_tensors": {
+    "flowloss": 106,
+    "linear_proj_audio": 101,
+    "model": 96,
+    "spk_head": 2,
+    "stop_head": 2
+  },
+  "lora_merge_worst_ulps": 0.0,
+  "step": 67,
+  "mode": "lora"
+}
