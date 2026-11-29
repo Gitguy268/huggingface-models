@@ -1,0 +1,22 @@
+{
+  "repo": "Lucasgitguy-co/minimind-3v-moe-adapter",
+  "reviewed_revision": "bca9243cbf6b393d56c0176185773b58750cf8ba",
+  "review_date": "2026-11-07",
+  "sources": [
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/minimind-3v-moe-adapter/blob/bca9243cbf6b393d56c0176185773b58750cf8ba/README.md",
+      "sha256": "7f5ba5d17d93dfb9dfe54ec5f4307810437d6fc03cfb1f94094cf8ca5124738d"
+    },
+    {
+      "path": "adapter_config.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/minimind-3v-moe-adapter/blob/bca9243cbf6b393d56c0176185773b58750cf8ba/adapter_config.json",
+      "sha256": "7d4fa3305670599079f1dc89dbcaad7876d84afca79c2f541d018794a6f7d6de"
+    },
+    {
+      "path": "docs/PROVENANCE.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/minimind-3v-moe-adapter/blob/bca9243cbf6b393d56c0176185773b58750cf8ba/docs/PROVENANCE.md",
+      "sha256": "b3998412b3c6ba758b244ec85de232c6b9ccb521b0fb1f88a8e20f740502e614"
+    }
+  ]
+}

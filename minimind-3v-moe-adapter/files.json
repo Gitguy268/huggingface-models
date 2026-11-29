@@ -1,0 +1,130 @@
+{
+ "name": "minimind-3v-moe-adapter",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/minimind-3v-moe-adapter",
+ "revision": "afbf44700487bcf881e81dc8bdccf4c80ec97411",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "CHANGELOG.md",
+   "size": 293,
+   "sha256": "b399b682573e0b01bdd0948549a838f475650cdc9f0633e6db30e2b05056a673",
+   "in": "git"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 456,
+   "sha256": "ec4a071baa57b4709e9aa0a64732c5b4eea8a63b9b763d514b2d188bfcbcbe21",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 2547,
+   "sha256": "cfe2d156fe5411cbf9d16228d2d0848a94ba28f91f4741c243f4328b72b29593",
+   "in": "git"
+  },
+  {
+   "path": "adapter_config.json",
+   "size": 1237,
+   "sha256": "7d4fa3305670599079f1dc89dbcaad7876d84afca79c2f541d018794a6f7d6de",
+   "in": "git"
+  },
+  {
+   "path": "adapter_model.safetensors",
+   "size": 15972840,
+   "sha256": "dd766e942733ae9de6e4963c0adeb849f3d8471ff12de570c0f2b2c3791583d0",
+   "in": "release",
+   "assets": [
+    {
+     "name": "adapter_model.safetensors",
+     "size": 15972840,
+     "sha256": "dd766e942733ae9de6e4963c0adeb849f3d8471ff12de570c0f2b2c3791583d0"
+    }
+   ]
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 3895,
+   "sha256": "97c6a9ef3f8d35044f435bb7773f1af160a7328ab6e8d2e9d67702941320a711",
+   "in": "git"
+  },
+  {
+   "path": "docs/FILE_STRUCTURE.md",
+   "size": 830,
+   "sha256": "b9dca210aebaf0731d70b02b60a554ec3ebb2bf923f3ab2dc8826b4f96623c6f",
+   "in": "git"
+  },
+  {
+   "path": "docs/MODEL_INDEX.md",
+   "size": 9887,
+   "sha256": "1bc40deb445513e42b2f940dbf71ccbb40e79364e02517325cd2535d86c9b6fe",
+   "in": "git"
+  },
+  {
+   "path": "docs/PROVENANCE.md",
+   "size": 1339,
+   "sha256": "b3998412b3c6ba758b244ec85de232c6b9ccb521b0fb1f88a8e20f740502e614",
+   "in": "git"
+  },
+  {
+   "path": "docs/USAGE.md",
+   "size": 6473,
+   "sha256": "6741e84b494fc2938b1c2e0214d9cea0b8de022a573e131a1d79f8fe781d5137",
+   "in": "git"
+  },
+  {
+   "path": "docs/citation.bib",
+   "size": 358,
+   "sha256": "5e14bb817eaec75a68ecff6583e9877bfa57d61f4b326a9c25560693a95bfc0a",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.md",
+   "size": 3510,
+   "sha256": "d12e98ad96f931934e6598624cc9a861765c88e4fe18f069a1ec3e6cd0260df4",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.pdf",
+   "size": 6123,
+   "sha256": "bc73ac8cea55bee6bc01c9ac2fee8425561e30e7c7b7bb81f3878352d7200734",
+   "in": "git"
+  },
+  {
+   "path": "docs/source-manifest.json",
+   "size": 981,
+   "sha256": "39fe5ff9744bdfd5df1220ca918c76ff58ea6d177a419c5ee85b1a4b944bc6e6",
+   "in": "git"
+  },
+  {
+   "path": "examples/run_minimind_adapter.py",
+   "size": 2571,
+   "sha256": "e401fefdfb60c9958f0a265c7fd995ca8ff4b0041e3b41ec39c65e91e3b65c66",
+   "in": "git"
+  },
+  {
+   "path": "licenses/MiniMind-APACHE-2.0.txt",
+   "size": 11356,
+   "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 451563,
+   "sha256": "21b0e65652f0469a11b5aceebb5fcd663b72e56b1e20eb13bdf13c8337e93a9d",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 219,
+   "sha256": "e0ac33cdc5808bab595c844169166b48e692653e056eeffe004ab32c6e34485d",
+   "in": "git"
+  }
+ ]
+}
