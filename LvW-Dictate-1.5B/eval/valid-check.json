@@ -1,0 +1,32 @@
+{
+ "A_dis_val": {
+  "n": 250,
+  "raw_wer_vs_c": 17.903,
+  "clean_wer_vs_c": 7.223,
+  "rel_reduction": 0.597
+ },
+ "B": {
+  "n": 73,
+  "within_10pct": 1.0,
+  "exact": 73,
+  "added_words": 0
+ },
+ "C": {
+  "n": 74,
+  "within_10pct": 1.0,
+  "exact": 66,
+  "added_words": 0
+ },
+ "D": {
+  "n": 100,
+  "within_10pct": 0.97,
+  "exact": 94,
+  "added_words": 0
+ },
+ "D_unambiguous": {
+  "n": 94,
+  "within_10pct": 0.9681,
+  "raw_longer_than_1.3x": 0,
+  "note": "same filter as the G3 test set (typed prompt already holds a repeat or filler)"
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "label": "zeroshot",
+ "model": "models/k2-mlx",
+ "adapter": null,
+ "gguf": null,
+ "smoke": false,
+ "seconds": 189.9,
+ "G1": {
+  "raw_wer_vs_c": 16.49,
+  "clean_wer_vs_c": 12.294,
+  "rel_reduction": 0.254,
+  "clean_wer_vs_deletion_target": 8.778,
+  "raw_wer_vs_deletion_target": 12.804,
+  "floor_wer_target_vs_c": 3.824,
+  "pass": true
+ },
+ "G2": {
+  "fleurs-en-test": {
+   "raw_wer": 6.49,
+   "clean_wer": 6.49,
+   "delta": 0.0,
+   "pass": true
+  },
+  "ls-clean-300": {
+   "raw_wer": 1.787,
+   "clean_wer": 1.905,
+   "delta": 0.118,
+   "pass": true
+  },
+  "pass": true
+ },
+ "G3": {
+  "n": 194,
+  "within_10pct": 0.7268,
+  "raw_longer_than_1.3x": 125,
+  "pass": false
+ },
+ "G4": {
+  "n": 240,
+  "identical": 240,
+  "detected_english": [],
+  "pass": true
+ },
+ "added_word_rate_pct": {
+  "dis-test": 0.0,
+  "prompts-test": 0.0,
+  "fleurs-en-test": 0.0,
+  "ls-clean-300": 0.0
+ },
+ "guard_fallbacks": {
+  "dis-test": 0,
+  "dis-test_chunks": 250,
+  "prompts-test": 0,
+  "prompts-test_chunks": 192,
+  "fleurs-en-test": 0,
+  "fleurs-en-test_chunks": 347,
+  "ls-clean-300": 0,
+  "ls-clean-300_chunks": 291,
+  "fleurs-multi": 0,
+  "fleurs-multi_chunks": 0
+ },
+ "all_pass": false
+}

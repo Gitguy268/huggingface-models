@@ -1,0 +1,9 @@
+{
+ "adapter": "runs/lora",
+ "tensors": 255,
+ "hf_vs_mlx": {
+  "n": 20,
+  "exact": 1.0,
+  "diffs": []
+ }
+}

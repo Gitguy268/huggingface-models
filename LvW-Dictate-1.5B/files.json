@@ -1,0 +1,141 @@
+{
+ "name": "LvW-Dictate-1.5B",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/LvW-Dictate-1.5B",
+ "revision": "5fb99c41a69138df4e11e921aab0f17e2bb46b95",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 1009,
+   "sha256": "61bc271f98b15e8885820c82ac8b847c9bd4addfc65a94a0da13660b23934be4",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 9570,
+   "sha256": "10896d88998ed03cc2c00e0aa1861ef659c9829e7bc6242a348233725fbdc441",
+   "in": "git"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 53253,
+   "sha256": "6b615250145a527e32597d94777692badb01327dac7b9046f6d1a0d5d69443d8",
+   "in": "git"
+  },
+  {
+   "path": "config.json",
+   "size": 1816,
+   "sha256": "0ba8f6a0fe8daa5003f88c335735cabc7dba20600ace939efab949ae5e59b936",
+   "in": "git"
+  },
+  {
+   "path": "configuration_k2_horizon.py",
+   "size": 3529,
+   "sha256": "5c2f993c1053d9462ebea6dea416c897fddfbb4a5edd904e486936b20d4badc5",
+   "in": "git"
+  },
+  {
+   "path": "dictate.py",
+   "size": 17658,
+   "sha256": "005f6d0359a88895aed27e3cdc49f29959f181109079f093669e832e326f0a8b",
+   "in": "git"
+  },
+  {
+   "path": "eval/eval-raw-phonon.json",
+   "size": 1154,
+   "sha256": "c70a972567beb3957599c49b30bed42185201726665c841e5f0ed16fe7ec8932",
+   "in": "git"
+  },
+  {
+   "path": "eval/eval-trained.json",
+   "size": 1177,
+   "sha256": "664ee5347d02a20d51ad42a2e289b49a3b943bd518c758ebe308a6cdae59974c",
+   "in": "git"
+  },
+  {
+   "path": "eval/eval-zeroshot-system1.json",
+   "size": 1173,
+   "sha256": "bddb895298f91f2b0e3db892cd5b4f46f3b62a8cd6fe8935de6880a9a4ebeb97",
+   "in": "git"
+  },
+  {
+   "path": "eval/export-hf-vs-mlx.json",
+   "size": 105,
+   "sha256": "5fd8c7ab5a1c9fa2a67f1b5ddfd3eb37718ee1f63b08a540b5e7d9cf42a56e72",
+   "in": "git"
+  },
+  {
+   "path": "eval/langcheck.json",
+   "size": 1515,
+   "sha256": "56593b443e7f3414e3f82ebfeb6ac0e6dc72f6b10ec00c1c2f70b99845d1169e",
+   "in": "git"
+  },
+  {
+   "path": "eval/valid-check.json",
+   "size": 535,
+   "sha256": "f0da7edc0eddd60119652fe28758a71dd268de6cb5e7adb64c5a90dc748e22f1",
+   "in": "git"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 112,
+   "sha256": "9615839c2e27a62f896e4ca147e7e097986d6aba4e1d2b0cf333015bb8e8d306",
+   "in": "git"
+  },
+  {
+   "path": "model-00000-of-00001.safetensors",
+   "size": 2156600977,
+   "sha256": "4976547aef0965db4f7cb590477965a07e4abe5d6d6a58accde7126f003139fd",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model-00000-of-00001.safetensors.part00",
+     "size": 1900000000,
+     "sha256": "a78c499563c76c7693358bbd6269d0979280b3073a356252cc82c5232d82fb20"
+    },
+    {
+     "name": "model-00000-of-00001.safetensors.part01",
+     "size": 256600977,
+     "sha256": "f49a2ce6db8a3303e25343b71d3e8ddc8fff3a52b09067f1d7a0aca5c7558f07"
+    }
+   ]
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 20976,
+   "sha256": "5652ee0f725133f74a7a2cfb2673845230cf89cfc7d480cd64b90211db53e19e",
+   "in": "git"
+  },
+  {
+   "path": "modeling_k2_horizon.py",
+   "size": 49620,
+   "sha256": "5bb3ae46a8a64387f34042b63027a2fc9fffc6912178f29d7952ea1cdb1c65fb",
+   "in": "git"
+  },
+  {
+   "path": "special_tokens_map.json",
+   "size": 116,
+   "sha256": "9eed1a02fb143b0adef73772d48ab811d3ad11117b7272480b38d6fd10f1fff4",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 4948077,
+   "sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 49028,
+   "sha256": "0465b8c8c981ba6a2562ab096393551d2cc7cf57228e97ed181142a55b048b4b",
+   "in": "git"
+  }
+ ]
+}

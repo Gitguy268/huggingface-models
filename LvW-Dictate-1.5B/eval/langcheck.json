@@ -1,0 +1,47 @@
+{
+ "english_n": 900,
+ "english_missed": 12,
+ "english_missed_pct": 1.33,
+ "other_n": 240,
+ "other_detected_as_english": 0,
+ "false_english": [],
+ "highest_other_scores": [
+  {
+   "lang": "pl",
+   "score": 0.038,
+   "hyp": "Autobus Kotterp nr. 403 wykonuje regularne kursy do Cindry i ma przystanek w Cab"
+  },
+  {
+   "lang": "fi",
+   "score": 0.0,
+   "hyp": "Ilmoitus annettiin Trumpin keskusteltua ensin puhelimessa Turkin presidentin res"
+  },
+  {
+   "lang": "de",
+   "score": -0.077,
+   "hyp": "Doch viele Dinge an Vögeln sehen immer noch wie bei einem Dinosaurier aus."
+  },
+  {
+   "lang": "it",
+   "score": -0.079,
+   "hyp": "Safin, Tedul Kar e Raoul Dravid, battitori di medio ordine, hanno giocato bene e"
+  },
+  {
+   "lang": "de",
+   "score": -0.111,
+   "hyp": "Air Wales hat uns im Grunde von Anfang an belogen: erstens indem er so tat, als "
+  }
+ ],
+ "missed_examples": [
+  "Current Senator and Argentine First Lady Cristina Fernandez de Kirchner announced her presidential candidacy yesterday evening in La Plata, a city 50 km31 miles away from Buenos Aires.",
+  "Scot Turp Bus 403 travels regularly to Cintra, stopping at Cabo da Roka.",
+  "Popular sports include football, basketball, volleyball, waterbolo, fencing, rugby, cycling, ice hockey, roller hockey and F1 motor racing.",
+  "A great saint, Saint Francis Xavier,",
+  "Brother McCardell, Brother Kioff,",
+  "Olive's mournful black eyes met Nancy's sparkling brown ones,",
+  "Spinning indeed.",
+  "Direction",
+  "Venice",
+  "Marie sighed."
+ ]
+}

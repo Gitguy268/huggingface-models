@@ -1,0 +1,19 @@
+LvW-Dictate-1.5B
+Copyright 2026 Lucas van de Weerd (Lucasgitguy-co)
+
+The cleanup model in this repository is a LoRA fine-tune (fused) of
+Lucasgitguy-co/K2-Horizon-0.9B-System1, itself a fine-tune of IFM/K2-Horizon-0.9B
+(Apache-2.0). The weights and code in this repository are Apache-2.0 (LICENSE).
+configuration_k2_horizon.py and modeling_k2_horizon.py are IFM's, Apache-2.0, unchanged.
+
+The speech-recognition step (dictate.py) downloads FermionResearch/Phonon-2.5 through
+the fermion-research package. Phonon-2.5 is not included here. It is licensed CC-BY-4.0
+and derived from NVIDIA parakeet-tdt-0.6b-v3 (CC-BY-4.0); see its own NOTICE.
+
+Training data (text only):
+  amaai-lab/DisfluencySpeech ... Apache-2.0 (utterance texts from the Switchboard-1 corpus)
+  google/fleurs ................ CC-BY-4.0
+  facebook/voxpopuli ........... CC0-1.0
+  OpenAssistant/oasst2 ......... Apache-2.0
+Training inputs are Phonon-2.5 transcripts of the audio; the pairs are published as
+Lucasgitguy-co/lvw-dictate-cleanup.
