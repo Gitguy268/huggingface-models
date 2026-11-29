@@ -1,0 +1,208 @@
+{
+ "name": "forma3d-tiny",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/forma3d-tiny",
+ "revision": "544fccbf972e28685c0d7cccb09c1fb7ddab06e4",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "ATTRIBUTIONS.json",
+   "size": 62653,
+   "sha256": "a9ba265d76a139fa5e7d95a3176e6d6053e811cc722afe11ab5ae5dac61cfa14",
+   "in": "git"
+  },
+  {
+   "path": "COMMANDS.md",
+   "size": 5647,
+   "sha256": "9988ea29538b73886bfc1fd404edcf5bb64b7acfc7586fa6b7430ce13d02cb4b",
+   "in": "git"
+  },
+  {
+   "path": "DATASETS.md",
+   "size": 2892,
+   "sha256": "4c09bfeb821d41b9da58c9a20c28c4000f40956f4359a04274556436a4ed009f",
+   "in": "git"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 777,
+   "sha256": "05f38086626c05b43280173a453858ff2eb4273d63b554c94492c64f09a20ab3",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 3133,
+   "sha256": "d8377d46d6880b64fe0fd1a41eac2162ee292bdfddaa37c591a6034777e4eaa0",
+   "in": "git"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 2230,
+   "sha256": "d391ea7d8584872d1b6e3cd2cd5c9f8d06f78461ad53c037ed0abc4d830671d8",
+   "in": "git"
+  },
+  {
+   "path": "THIRD_PARTY.md",
+   "size": 749,
+   "sha256": "ef7c689f184a7921b02887eeb8d859e8cca77da6d2082999bb19bf29beda61f1",
+   "in": "git"
+  },
+  {
+   "path": "config.json",
+   "size": 31,
+   "sha256": "25d53c6500d9e45aca8a2ce1fe54030e05a0822c554ab24cfcbfeaa631ee9c91",
+   "in": "git"
+  },
+  {
+   "path": "docs/MODEL_INDEX.md",
+   "size": 9887,
+   "sha256": "1bc40deb445513e42b2f940dbf71ccbb40e79364e02517325cd2535d86c9b6fe",
+   "in": "git"
+  },
+  {
+   "path": "docs/citation.bib",
+   "size": 366,
+   "sha256": "df31c899e2ce034138dadae4913516caf52b1c7dc350f99106056959f1ecca23",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.md",
+   "size": 4314,
+   "sha256": "510b6baf53213463ad3682bceabe1a50ecc9470cd223df0bd4b125095e43a7c0",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.pdf",
+   "size": 7010,
+   "sha256": "6d5b01e42c49f077dacae962db4ff9505c56fa18092995a59bf05d1741b48bce",
+   "in": "git"
+  },
+  {
+   "path": "docs/source-manifest.json",
+   "size": 1169,
+   "sha256": "abe55fea9e1b99798fe0eb2e9e3a55f712e72d2bbf5a21e1b1f9bd6cc07a900c",
+   "in": "git"
+  },
+  {
+   "path": "evaluation.json",
+   "size": 1400,
+   "sha256": "b838b35d053ec45f9de150414f98a6b329e4f0be52d9a1c1095320050d8b22bb",
+   "in": "git"
+  },
+  {
+   "path": "licenses/Idol-APACHE-2.0.txt",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "model.pt",
+   "size": 1735755,
+   "sha256": "83c065d2a50cf086928542cf8d40dc4416b379e38b9aa61d842dc9106d4b3306",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model.pt",
+     "size": 1735755,
+     "sha256": "83c065d2a50cf086928542cf8d40dc4416b379e38b9aa61d842dc9106d4b3306"
+    }
+   ]
+  },
+  {
+   "path": "pyproject.toml",
+   "size": 885,
+   "sha256": "f2beee0eea3e9e76d921fc2b2587df3e55115b7a0e7f331d684b8a32256ebc7d",
+   "in": "git"
+  },
+  {
+   "path": "requirements-tested-macos.txt",
+   "size": 500,
+   "sha256": "53dc8f90461d899ed8c15574c3e96f9bf07da4d3ee783a47ec3a3b077b6ee9ca",
+   "in": "git"
+  },
+  {
+   "path": "scripts/prepare_hf.py",
+   "size": 23473,
+   "sha256": "03325cb525f9e0562865f8df123678a147db38680b024f0845482dc2d5bc1651",
+   "in": "git"
+  },
+  {
+   "path": "scripts/release.py",
+   "size": 11824,
+   "sha256": "96f7df49a214e05b86c2d86023d6500986a4d17b2dfe8b23ab7d213d75375fad",
+   "in": "git"
+  },
+  {
+   "path": "setup-mac.sh",
+   "size": 667,
+   "sha256": "9eaa2118115870e618fe71e130e3671c419a81ac484c80f30ca89b9e2eb677a5",
+   "in": "git"
+  },
+  {
+   "path": "src/image3d_student/__init__.py",
+   "size": 178,
+   "sha256": "c09ce8cb78cd68ae32b618ba49f97508b6ce14bc89e88c5b80cc3e2487bd919c",
+   "in": "git"
+  },
+  {
+   "path": "src/image3d_student/cli.py",
+   "size": 7173,
+   "sha256": "b4be53a864458a84009e91277ff64767dffc6139ca3afcc50526747743722c02",
+   "in": "git"
+  },
+  {
+   "path": "src/image3d_student/data.py",
+   "size": 7414,
+   "sha256": "d34f9fa50d574764e5e2c1c31c1ca477f2bc4a1887e103c5c47b754f1f1d8c72",
+   "in": "git"
+  },
+  {
+   "path": "src/image3d_student/demo.py",
+   "size": 1407,
+   "sha256": "e01d1b42929c993d92cad1bde8944b14c6a8e325fc279d8fd3e9c7287523ad69",
+   "in": "git"
+  },
+  {
+   "path": "src/image3d_student/engine.py",
+   "size": 10568,
+   "sha256": "7335dcc99fcd9cea5c217841376f0ca8c0ca179809b4df34e344bf929d11da51",
+   "in": "git"
+  },
+  {
+   "path": "src/image3d_student/model.py",
+   "size": 3811,
+   "sha256": "a18005f75a66846446b2574b4f1b085ebde5321e835c4e5b4507e15e812ee5ef",
+   "in": "git"
+  },
+  {
+   "path": "src/image3d_student/splats.py",
+   "size": 4992,
+   "sha256": "41961fae62d2819c1e3f455e74539a66b8c4f57bedd9fb9379497b3a5764c692",
+   "in": "git"
+  },
+  {
+   "path": "src/image3d_student/teacher_idol.py",
+   "size": 7102,
+   "sha256": "2e2439bc0a48c52e32a8e273f879ed7328fdb82632a996ed3e239e0391ca3a59",
+   "in": "git"
+  },
+  {
+   "path": "train-mac.sh",
+   "size": 2245,
+   "sha256": "4487becd424209645b3cc463c3f17a3b3b32abb5fc9c3fd50190cf1122757298",
+   "in": "git"
+  },
+  {
+   "path": "training.json",
+   "size": 11138,
+   "sha256": "c3478f8a0f1708ff19dccba080e8bb089dcde43a4907dde16d25edff430fe559",
+   "in": "git"
+  }
+ ]
+}

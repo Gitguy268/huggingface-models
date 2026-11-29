@@ -1,0 +1,38 @@
+{
+  "checkpoint_sha256": "449e14a96d3507f7ad8e8c270d1fd632a09e0753254d0bfc93b659832d8b8ca8",
+  "base_sha256": "dd1a1719541c5603125e7f9379b0ad8ede20b7e9f2816a04e9120244cdbf528e",
+  "test_manifest_sha256": "d29a8be0d5e773874a21e59496b934f3647954213c43f972cf68abbb80dc40df",
+  "test_objects": 14,
+  "test_samples": 60,
+  "baseline_test": {
+    "occupancy": 0.5195401266217232,
+    "position": 0.11201683692634105,
+    "colour": 0.06971513153985143,
+    "scale": 0.6968644132216771,
+    "rotation": 0.006667846724546204,
+    "opacity": 0.0014822189676730582,
+    "geometry": 0.0,
+    "loss": 0.8428226768970489,
+    "occupancy_iou": 0.27256669824322066
+  },
+  "posttrained_test": {
+    "occupancy": 0.4215678572654724,
+    "position": 0.09369222347935041,
+    "colour": 0.03420027456401537,
+    "scale": 0.0023372950294287876,
+    "rotation": 8.206806187445181e-05,
+    "opacity": 0.00015286443649529247,
+    "geometry": 0.0,
+    "loss": 0.5840554296970367,
+    "occupancy_iou": 0.30700542802611985
+  },
+  "checks": {
+    "validation_loss_improved": true,
+    "test_loss_improved": true,
+    "test_occupancy_iou_improved": true,
+    "test_occupancy_iou_at_least_005": true
+  },
+  "passed": true,
+  "scope": "Rendered mesh-proxy evaluation only; does not establish real-photo or mesh reconstruction quality",
+  "published_model_sha256": "83c065d2a50cf086928542cf8d40dc4416b379e38b9aa61d842dc9106d4b3306"
+}
