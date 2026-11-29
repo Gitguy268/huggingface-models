@@ -1,0 +1,16 @@
+{
+  "providers": {
+    "local": {
+      "baseUrl": "http://127.0.0.1:8080/v1",
+      "api": "openai-completions",
+      "apiKey": "local",
+      "models": [
+        {
+          "id": "Lucasgitguy-co/MiniCPM5-2B-Pi-Arete-f04bd1bc-MLX-4bit",
+          "contextWindow": 8192,
+          "maxTokens": 768
+        }
+      ]
+    }
+  }
+}

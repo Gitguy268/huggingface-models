@@ -1,0 +1,76 @@
+{
+ "name": "MiniCPM5-2B-Pi-Arete-f04bd1bc-MLX-4bit",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/MiniCPM5-2B-Pi-Arete-f04bd1bc-MLX-4bit",
+ "revision": "2513f092b74e641f65910443f14e0a6a15266098",
+ "license": null,
+ "files": [
+  {
+   "path": "README.md",
+   "size": 2807,
+   "sha256": "2fabce62bd733b77c3ac0fa5a1be4142a66531874ec7f311da03a9f18742d87a",
+   "in": "git"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 601,
+   "sha256": "7f74d33d278d3c204ab7f2e0d1cc2a859cfc80e00d545c1513c791b90afa2d56",
+   "in": "git"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 9060,
+   "sha256": "cc945752db555d60949b16989df4ccfeb52a313d6b4b5c5229dd786e2e9fcf1c",
+   "in": "git"
+  },
+  {
+   "path": "config.json",
+   "size": 1056,
+   "sha256": "ed7ea38a0b7e476d2b35821bccff62301745688ba10c407ba24f165d28b91de7",
+   "in": "git"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 214,
+   "sha256": "1230acf67f24dc63c28b389c987feffe9ad84147163ece8f4e37ca6f1ce18065",
+   "in": "git"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 1416035480,
+   "sha256": "efb3001e88df54d9436444b6273e23d65608125a162555ef323cf1f924660fa5",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model.safetensors",
+     "size": 1416035480,
+     "sha256": "efb3001e88df54d9436444b6273e23d65608125a162555ef323cf1f924660fa5"
+    }
+   ]
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 68721,
+   "sha256": "ccf202e0a06fe3c7eb8f354cfb29412a5e64956ad895413d4d9267ae4b3a6045",
+   "in": "git"
+  },
+  {
+   "path": "pi-models.json",
+   "size": 330,
+   "sha256": "eb6cb11633b8ae16efeb8e6fc978479a21a1d7e05016c06b6c8737f9f73dd692",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 9894271,
+   "sha256": "3e065a558a034185fe299917b398685c1facd0169a9eea1e629eb30c171fed81",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 1477,
+   "sha256": "5c95481cf94119ba69905578df559064fa16b54fb88c39eb43f1a7872c5b5d70",
+   "in": "git"
+  }
+ ]
+}
