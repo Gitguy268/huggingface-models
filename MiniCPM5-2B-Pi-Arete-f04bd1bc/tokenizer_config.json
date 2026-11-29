@@ -1,0 +1,54 @@
+{
+  "add_prefix_space": null,
+  "backend": "tokenizers",
+  "bos_token": "<s>",
+  "clean_up_tokenization_spaces": false,
+  "eos_token": "</s>",
+  "is_local": true,
+  "legacy": true,
+  "local_files_only": true,
+  "max_length": null,
+  "model_max_length": 131072,
+  "pad_to_multiple_of": null,
+  "pad_token": "</s>",
+  "pad_token_type_id": 0,
+  "padding_side": "left",
+  "response_template": {
+    "defaults": {
+      "role": "assistant"
+    },
+    "fields": {
+      "content": {
+        "close_pattern": "\\s*(?:<\\|im_end\\|>|<\\|endoftext\\|>)",
+        "content": "text"
+      },
+      "reasoning_content": {
+        "close": "</think>",
+        "content": "text",
+        "open": "<think>"
+      },
+      "tool_calls": {
+        "close_pattern": "</function>",
+        "content": "xml-inline",
+        "content_args": {
+          "tag_pattern": "<param name=\"(?P<key>[^\"]+)\">(?:<!\\[CDATA\\[)?(?P<value>.*?)(?:\\]\\]>)?</param>"
+        },
+        "open_pattern": "\\s*<function name=\"(?P<name>[^\"]+)\">",
+        "repeats": true,
+        "transform": {
+          "function": {
+            "arguments": "{content}",
+            "name": "{name}"
+          },
+          "type": "function"
+        }
+      }
+    },
+    "start_anchor": "<|im_start|>assistant\n"
+  },
+  "sp_model_kwargs": {},
+  "spaces_between_special_tokens": false,
+  "tokenizer_class": "TokenizersBackend",
+  "unk_token": "<unk>",
+  "use_default_system_prompt": false
+}
