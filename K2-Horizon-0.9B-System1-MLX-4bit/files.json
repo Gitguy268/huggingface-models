@@ -1,0 +1,58 @@
+{
+ "name": "K2-Horizon-0.9B-System1-MLX-4bit",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/K2-Horizon-0.9B-System1-MLX-4bit",
+ "revision": "ad6306012a479d7d7b69ff258253d7e11ff695e6",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "README.md",
+   "size": 1382,
+   "sha256": "145d175aec713a81750983913bd133528c4ec0c018f5183b5ed4ed994036b4bd",
+   "in": "git"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 53253,
+   "sha256": "6b615250145a527e32597d94777692badb01327dac7b9046f6d1a0d5d69443d8",
+   "in": "git"
+  },
+  {
+   "path": "config.json",
+   "size": 1007,
+   "sha256": "989e24583760ce566ceac775ae386d88faa4231d0e510d5d95b4522d75362766",
+   "in": "git"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 606734313,
+   "sha256": "b759bb320eeb758163b7253bb8462fbcbcfe4dc3d66e534be8a3aab4ab024139",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model.safetensors",
+     "size": 606734313,
+     "sha256": "b759bb320eeb758163b7253bb8462fbcbcfe4dc3d66e534be8a3aab4ab024139"
+    }
+   ]
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 45900,
+   "sha256": "5161123307e0badc88bafde0ecc8a8990a342cb4a3ec016316058ef8faae800a",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 4948076,
+   "sha256": "9302db586d3264f000c37d49b546934d011e5768e6681a6fd2755fe6ce317a21",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 49028,
+   "sha256": "0465b8c8c981ba6a2562ab096393551d2cc7cf57228e97ed181142a55b048b4b",
+   "in": "git"
+  }
+ ]
+}
