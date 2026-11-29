@@ -1,0 +1,228 @@
+{
+ "name": "LvW-Ming-TTS-0.5B-web",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/LvW-Ming-TTS-0.5B-web",
+ "revision": "57587f34d31e1a830af79cf83f3bfaadd67097a7",
+ "license": "mit",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 1067,
+   "sha256": "2872f1918dfc04fdeb7f5d66d8d1b773594c9375e7c8f7bda39780bb97ad4fba",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 2383,
+   "sha256": "4f803a4aad7baf87cf5b30ffd0e2aa32fec3658cbbf618b24bd8b7c1b1aa2c8c",
+   "in": "git"
+  },
+  {
+   "path": "manifest.json",
+   "size": 88442,
+   "sha256": "5c743827290f60215ef7aefcf3ab18e8ce9f06c91af9c430b8ea19acb5002dec",
+   "in": "git"
+  },
+  {
+   "path": "parts/000.bin",
+   "size": 153151488,
+   "sha256": "018d43eaf832edfa69ba0096a60473850ac2d53019dd7e7102e10e9d69a8a58e",
+   "in": "release",
+   "assets": [
+    {
+     "name": "parts__000.bin",
+     "size": 153151488,
+     "sha256": "018d43eaf832edfa69ba0096a60473850ac2d53019dd7e7102e10e9d69a8a58e"
+    }
+   ]
+  },
+  {
+   "path": "parts/001.bin",
+   "size": 47809536,
+   "sha256": "b4a7e8dd5bd592b3bde6c76adffa349832f18fb0105b2266c166f662997ebd46",
+   "in": "release",
+   "assets": [
+    {
+     "name": "parts__001.bin",
+     "size": 47809536,
+     "sha256": "b4a7e8dd5bd592b3bde6c76adffa349832f18fb0105b2266c166f662997ebd46"
+    }
+   ]
+  },
+  {
+   "path": "parts/002.bin",
+   "size": 49374720,
+   "sha256": "611a0e8c49eed4421e0f92cd2d5c39f7d7f5d478e09cd76bc0b6010329e63c72",
+   "in": "release",
+   "assets": [
+    {
+     "name": "parts__002.bin",
+     "size": 49374720,
+     "sha256": "611a0e8c49eed4421e0f92cd2d5c39f7d7f5d478e09cd76bc0b6010329e63c72"
+    }
+   ]
+  },
+  {
+   "path": "parts/003.bin",
+   "size": 49374720,
+   "sha256": "926216fe4370358b2a8c5e536e80e89d5af1644c46005729701b7598790e3e91",
+   "in": "release",
+   "assets": [
+    {
+     "name": "parts__003.bin",
+     "size": 49374720,
+     "sha256": "926216fe4370358b2a8c5e536e80e89d5af1644c46005729701b7598790e3e91"
+    }
+   ]
+  },
+  {
+   "path": "parts/004.bin",
+   "size": 50028032,
+   "sha256": "a70087ba13cd2fe1dd1fc21c474eb837fbeaa1e985869f643b845e3a6bbb7dc5",
+   "in": "release",
+   "assets": [
+    {
+     "name": "parts__004.bin",
+     "size": 50028032,
+     "sha256": "a70087ba13cd2fe1dd1fc21c474eb837fbeaa1e985869f643b845e3a6bbb7dc5"
+    }
+   ]
+  },
+  {
+   "path": "parts/005.bin",
+   "size": 49883648,
+   "sha256": "4f87b48992a1150b208a043ae36bf6e8f3a2bae22c0a86a2c872f8bea629309d",
+   "in": "release",
+   "assets": [
+    {
+     "name": "parts__005.bin",
+     "size": 49883648,
+     "sha256": "4f87b48992a1150b208a043ae36bf6e8f3a2bae22c0a86a2c872f8bea629309d"
+    }
+   ]
+  },
+  {
+   "path": "parts/006.bin",
+   "size": 49374720,
+   "sha256": "e460bd70b20ec14a6d603aaf075a2e275ad0aea1ee7c89d6299220fd0f6c8b33",
+   "in": "release",
+   "assets": [
+    {
+     "name": "parts__006.bin",
+     "size": 49374720,
+     "sha256": "e460bd70b20ec14a6d603aaf075a2e275ad0aea1ee7c89d6299220fd0f6c8b33"
+    }
+   ]
+  },
+  {
+   "path": "parts/007.bin",
+   "size": 50028032,
+   "sha256": "ddf4c79abf8aa8a7df88f23820d591718aa1344cc4c0184b8f13b65fff7c4660",
+   "in": "release",
+   "assets": [
+    {
+     "name": "parts__007.bin",
+     "size": 50028032,
+     "sha256": "ddf4c79abf8aa8a7df88f23820d591718aa1344cc4c0184b8f13b65fff7c4660"
+    }
+   ]
+  },
+  {
+   "path": "parts/008.bin",
+   "size": 49880064,
+   "sha256": "2ae3893f08712067981d29dfff3f754c7c0944522bd8f0cb04d251c5e592e1af",
+   "in": "release",
+   "assets": [
+    {
+     "name": "parts__008.bin",
+     "size": 49880064,
+     "sha256": "2ae3893f08712067981d29dfff3f754c7c0944522bd8f0cb04d251c5e592e1af"
+    }
+   ]
+  },
+  {
+   "path": "parts/009.bin",
+   "size": 49374720,
+   "sha256": "429b0551b819e339e12f7f8134e64c2cd79c137b01df9ed6bb4facffc25188ca",
+   "in": "release",
+   "assets": [
+    {
+     "name": "parts__009.bin",
+     "size": 49374720,
+     "sha256": "429b0551b819e339e12f7f8134e64c2cd79c137b01df9ed6bb4facffc25188ca"
+    }
+   ]
+  },
+  {
+   "path": "parts/010.bin",
+   "size": 50331136,
+   "sha256": "6df8376dcecd297efea435a1cf2180f739a53df1bc8b071801e357edc3a01f3f",
+   "in": "release",
+   "assets": [
+    {
+     "name": "parts__010.bin",
+     "size": 50331136,
+     "sha256": "6df8376dcecd297efea435a1cf2180f739a53df1bc8b071801e357edc3a01f3f"
+    }
+   ]
+  },
+  {
+   "path": "parts/011.bin",
+   "size": 47337472,
+   "sha256": "4bc8f83162eee0c05c10c879b09431a86749e0a0bb16652512071ba6582fdd6f",
+   "in": "release",
+   "assets": [
+    {
+     "name": "parts__011.bin",
+     "size": 47337472,
+     "sha256": "4bc8f83162eee0c05c10c879b09431a86749e0a0bb16652512071ba6582fdd6f"
+    }
+   ]
+  },
+  {
+   "path": "parts/012.bin",
+   "size": 49422592,
+   "sha256": "658be51bf657bd50003f8360246799e10bfed1c9bc93851e8c4f06e9905bfd22",
+   "in": "release",
+   "assets": [
+    {
+     "name": "parts__012.bin",
+     "size": 49422592,
+     "sha256": "658be51bf657bd50003f8360246799e10bfed1c9bc93851e8c4f06e9905bfd22"
+    }
+   ]
+  },
+  {
+   "path": "parts/013.bin",
+   "size": 47333376,
+   "sha256": "cfdfb1f0743475effb4141d46625f956af76b5032ba9fb2a88343da93e23f491",
+   "in": "release",
+   "assets": [
+    {
+     "name": "parts__013.bin",
+     "size": 47333376,
+     "sha256": "cfdfb1f0743475effb4141d46625f956af76b5032ba9fb2a88343da93e23f491"
+    }
+   ]
+  },
+  {
+   "path": "parts/014.bin",
+   "size": 45891632,
+   "sha256": "5433cf56fcabf76962c58b37412009cc2c602a2d349041daa80a318a1f411767",
+   "in": "release",
+   "assets": [
+    {
+     "name": "parts__014.bin",
+     "size": 45891632,
+     "sha256": "5433cf56fcabf76962c58b37412009cc2c602a2d349041daa80a318a1f411767"
+    }
+   ]
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 11431389,
+   "sha256": "87d54ca3b44ea2f822ba39a0a45cb1b61644bd6606d9d3536dea75367bffb06d",
+   "in": "git"
+  }
+ ]
+}
