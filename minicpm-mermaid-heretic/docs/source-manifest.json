@@ -1,0 +1,27 @@
+{
+  "repo": "Lucasgitguy-co/minicpm-mermaid-heretic",
+  "reviewed_revision": "81702aecf62b9ca638266b8cad782e091e8abcb5",
+  "review_date": "2026-11-07",
+  "sources": [
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/minicpm-mermaid-heretic/blob/81702aecf62b9ca638266b8cad782e091e8abcb5/README.md",
+      "sha256": "743bd82ee10cb2122541c48bfe601bc543a3e1e0f6cce10fb3bb3b8d9b343817"
+    },
+    {
+      "path": "docs/PROVENANCE.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/minicpm-mermaid-heretic/blob/81702aecf62b9ca638266b8cad782e091e8abcb5/docs/PROVENANCE.md",
+      "sha256": "40a858112e9c8df99c08079645c320aa632ea5f69203d9b58068007c0bc0cdb0"
+    },
+    {
+      "path": "docs/USAGE.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/minicpm-mermaid-heretic/blob/81702aecf62b9ca638266b8cad782e091e8abcb5/docs/USAGE.md",
+      "sha256": "906f8e0ead343e6d4c073c465a0c9195c474d8f54e41ba95ceb6b1323977a872"
+    },
+    {
+      "path": "config.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/minicpm-mermaid-heretic/blob/81702aecf62b9ca638266b8cad782e091e8abcb5/config.json",
+      "sha256": "f54426883874c3bd09429b7e5cfe94dfe181bc89f5f4a25dafdb914a84235dda"
+    }
+  ]
+}

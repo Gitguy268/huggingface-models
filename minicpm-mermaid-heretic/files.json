@@ -1,0 +1,141 @@
+{
+ "name": "minicpm-mermaid-heretic",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/minicpm-mermaid-heretic",
+ "revision": "d02b394e93fde4a11830aabe1800647de6de6c5e",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "CHANGELOG.md",
+   "size": 293,
+   "sha256": "b399b682573e0b01bdd0948549a838f475650cdc9f0633e6db30e2b05056a673",
+   "in": "git"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 359,
+   "sha256": "2db20b900be9513df0b826fc9469f56381047d09d91c8aa9f7cddfd7e1be9727",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 2672,
+   "sha256": "cb19838119be7febf2585d60fbb51a9e78b89861e44aa63a5fe1405e5d3b7e49",
+   "in": "git"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 7250,
+   "sha256": "c4531cacbf2a0ab65170433d7a4f371d11b7599cf96c04b192e6372432636c70",
+   "in": "git"
+  },
+  {
+   "path": "config.json",
+   "size": 2889,
+   "sha256": "f54426883874c3bd09429b7e5cfe94dfe181bc89f5f4a25dafdb914a84235dda",
+   "in": "git"
+  },
+  {
+   "path": "docs/FILE_STRUCTURE.md",
+   "size": 882,
+   "sha256": "3825676aff5b33117aa4dde40a0513ba3c067163f2225d2eaa714c3ce97d318b",
+   "in": "git"
+  },
+  {
+   "path": "docs/MODEL_INDEX.md",
+   "size": 9887,
+   "sha256": "1bc40deb445513e42b2f940dbf71ccbb40e79364e02517325cd2535d86c9b6fe",
+   "in": "git"
+  },
+  {
+   "path": "docs/PROVENANCE.md",
+   "size": 1247,
+   "sha256": "40a858112e9c8df99c08079645c320aa632ea5f69203d9b58068007c0bc0cdb0",
+   "in": "git"
+  },
+  {
+   "path": "docs/USAGE.md",
+   "size": 3992,
+   "sha256": "906f8e0ead343e6d4c073c465a0c9195c474d8f54e41ba95ceb6b1323977a872",
+   "in": "git"
+  },
+  {
+   "path": "docs/citation.bib",
+   "size": 357,
+   "sha256": "e37ea7739cf52f7fb023e86e74f97ab5af81aa59259039783fcb49e63c4d0788",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.md",
+   "size": 3895,
+   "sha256": "c9ba3f178f029a7963284fe6f5e937b6e650d6168c7241ca3f2b7c5be3d4996b",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.pdf",
+   "size": 6531,
+   "sha256": "4a728ee42a4db9f82439a29b04ec3b6af7235e53ef8cdd9a70d6255586e7f12e",
+   "in": "git"
+  },
+  {
+   "path": "docs/source-manifest.json",
+   "size": 1230,
+   "sha256": "09a69fc1eefa7767a3fc0220f32382e77a2da37c85b6861e1570facb24bb8c84",
+   "in": "git"
+  },
+  {
+   "path": "examples/run_inference.py",
+   "size": 3034,
+   "sha256": "584c7f0722ba518e440d9e787333d6928503ea9ea0f2a2d91ad86ccab62bd1e1",
+   "in": "git"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 134,
+   "sha256": "d06fbf52ddab2dd7be16ff0a8501e3c3260d68861be18e1529f88665f2f6acfe",
+   "in": "git"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 3109054480,
+   "sha256": "59848f8ec9c34451520983e9b31b73b4f094c8bcd520c435689fa4921ffedcca",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model.safetensors.part00",
+     "size": 1900000000,
+     "sha256": "332bf94f1b1f6a49557d34733e2337810835dd20de13e65fbe6ba54ff66e2044"
+    },
+    {
+     "name": "model.safetensors.part01",
+     "size": 1209054480,
+     "sha256": "71822eac42a0db5abefd5716274f0fec5baad235aaf2540901f5753586a76b30"
+    }
+   ]
+  },
+  {
+   "path": "processor_config.json",
+   "size": 1254,
+   "sha256": "fcec69f50643334bbbd03ed183e2c65d1d4897966dc7630d6a62036200784279",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 19992481,
+   "sha256": "33861e37bb955af1e3f3061182b820f347eba2b9c2c1011c82794bf0d6e77b54",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 1629,
+   "sha256": "7b5553fe8d711148227c1373f769fd3f5672bedb63df5b7ff372d528c6f7ced5",
+   "in": "git"
+  }
+ ]
+}
