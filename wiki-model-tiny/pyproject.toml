@@ -1,0 +1,29 @@
+[project]
+name = "wiki-model"
+version = "0.1.0"
+description = "Tiny Python models that produce facts from Wikimedia data"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+dependencies = [
+  "torch>=2.5",
+  "transformers>=4.46",
+  "tokenizers>=0.20",
+  "bm25s>=0.3,<0.4",
+  "pyarrow>=17",
+  "datasets>=3.0",
+  "huggingface_hub>=0.26",
+  "numpy",
+]
+
+[project.scripts]
+wiki-model = "wiki_model.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["wiki_model"]
+
+[tool.setuptools.package-data]
+wiki_model = ["topics.txt", "tok/tokenizer.json"]

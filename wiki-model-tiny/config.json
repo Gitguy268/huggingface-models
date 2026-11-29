@@ -1,0 +1,9 @@
+{
+ "vocab": 8192,
+ "dim": 320,
+ "layers": 8,
+ "heads": 8,
+ "hidden": 864,
+ "ctx": 384,
+ "rope_base": 10000.0
+}
