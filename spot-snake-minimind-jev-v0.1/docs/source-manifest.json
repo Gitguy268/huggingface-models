@@ -1,0 +1,27 @@
+{
+  "repo": "Lucasgitguy-co/spot-snake-minimind-jev-v0.1",
+  "reviewed_revision": "e3bf59d34b534cec9d373102f4a80c3b3212c58e",
+  "review_date": "2026-11-07",
+  "sources": [
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/spot-snake-minimind-jev-v0.1/blob/e3bf59d34b534cec9d373102f4a80c3b3212c58e/README.md",
+      "sha256": "3602f871df3ec70882cbcf9924c87a99481738cc353052bf55a8216e1f60638e"
+    },
+    {
+      "path": "metrics.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/spot-snake-minimind-jev-v0.1/blob/e3bf59d34b534cec9d373102f4a80c3b3212c58e/metrics.json",
+      "sha256": "3fc6a2d22e9653d8482bfa30cdbc46666973e0c8ded1da94d4fc8580dc074a5a"
+    },
+    {
+      "path": "training.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/spot-snake-minimind-jev-v0.1/blob/e3bf59d34b534cec9d373102f4a80c3b3212c58e/training.json",
+      "sha256": "2f9082866968157c3a59e0a0cf949adf8e411d31a1cc0aeb4c464385a685e0c8"
+    },
+    {
+      "path": "reload-check.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/spot-snake-minimind-jev-v0.1/blob/e3bf59d34b534cec9d373102f4a80c3b3212c58e/reload-check.json",
+      "sha256": "772b0261ea3daa05617a32744e0a2216a37ef033423bd533f00a6f2654c1ed47"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "out": "models/spot-snake-minimind-jev-v0.1",
+  "epochs": 5,
+  "limit": 0,
+  "eval_limit": 0,
+  "seed": 42,
+  "device": "mps",
+  "base_revision": "fa26d3e20fb7794da500f0311955606f820b6e90"
+}

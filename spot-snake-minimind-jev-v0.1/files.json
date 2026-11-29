@@ -1,0 +1,179 @@
+{
+ "name": "spot-snake-minimind-jev-v0.1",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/spot-snake-minimind-jev-v0.1",
+ "revision": "e71abb953c6eb2e826c8038ddd155bb1e896682c",
+ "license": "mit",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 1278,
+   "sha256": "e4b280837e66ea1b7eaed5b2811d66b6c407e3a1b61f055070852640b6476b11",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 370,
+   "sha256": "549a8f7d3942cf6cae9dfe3242c476c8d95d132967b02f8b3b28a2e21199c8e3",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 3285,
+   "sha256": "0fe1f7864a84e86b133c69754428245a4ed3da9f3032f997fdde204550578d1d",
+   "in": "git"
+  },
+  {
+   "path": "config.json",
+   "size": 236,
+   "sha256": "fa05e261db284c95a749172cb8a3a467281483bcb5254154603742edf0138148",
+   "in": "git"
+  },
+  {
+   "path": "docs/MODEL_INDEX.md",
+   "size": 9887,
+   "sha256": "1bc40deb445513e42b2f940dbf71ccbb40e79364e02517325cd2535d86c9b6fe",
+   "in": "git"
+  },
+  {
+   "path": "docs/citation.bib",
+   "size": 393,
+   "sha256": "8cbbb5b95881ab7bcca688fee6c61bd1da8b6664bab1e55323718d47647f17a1",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.md",
+   "size": 4066,
+   "sha256": "6f7d642699b05709bfca54b5a1b92ec071e8c89cb144ab761b01c80c549c0082",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.pdf",
+   "size": 6931,
+   "sha256": "fd4bc75014b90551b6960838c6ec78bdc1b92742ca3f814f2b2dd6edf4014ee6",
+   "in": "git"
+  },
+  {
+   "path": "docs/source-manifest.json",
+   "size": 1255,
+   "sha256": "148513f84ebc4b857fdd78fa5e354a1a4b9f4bbecd54525dd527b93421949c99",
+   "in": "git"
+  },
+  {
+   "path": "encoder/1_Pooling/config.json",
+   "size": 89,
+   "sha256": "6147ee30f9df2901f83bc99fbbae3951a64ba3333db85252164c0e849888a67b",
+   "in": "git"
+  },
+  {
+   "path": "encoder/2_Normalize/config.json",
+   "size": 97,
+   "sha256": "cdb09dfca347a56aa2d691744e38d5ad3c7cbc2834e7181272b9a15328b82524",
+   "in": "git"
+  },
+  {
+   "path": "encoder/README.md",
+   "size": 27670,
+   "sha256": "c48a4eeea77f6b1d38b48ec1c5b8d4f86d5550cc43fa345a0db1b2ca1d082369",
+   "in": "git"
+  },
+  {
+   "path": "encoder/UPSTREAM_README.md",
+   "size": 27670,
+   "sha256": "c48a4eeea77f6b1d38b48ec1c5b8d4f86d5550cc43fa345a0db1b2ca1d082369",
+   "in": "git"
+  },
+  {
+   "path": "encoder/config.json",
+   "size": 823,
+   "sha256": "63276fde72bec5020929c878603f982b8aa78e2466743315095e0451b0ad8d82",
+   "in": "git"
+  },
+  {
+   "path": "encoder/config_sentence_transformers.json",
+   "size": 278,
+   "sha256": "30d8c4d4b495a25e7af10a0b8e27e7c29565b6ec5636d3404415aed4e0cde1d2",
+   "in": "git"
+  },
+  {
+   "path": "encoder/model.safetensors",
+   "size": 95823472,
+   "sha256": "d2896963db261678b0533fb9c52744856d7451d51700ff0f903c2adae355e76c",
+   "in": "release",
+   "assets": [
+    {
+     "name": "encoder__model.safetensors",
+     "size": 95823472,
+     "sha256": "d2896963db261678b0533fb9c52744856d7451d51700ff0f903c2adae355e76c"
+    }
+   ]
+  },
+  {
+   "path": "encoder/modules.json",
+   "size": 413,
+   "sha256": "3d02572a0455b832de67fb8e63a54981bc7e8b46e337c95e917bd8122a533bfd",
+   "in": "git"
+  },
+  {
+   "path": "encoder/sentence_bert_config.json",
+   "size": 241,
+   "sha256": "3084164002c0bca01b0259c5327123803fce32e660a57feb93184ffead186fc8",
+   "in": "git"
+  },
+  {
+   "path": "encoder/tokenizer.json",
+   "size": 439510,
+   "sha256": "d77ced00e91e834bf10207ec7dd1bdf0730baeae64b9ea9731cec3ad1bd69b9c",
+   "in": "git"
+  },
+  {
+   "path": "encoder/tokenizer_config.json",
+   "size": 444,
+   "sha256": "ee5bf46195cef8965d4aa6d979117afea0748da0029022cbe94582c282eb1436",
+   "in": "git"
+  },
+  {
+   "path": "head.safetensors",
+   "size": 789972,
+   "sha256": "73b8b4885549cbdce3016bb7163f6bbb99590d6c418d558c2c44800f9dc13473",
+   "in": "release",
+   "assets": [
+    {
+     "name": "head.safetensors",
+     "size": 789972,
+     "sha256": "73b8b4885549cbdce3016bb7163f6bbb99590d6c418d558c2c44800f9dc13473"
+    }
+   ]
+  },
+  {
+   "path": "licenses/BGE-MIT.txt",
+   "size": 1065,
+   "sha256": "587a673933425dbc36ec61268d3b954051b2d3ef3c9b322ede357976055ffdd5",
+   "in": "git"
+  },
+  {
+   "path": "licenses/minimind-MIT.txt",
+   "size": 1074,
+   "sha256": "651857b8350dbb264677ddd01b2d91d30385f9b29f36bc90b6e648ef9e73984d",
+   "in": "git"
+  },
+  {
+   "path": "metrics.json",
+   "size": 617,
+   "sha256": "3fc6a2d22e9653d8482bfa30cdbc46666973e0c8ded1da94d4fc8580dc074a5a",
+   "in": "git"
+  },
+  {
+   "path": "reload-check.json",
+   "size": 2674,
+   "sha256": "772b0261ea3daa05617a32744e0a2216a37ef033423bd533f00a6f2654c1ed47",
+   "in": "git"
+  },
+  {
+   "path": "training.json",
+   "size": 195,
+   "sha256": "2f9082866968157c3a59e0a0cf949adf8e411d31a1cc0aeb4c464385a685e0c8",
+   "in": "git"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "dim": 512,
+  "encoder": "encoder",
+  "encoder_id": "BAAI/bge-small-zh-v1.5",
+  "encoder_revision": "7999e1d3359715c523056ef9478215996d62a620",
+  "temperature": 1.0,
+  "calibrated": false,
+  "task": "spot-snake-candidate-ranking"
+}
