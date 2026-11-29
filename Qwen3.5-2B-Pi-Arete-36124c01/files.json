@@ -1,0 +1,87 @@
+{
+ "name": "Qwen3.5-2B-Pi-Arete-36124c01",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/Qwen3.5-2B-Pi-Arete-36124c01",
+ "revision": "f3533eee785334d66849c7ebda02c8643f6b758c",
+ "license": null,
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 11544,
+   "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 2646,
+   "sha256": "58c52338f63e737978a5500e18e68a2823069eace7857cde35c33ecab4b2b967",
+   "in": "git"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 586,
+   "sha256": "a7c16d9da42423d20215696309dbdea4e9fdcfb70851a2cb2658a7b6a4524318",
+   "in": "git"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 7755,
+   "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+   "in": "git"
+  },
+  {
+   "path": "config.json",
+   "size": 1757,
+   "sha256": "2a9b4d2c5e5015c3f7af397d62e63f113847f7689be06dc91eed02b4148b1f55",
+   "in": "git"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 190,
+   "sha256": "9638e9d8e285a156b961f3bdcae08752220a71d9a7c49a1a3fb2eab7f91b8474",
+   "in": "git"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 3763687248,
+   "sha256": "0604929e57d758574a6d6e046d9d5a424c9da2a262d6b879a0f88f228d3c2011",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model.safetensors.part00",
+     "size": 1900000000,
+     "sha256": "7ee8e26cf75754b5a0fb62e72b75838049e6046939b61887b995be52488b6fc2"
+    },
+    {
+     "name": "model.safetensors.part01",
+     "size": 1863687248,
+     "sha256": "d81055fd518c26fefaa2a6e4842417bde1e8c006f09f2ec60891507857805493"
+    }
+   ]
+  },
+  {
+   "path": "pi-models.json",
+   "size": 320,
+   "sha256": "1716b153b0eb257685617e1408a232437d2258d69307c8b797b07e548f642f92",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 19989339,
+   "sha256": "a5cd9732badce41de57e6efce8302930ded1c1188c5f81feb2bd6c24c4a1941f",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 1464,
+   "sha256": "6fc30221b0ec773811dfa2a04ebf0eec1a7e36a3bb1698888e28b38eabc1126c",
+   "in": "git"
+  },
+  {
+   "path": "training.json",
+   "size": 1850,
+   "sha256": "a123a334a4ce793ff798d1cb4459530779aeef4c5b31b54bb7dce3e0e7135479",
+   "in": "git"
+  }
+ ]
+}
