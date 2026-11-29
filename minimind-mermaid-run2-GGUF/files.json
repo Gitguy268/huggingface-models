@@ -1,0 +1,78 @@
+{
+ "name": "minimind-mermaid-run2-GGUF",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/minimind-mermaid-run2-GGUF",
+ "revision": "c3c195a0b19ccfb39d848434c45662a24121f328",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 451,
+   "sha256": "67174d1808d966202d61b832f904ddeab8bd1c683a2dec4322cdd836ab5951a6",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 2029,
+   "sha256": "90c2aa06d48cabe9be423ef57ac5e5585e5695c84ce4f247aaee54283c8f58e7",
+   "in": "git"
+  },
+  {
+   "path": "convert_with_pre.py",
+   "size": 921,
+   "sha256": "60dc205484b3ca1daf84c4128fb58518fab55c735ec1acfb9ed8e6969f0aaf46",
+   "in": "git"
+  },
+  {
+   "path": "licenses/MiniMind-APACHE-2.0.txt",
+   "size": 11357,
+   "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+   "in": "git"
+  },
+  {
+   "path": "minimind-mermaid-run2-F16.gguf",
+   "size": 128093888,
+   "sha256": "1551a276e1e02518d30e486facfd76ec7b29a3b88b87848080d3da6f9b281995",
+   "in": "release",
+   "assets": [
+    {
+     "name": "minimind-mermaid-run2-F16.gguf",
+     "size": 128093888,
+     "sha256": "1551a276e1e02518d30e486facfd76ec7b29a3b88b87848080d3da6f9b281995"
+    }
+   ]
+  },
+  {
+   "path": "minimind-mermaid-run2-Q4_K_M.gguf",
+   "size": 42481856,
+   "sha256": "f4cfc2bf99773efc85cecd3c8b9b782683404cd49528f0f2ca05312565a7314a",
+   "in": "release",
+   "assets": [
+    {
+     "name": "minimind-mermaid-run2-Q4_K_M.gguf",
+     "size": 42481856,
+     "sha256": "f4cfc2bf99773efc85cecd3c8b9b782683404cd49528f0f2ca05312565a7314a"
+    }
+   ]
+  },
+  {
+   "path": "minimind-mermaid-run2-Q8_0.gguf",
+   "size": 68189888,
+   "sha256": "822be82b41cb6e27daea103291fee80908558745d6559ebfd75964961bc5218d",
+   "in": "release",
+   "assets": [
+    {
+     "name": "minimind-mermaid-run2-Q8_0.gguf",
+     "size": 68189888,
+     "sha256": "822be82b41cb6e27daea103291fee80908558745d6559ebfd75964961bc5218d"
+    }
+   ]
+  }
+ ]
+}
