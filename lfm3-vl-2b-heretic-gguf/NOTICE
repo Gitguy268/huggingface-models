@@ -1,0 +1,7 @@
+LFM3-VL 2B Heretic — GGUF Q4_K_M
+Published by Lucasgitguy-co.
+
+Derived from the LiquidAI/LFM3-VL-2B model family.
+Upstream: https://huggingface.co/LiquidAI/LFM3-VL-2B
+
+2026-11-01: documentation, license declarations, and repository guides added/updated. Existing derived model weights and dataset contents were not modified by this update.

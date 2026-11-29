@@ -1,0 +1,22 @@
+{
+  "repo": "Lucasgitguy-co/lfm3-vl-2b-heretic-gguf",
+  "reviewed_revision": "8b19dd4fc3bc8f7df18fb6665426955177340259",
+  "review_date": "2026-11-07",
+  "sources": [
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/lfm3-vl-2b-heretic-gguf/blob/8b19dd4fc3bc8f7df18fb6665426955177340259/README.md",
+      "sha256": "01af1138d74397ac0a5d4b0c75bc6da7d852a96e6ca1cd83916ce84f5fea81f6"
+    },
+    {
+      "path": "docs/PROVENANCE.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/lfm3-vl-2b-heretic-gguf/blob/8b19dd4fc3bc8f7df18fb6665426955177340259/docs/PROVENANCE.md",
+      "sha256": "074517a6e1dbdfba0f59c92f60bec0ff3d3f57475a077aecb41c6c94d0e40d3c"
+    },
+    {
+      "path": "docs/USAGE.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/lfm3-vl-2b-heretic-gguf/blob/8b19dd4fc3bc8f7df18fb6665426955177340259/docs/USAGE.md",
+      "sha256": "478af5a35a7742ca151aa83d8bc14b0c6621cff21d8da6d4f15641db0b666c4d"
+    }
+  ]
+}

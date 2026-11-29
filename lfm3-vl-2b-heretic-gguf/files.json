@@ -1,0 +1,132 @@
+{
+ "name": "lfm3-vl-2b-heretic-gguf",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/lfm3-vl-2b-heretic-gguf",
+ "revision": "4adc91cbdfd68fd1b502e3619066725fb3d9ae7f",
+ "license": "lfm-open-license-v1.0",
+ "files": [
+  {
+   "path": "CHANGELOG.md",
+   "size": 293,
+   "sha256": "b399b682573e0b01bdd0948549a838f475650cdc9f0633e6db30e2b05056a673",
+   "in": "git"
+  },
+  {
+   "path": "LICENSE",
+   "size": 10574,
+   "sha256": "30adf9d6478191fb87f2424f63ba0728598335aaf99cd2848ef17e8e545fe94b",
+   "in": "git"
+  },
+  {
+   "path": "LICENSE-APACHE-2.0",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 342,
+   "sha256": "cd887e9b11530c112613915c7c0c6d86e6d2dc4f70d765a5c44edb3a7760ed23",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 4577,
+   "sha256": "f8d84888a4b7096397015dcde9084b4ef2b03dab53b5cb2930e88a2914103234",
+   "in": "git"
+  },
+  {
+   "path": "docs/FILE_STRUCTURE.md",
+   "size": 802,
+   "sha256": "34879b24976e71b66ac7cb3488e663ecc197437bff8787ea737ac7ea6b57ad21",
+   "in": "git"
+  },
+  {
+   "path": "docs/MODEL_INDEX.md",
+   "size": 9887,
+   "sha256": "1bc40deb445513e42b2f940dbf71ccbb40e79364e02517325cd2535d86c9b6fe",
+   "in": "git"
+  },
+  {
+   "path": "docs/PROVENANCE.md",
+   "size": 1237,
+   "sha256": "074517a6e1dbdfba0f59c92f60bec0ff3d3f57475a077aecb41c6c94d0e40d3c",
+   "in": "git"
+  },
+  {
+   "path": "docs/USAGE.md",
+   "size": 5116,
+   "sha256": "478af5a35a7742ca151aa83d8bc14b0c6621cff21d8da6d4f15641db0b666c4d",
+   "in": "git"
+  },
+  {
+   "path": "docs/citation.bib",
+   "size": 361,
+   "sha256": "38baed67f8f065fc31e08bb12a36b190e90d85c8398f6d64a1a47bde20874f99",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.md",
+   "size": 3625,
+   "sha256": "6abbcdf31ae6f79af019e0da52979c175fe4f6ef3d94a4fb0c5c9c27ea6b808a",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.pdf",
+   "size": 6192,
+   "sha256": "8cf8ef660a2288a0fea573bd4bed288671b2ca83ebcfef97474790fe0a161bd8",
+   "in": "git"
+  },
+  {
+   "path": "docs/source-manifest.json",
+   "size": 969,
+   "sha256": "f87153b0810562a1dc49c8236c4b07eabb7317e4a98a2f43cb59d4010069fa5a",
+   "in": "git"
+  },
+  {
+   "path": "gguf_bundle.py",
+   "size": 6661,
+   "sha256": "0e405ce3f184f77938617bb6bc5afaaa2647c3d7a6e4682483a22d5df6bef1b3",
+   "in": "git"
+  },
+  {
+   "path": "lfm3-vl-2b-heretic-Q4_K_M.gguf",
+   "size": 1099627104,
+   "sha256": "47e16455993090674dd0c29ff13604733dc723794c72170b113662705af1ed89",
+   "in": "release",
+   "assets": [
+    {
+     "name": "lfm3-vl-2b-heretic-Q4_K_M.gguf",
+     "size": 1099627104,
+     "sha256": "47e16455993090674dd0c29ff13604733dc723794c72170b113662705af1ed89"
+    }
+   ]
+  },
+  {
+   "path": "lfm3-vl-2b-heretic-bundle.gguf",
+   "size": 1478623232,
+   "sha256": "e8188fd17da6a23f3c6def95043fd5d20f6b94b81508873de3832be4279c1469",
+   "in": "release",
+   "assets": [
+    {
+     "name": "lfm3-vl-2b-heretic-bundle.gguf",
+     "size": 1478623232,
+     "sha256": "e8188fd17da6a23f3c6def95043fd5d20f6b94b81508873de3832be4279c1469"
+    }
+   ]
+  },
+  {
+   "path": "mmproj-lfm3-vl-2b-heretic-f16.gguf",
+   "size": 378995296,
+   "sha256": "2a10ece7119c3c2deed69a7370a1166418da72716aef75170374e6d970b04690",
+   "in": "release",
+   "assets": [
+    {
+     "name": "mmproj-lfm3-vl-2b-heretic-f16.gguf",
+     "size": 378995296,
+     "sha256": "2a10ece7119c3c2deed69a7370a1166418da72716aef75170374e6d970b04690"
+    }
+   ]
+  }
+ ]
+}
