@@ -1,0 +1,75 @@
+{
+ "name": "K2-Horizon-4x0.9B-MoE-Cyber-MLX-8bit",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-Cyber-MLX-8bit",
+ "revision": "16b8184320bcbb40348edfb7bbbe443a08b16f26",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "README.md",
+   "size": 5658,
+   "sha256": "32179d2a24577bb47255597a34b5621bc10272d21fa400e79eeefae3af2d7ffb",
+   "in": "git"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 53253,
+   "sha256": "6b615250145a527e32597d94777692badb01327dac7b9046f6d1a0d5d69443d8",
+   "in": "git"
+  },
+  {
+   "path": "config.json",
+   "size": 1879,
+   "sha256": "50b12da15f9d5bb23fdc45337aec5c3929d6ce0096cfbcd22cbd165ae82d2b87",
+   "in": "git"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 65,
+   "sha256": "17e92859fde6f5405baa7d08b5e3c65244a98fe07767b274bc39d05407a44b0f",
+   "in": "git"
+  },
+  {
+   "path": "k2_horizon_mlx.py",
+   "size": 9707,
+   "sha256": "3e9220a1fe05bcf515b65c54d991bf099c2e534dcab5bf98c08ee60f8049acd2",
+   "in": "git"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 3251856484,
+   "sha256": "1fda2718a0d5dec5735eb393f09c1ae12f6ee842a2a6ccfb8c9fee1daa044919",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model.safetensors.part00",
+     "size": 1900000000,
+     "sha256": "5c650cfc6ea2745e479bfecff33f5f06507220770995ff9443f3c9481bf12749"
+    },
+    {
+     "name": "model.safetensors.part01",
+     "size": 1351856484,
+     "sha256": "7cb710368653560dcc071467280c396df406128cc043fc8812d4f25509cdaaf5"
+    }
+   ]
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 50455,
+   "sha256": "2548a01b72effa7e924fed68d09b357d360c07b1f0821f41320da756152205ad",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 4948076,
+   "sha256": "9302db586d3264f000c37d49b546934d011e5768e6681a6fd2755fe6ce317a21",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 364,
+   "sha256": "00e0117f66a61e14a9b1fcea93bd82b6147b3d099fa5331cc807df405da3d1e6",
+   "in": "git"
+  }
+ ]
+}
