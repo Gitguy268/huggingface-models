@@ -1,0 +1,6 @@
+{"test": "FLEURS en_us validation, 149 clips, whisper.cpp 1.0.0 whisper-server, beam 5, English normaliser WER",
+ "wer": {"q8_0": 5.211, "q4_k": 5.539, "q3_k": 5.9, "q2_k": 99.853},
+ "q2_k_note": "broken: outputs '... ... ...' (135 clips scored before it was stopped)",
+ "rule": "smallest quant within 0.2 WER of q8_0", "chosen": "q8_0",
+ "also": {"q8_0_greedy_beam1": 5.277, "seconds_149_clips": {"q8_0_beam5": 202, "q8_0_beam1": 185, "q4_k": 267, "q3_k": 258}},
+ "source": "oxide-lab/whisper-large-v3-turbo-GGUF whisper.cpp/whisper-large-v3-turbo-q8_0.gguf"}

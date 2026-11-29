@@ -1,0 +1,101 @@
+{
+  "rule": "when (vs BF16 + f16 mmproj, which itself fails gates): no gate that BF16 passes fails, and G1/G2 WERs are within 0.5 points of BF16.",
+  "bf16": {
+    "G1_dis_wer_vs_clean": 6.373,
+    "G2_fleurs-en-test_wer": 8.808,
+    "G2_ls-clean-300_wer": 3.417
+  },
+  "text": {
+    "Q8_0": {
+      "pass": true,
+      "size_mb": 834,
+      "G1": true,
+      "G2_fleurs-en-test": false,
+      "G2_ls-clean-300": true,
+      "G3": false,
+      "G1_dis_wer_vs_clean_vs_bf16": -0.02,
+      "G2_fleurs-en-test_wer_vs_bf16": -0.013,
+      "G2_ls-clean-300_wer_vs_bf16": -0.059,
+      "G1_dis_wer_vs_clean": 6.353,
+      "G2_fleurs-en-test_wer": 8.795,
+      "G2_ls-clean-300_wer": 3.358,
+      "G3_prompts_kept_pct": 64.95
+    },
+    "Q6_K": {
+      "pass": true,
+      "size_mb": 647,
+      "G1": true,
+      "G2_fleurs-en-test": false,
+      "G2_ls-clean-300": true,
+      "G3": false,
+      "G1_dis_wer_vs_clean_vs_bf16": -0.04,
+      "G2_fleurs-en-test_wer_vs_bf16": 0.039,
+      "G2_ls-clean-300_wer_vs_bf16": 0.0,
+      "G1_dis_wer_vs_clean": 6.333,
+      "G2_fleurs-en-test_wer": 8.847,
+      "G2_ls-clean-300_wer": 3.417,
+      "G3_prompts_kept_pct": 65.98
+    },
+    "Q5_K_M": {
+      "pass": true,
+      "size_mb": 593,
+      "G1": true,
+      "G2_fleurs-en-test": false,
+      "G2_ls-clean-300": true,
+      "G3": false,
+      "G1_dis_wer_vs_clean_vs_bf16": -0.04,
+      "G2_fleurs-en-test_wer_vs_bf16": -0.09,
+      "G2_ls-clean-300_wer_vs_bf16": 0.0,
+      "G1_dis_wer_vs_clean": 6.333,
+      "G2_fleurs-en-test_wer": 8.718,
+      "G2_ls-clean-300_wer": 3.417,
+      "G3_prompts_kept_pct": 64.43
+    },
+    "Q4_K_M": {
+      "pass": false,
+      "size_mb": 542,
+      "G1": false,
+      "G2_fleurs-en-test": false,
+      "G2_ls-clean-300": true,
+      "G3": false,
+      "G1_dis_wer_vs_clean_vs_bf16": 1.902,
+      "G2_fleurs-en-test_wer_vs_bf16": 0.428,
+      "G2_ls-clean-300_wer_vs_bf16": 0.02,
+      "G1_dis_wer_vs_clean": 8.275,
+      "G2_fleurs-en-test_wer": 9.236,
+      "G2_ls-clean-300_wer": 3.437,
+      "G3_prompts_kept_pct": 63.4
+    }
+  },
+  "mmproj": {
+    "q8_0": {
+      "pass": true,
+      "with": "Q5_K_M",
+      "size_mb": 736,
+      "G1": true,
+      "G2_fleurs-en-test": false,
+      "G2_ls-clean-300": true,
+      "G3": false,
+      "G1_dis_wer_vs_clean_vs_bf16": -0.02,
+      "G2_fleurs-en-test_wer_vs_bf16": -0.026,
+      "G2_ls-clean-300_wer_vs_bf16": 0.02,
+      "G1_dis_wer_vs_clean": 6.353,
+      "G2_fleurs-en-test_wer": 8.782,
+      "G2_ls-clean-300_wer": 3.437
+    },
+    "f16": {
+      "size_mb": 1367
+    }
+  },
+  "text_recommended": "Q5_K_M",
+  "mmproj_recommended": "q8_0",
+  "recommended_pair": [
+    "Turbo-Kev-Dictate-Q5_K_M.gguf",
+    "mmproj-Turbo-Kev-Dictate-q8_0.gguf"
+  ],
+  "bundle": {
+    "file": "Turbo-Kev-Dictate-bundle.gguf",
+    "size_mb": 1328,
+    "unpack_byte_identical": true
+  }
+}

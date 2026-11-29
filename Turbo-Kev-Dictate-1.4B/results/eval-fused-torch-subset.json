@@ -1,0 +1,35 @@
+{
+  "label": "fused-torch-subset",
+  "args": {
+    "label": "fused-torch-subset",
+    "text_model": "models/kev-text",
+    "projector": "runs/proj/best/projector.safetensors",
+    "gguf": null,
+    "mmproj": null,
+    "sets": [
+      "dis-test",
+      "fleurs-en-test",
+      "say-test"
+    ],
+    "limit": 30,
+    "baseline": "whisper",
+    "make_long": false
+  },
+  "n": 90,
+  "seconds": 221,
+  "scores": {
+    "G1_dis_wer_vs_clean": 5.818,
+    "G1_dis_wer_vs_verbatim": 15.974,
+    "G2_fleurs-en-test_wer": 14.164,
+    "G3_prompts_kept_pct": 66.67,
+    "G3_prompts_longer_than_1.3x": 0,
+    "G3_prompt_wer": 10.54,
+    "G1_rel_improvement": 43.59,
+    "gates": {
+      "G1": true,
+      "G2_fleurs-en-test": false,
+      "G3": false
+    },
+    "pass": false
+  }
+}

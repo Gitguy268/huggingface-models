@@ -1,0 +1,37 @@
+{
+  "label": "fused",
+  "args": {
+    "label": "fused",
+    "text_model": null,
+    "projector": null,
+    "gguf": "out/turbo-kev-gguf/Turbo-Kev-Dictate-BF16.gguf",
+    "mmproj": "out/turbo-kev-gguf/mmproj-Turbo-Kev-Dictate-f16.gguf",
+    "sets": null,
+    "limit": null,
+    "baseline": "whisper",
+    "make_long": false
+  },
+  "n": 1338,
+  "seconds": 3608,
+  "scores": {
+    "G1_dis_wer_vs_clean": 6.373,
+    "G1_dis_wer_vs_verbatim": 15.109,
+    "G2_fleurs-en-test_wer": 8.808,
+    "G2_ls-clean-300_wer": 3.417,
+    "G3_prompts_kept_pct": 64.95,
+    "G3_prompts_longer_than_1.3x": 1,
+    "G3_prompt_wer": 10.818,
+    "G5_long_wer": 30.846,
+    "G5_long_n": 6,
+    "info_multi_wer": 113.788,
+    "G1_rel_improvement": 38.21,
+    "gates": {
+      "G1": true,
+      "G2_fleurs-en-test": false,
+      "G2_ls-clean-300": true,
+      "G3": false,
+      "G5": false
+    },
+    "pass": false
+  }
+}

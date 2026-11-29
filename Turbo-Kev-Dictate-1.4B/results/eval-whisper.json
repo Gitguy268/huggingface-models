@@ -1,0 +1,28 @@
+{
+  "label": "whisper",
+  "args": {
+    "label": "whisper",
+    "text_model": null,
+    "projector": null,
+    "gguf": null,
+    "mmproj": null,
+    "sets": null,
+    "limit": null,
+    "baseline": "whisper",
+    "make_long": false
+  },
+  "n": 1338,
+  "seconds": 0,
+  "scores": {
+    "G1_dis_wer_vs_clean": 10.314,
+    "G1_dis_wer_vs_verbatim": 8.844,
+    "G2_fleurs-en-test_wer": 5.738,
+    "G2_ls-clean-300_wer": 1.846,
+    "G3_prompts_kept_pct": 46.39,
+    "G3_prompts_longer_than_1.3x": 1,
+    "G3_prompt_wer": 15.645,
+    "G5_long_wer": 11.642,
+    "G5_long_n": 6,
+    "info_multi_wer": 76.644
+  }
+}

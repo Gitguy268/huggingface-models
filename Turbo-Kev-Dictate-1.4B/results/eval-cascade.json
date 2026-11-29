@@ -1,0 +1,32 @@
+{
+  "label": "cascade",
+  "args": {
+    "label": "cascade",
+    "text_model": null,
+    "projector": null,
+    "gguf": "out/turbo-kev-gguf/Turbo-Kev-Dictate-BF16.gguf",
+    "mmproj": null,
+    "sets": null,
+    "limit": null,
+    "baseline": "whisper",
+    "make_long": false
+  },
+  "n": 1340,
+  "seconds": 918,
+  "scores": {
+    "G1_dis_wer_vs_clean": 5.49,
+    "G1_dis_wer_vs_verbatim": 13.724,
+    "G2_fleurs-en-test_wer": 5.738,
+    "G2_ls-clean-300_wer": 2.101,
+    "G4_textA_wer_vs_clean": 5.317,
+    "G4_textA_wer_vs_target": 4.413,
+    "G4_textD_kept_pct": 96.39,
+    "G1_rel_improvement": 46.77,
+    "gates": {
+      "G1": true,
+      "G2_fleurs-en-test": true,
+      "G2_ls-clean-300": true
+    },
+    "pass": true
+  }
+}

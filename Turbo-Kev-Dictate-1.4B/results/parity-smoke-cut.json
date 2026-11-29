@@ -1,0 +1,28 @@
+{
+  "label": "smoke-cut",
+  "pass": false,
+  "gguf": "out/smoke-gguf/Turbo-Kev-Dictate-BF16.gguf",
+  "mmproj": "out/smoke-gguf/mmproj-Turbo-Kev-Dictate-f16.gguf",
+  "mmproj_f32": "out/smoke-gguf/mmproj-Turbo-Kev-Dictate-f32.gguf",
+  "clips": [
+    {
+      "clip": "long/cut295",
+      "tokens_pre_equal": true,
+      "tokens_post_equal": true,
+      "audio_tokens_cpp": 187,
+      "audio_tokens_torch": 187,
+      "cos_min": 0.99151,
+      "cos_mean": 0.99994,
+      "metal_cos_min": 0.99758,
+      "metal_cos_mean": 0.99995,
+      "gen_len": 24,
+      "confident_steps": 19,
+      "confident_mismatch": [],
+      "use_mrope": true,
+      "audio_chunks": 1,
+      "cpp_text": "(00:00) (00:00) (00:00) (00",
+      "torch_tf_text": "(00:00) (00:00) (00:00) (00",
+      "pass": false
+    }
+  ]
+}

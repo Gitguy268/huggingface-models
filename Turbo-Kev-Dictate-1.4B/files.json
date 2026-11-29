@@ -1,0 +1,425 @@
+{
+ "name": "Turbo-Kev-Dictate-1.4B",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/Turbo-Kev-Dictate-1.4B",
+ "revision": "20149a3668ca2a90dda18c7b5ca467a9449f90ce",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "LICENSE-whisper-MIT.txt",
+   "size": 1063,
+   "sha256": "b5d65a59060e68c4ff940e1eddfa6f94b2d68fdf58ed7f4dd57721c997e35e9d",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 960,
+   "sha256": "7f892305085c3f67f290a6bc7f48eecfb7adb83dfba464e9a87bf8b61608f2a7",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 8668,
+   "sha256": "db3ec446106c70d9da38c5c5bb2540bbf077114f28a4f6b7bbd60219ecf30af8",
+   "in": "git"
+  },
+  {
+   "path": "code/GUIDE.md",
+   "size": 6687,
+   "sha256": "4ddd612355461e3024656896fc7f1dae6a75795eb3394bf2fca026a6761842c9",
+   "in": "git"
+  },
+  {
+   "path": "code/run.sh",
+   "size": 5587,
+   "sha256": "70d5ffe2240f68d6df332f032c2bc6a73a65d8c6f08ec280f701cd40f994ce8a",
+   "in": "git"
+  },
+  {
+   "path": "code/run_bg.sh",
+   "size": 1158,
+   "sha256": "d338e6d8e3a184fba60d95e0c82ac8799b911f1ca8890425cd3da1d531a97b2c",
+   "in": "git"
+  },
+  {
+   "path": "code/scripts/gate0_merge.py",
+   "size": 1114,
+   "sha256": "02958e67b4533637fd284306b1600a7aecd3a0569a76e018bf503551ee666f17",
+   "in": "git"
+  },
+  {
+   "path": "code/scripts/gguf_bundle.py",
+   "size": 6661,
+   "sha256": "0e405ce3f184f77938617bb6bc5afaaa2647c3d7a6e4682483a22d5df6bef1b3",
+   "in": "git"
+  },
+  {
+   "path": "code/scripts/parity.py",
+   "size": 6857,
+   "sha256": "a460e201d4d04d016384bdb037e27e2b388c431261ea9238cb4571ae407fa5ba",
+   "in": "git"
+  },
+  {
+   "path": "code/scripts/quants.py",
+   "size": 5588,
+   "sha256": "1f539fdd13d92510fdd8cda5d3f04c286d15bfdb221f384d8aa69a4db83db6c6",
+   "in": "git"
+  },
+  {
+   "path": "code/scripts/verify_bundles.py",
+   "size": 1320,
+   "sha256": "ad8146f0fae229fbae6f5641536c0ce76cc8bded2517a68381ae1baa28e5d717",
+   "in": "git"
+  },
+  {
+   "path": "code/tests/test_long_rows.py",
+   "size": 944,
+   "sha256": "5607a8e3183fbb119441f23ecc5391da05334959db1558fb5ab7c8b5252773eb",
+   "in": "git"
+  },
+  {
+   "path": "code/tests/test_release.py",
+   "size": 5999,
+   "sha256": "28c239702914178863cc61bf6cc3f2856b1cea853458cb25bab0be4b31c1eeb7",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/__init__.py",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/align.py",
+   "size": 7352,
+   "sha256": "f81fc1e66fa144c3d8a223f5a17ee98d568c451647157021341cefe13cd6c4fd",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/audio.py",
+   "size": 10913,
+   "sha256": "2da7fc958deed234be419e592dea880d323b19c38186e1d0ad90a5ced6e5ba7d",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/build_data.py",
+   "size": 6407,
+   "sha256": "2204971e77a6106c05d31a00c1efb6ef3809f3f52cbb1e20509c19165b6ac278",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/control.py",
+   "size": 5932,
+   "sha256": "9018c3bf678211627f0aeeeafe7895683dd77c0a77f4292242696585999e25f7",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/disfluency.py",
+   "size": 5810,
+   "sha256": "ded3b419cf15b28124da8545008df1a6de6d5ad657534b86af4164b4eac85635",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/evaluate.py",
+   "size": 14360,
+   "sha256": "60734f3243ca6c0287d37c0a3db696b52e1728e768f4d969d2d38ab037d17d2c",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/export.py",
+   "size": 4386,
+   "sha256": "d8b314fb5b4f400d69c96a5ca8800ef8208b8ed5dc2b2ce7eec017713a233051",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/kev_merge.py",
+   "size": 2148,
+   "sha256": "ed4a575fb473e2616c633e263d4d7d267979006074a37db703075bdee41650bb",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/langcheck.py",
+   "size": 2721,
+   "sha256": "5777468407769c0b313174ceb5e691391e3851e778f328f929a2ef06fee53add",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/lm.py",
+   "size": 1115,
+   "sha256": "0aba9af3162649250b9d8030ec066e78d5ab6cf9627d1c61efed6c5b3372632e",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/model.py",
+   "size": 4727,
+   "sha256": "85533e059e646d19a2a08f91a516736e35ca629c29316f5ae16902b7e4a3d8cd",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/paths.py",
+   "size": 537,
+   "sha256": "c0826445194146a779f8d452833f380f4d5f1332a802b760ff7376e940fd037c",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/prompt.py",
+   "size": 1992,
+   "sha256": "1283fa16bf805f0542fac5184c7fe1baf316c1563362b3c3e8018e5b31054558",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/publish.py",
+   "size": 4018,
+   "sha256": "45f45de3b55766629a51e878105807b3b4148ec9952b636f3582c85fc7553559",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/recovery.py",
+   "size": 2899,
+   "sha256": "d5c43ec9fe8ad622580c5aaafd48052fec1091ab2303b935caa4d937e022bf00",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/release.py",
+   "size": 27863,
+   "sha256": "ed2657da7e9f3584aa75191c49d0011d1f3bef4827cc95568286ed6a4f97cc9b",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/repair.py",
+   "size": 8899,
+   "sha256": "8590533a7b3dc5fb4756f0cf3a914833de9500c0e99f55995c13a42e28554caa",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/teacher.py",
+   "size": 4184,
+   "sha256": "877a999da3342a9d527570021ac8da1e2d4a577f21b4f019e80c4491297a3e91",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/train_audio.py",
+   "size": 12232,
+   "sha256": "a0ac87c6a7ceb323fcfefae51721fb2d6ac710fb7d11fc423fd3f78125dd51cf",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/train_text.py",
+   "size": 11085,
+   "sha256": "a6b618658f387a3091ae467e2eb7c3bdb423a63aca839daaee5637e1f548cf21",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/tts.py",
+   "size": 2744,
+   "sha256": "545e0d8dd018a1fa6129342e1c6c39eeebc678e65fa8a5cd3ee690f68106d5bc",
+   "in": "git"
+  },
+  {
+   "path": "code/tk/wer.py",
+   "size": 1202,
+   "sha256": "c4e0a41ccec6c643ff6c88c835315a9d982f62631f5e5092ad34a6ba4ea7191b",
+   "in": "git"
+  },
+  {
+   "path": "code/tools/tk_embd.cpp",
+   "size": 4904,
+   "sha256": "a42d3178da17a28f64fff89ef33e450d985c324def32a1089f4a12cc2be48dad",
+   "in": "git"
+  },
+  {
+   "path": "config.json",
+   "size": 1789,
+   "sha256": "b8171584736c1ded3925ae9b3614202f4b2275aefde05afcc179dc4ef895c352",
+   "in": "git"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 1450204128,
+   "sha256": "eae4e6c6769623ecdcec7410dfc367be24a0e5acc5d68d381180c2fbfe6c5bc0",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model.safetensors",
+     "size": 1450204128,
+     "sha256": "eae4e6c6769623ecdcec7410dfc367be24a0e5acc5d68d381180c2fbfe6c5bc0"
+    }
+   ]
+  },
+  {
+   "path": "results/eval-cascade.json",
+   "size": 730,
+   "sha256": "295a5997c8840847f25bf8aefc93622c351076925ff8d74dc73bf46050cc0b84",
+   "in": "git"
+  },
+  {
+   "path": "results/eval-fused-torch-subset.json",
+   "size": 766,
+   "sha256": "d3f73fe16c5fd43d58c91bb5722da665ca3bf0d6740fdeef3998574f05d68d9b",
+   "in": "git"
+  },
+  {
+   "path": "results/eval-fused.json",
+   "size": 892,
+   "sha256": "7425f6c683aeb39ad151f302e3d998b28e03915ab545968355003dc3c20b48ca",
+   "in": "git"
+  },
+  {
+   "path": "results/eval-gguf-Q4_K_M-f16.json",
+   "size": 957,
+   "sha256": "97374f14a8155f33d91a85f5bfdb6fa83ad7b7342a06fb19f1cffe88793c9ed9",
+   "in": "git"
+  },
+  {
+   "path": "results/eval-gguf-Q5_K_M-f16.json",
+   "size": 956,
+   "sha256": "2d142bc46759919be2fb974082034f47dd8db4bfa17a408fabb46ddde03f379c",
+   "in": "git"
+  },
+  {
+   "path": "results/eval-gguf-Q5_K_M-q8_0.json",
+   "size": 959,
+   "sha256": "78e0253399e91177abcd678cea8a6e1001479051bf4920fdcf4303018bde1a28",
+   "in": "git"
+  },
+  {
+   "path": "results/eval-gguf-Q6_K-f16.json",
+   "size": 950,
+   "sha256": "2a64eefbbfa880e09488dda760571b6956f7e9270fd63a070241a31088855284",
+   "in": "git"
+  },
+  {
+   "path": "results/eval-gguf-Q8_0-f16.json",
+   "size": 950,
+   "sha256": "b1924c9699b70be641b2802b8dac72c1056c718f6c296dc251e6f1d00545d4fc",
+   "in": "git"
+  },
+  {
+   "path": "results/eval-whisper.json",
+   "size": 604,
+   "sha256": "0d9c3371799b9d161bb56c085942c5d84ee6b5df9af3be5f3b2cd4b09e70116c",
+   "in": "git"
+  },
+  {
+   "path": "results/gate0.json",
+   "size": 450,
+   "sha256": "46935d176514672f5f3499e193e51de0432d247426eda6e5de7faf314421d4cc",
+   "in": "git"
+  },
+  {
+   "path": "results/parity-smoke-cut.json",
+   "size": 792,
+   "sha256": "7d30f65c5a437151bb2e368ee16190f63ef2ed0fa65e129e1cdd08105f90dcca",
+   "in": "git"
+  },
+  {
+   "path": "results/parity-smoke-long.json",
+   "size": 1969,
+   "sha256": "ee6bd29c21663e7571ffb47ae7a10232c794a7c9a4a5295e97807e4d31632c00",
+   "in": "git"
+  },
+  {
+   "path": "results/parity-smoke-rand.json",
+   "size": 1796,
+   "sha256": "d280353584ae1d4e423326189d459deeba06aadb463ec6feb468c1f2dbe1fda8",
+   "in": "git"
+  },
+  {
+   "path": "results/parity-trained.json",
+   "size": 3170,
+   "sha256": "749ec7c8758f48f65bad98d8b3423d0eb5eb348f134d5a023cb11b377f7efe2b",
+   "in": "git"
+  },
+  {
+   "path": "results/quants.json",
+   "size": 2844,
+   "sha256": "3168d69047ade0829bb0f9384df54b7a82acaf6532a4c107e9b3acbc44d293de",
+   "in": "git"
+  },
+  {
+   "path": "results/teacher-quant.json",
+   "size": 561,
+   "sha256": "d41d4c5cf1545de1ecdef9a9e1523371dc12f27996d572919c78554d1990e6a8",
+   "in": "git"
+  },
+  {
+   "path": "text/LICENSE",
+   "size": 11343,
+   "sha256": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+   "in": "git"
+  },
+  {
+   "path": "text/chat_template.jinja",
+   "size": 558,
+   "sha256": "2654a7abeb21f4cc06edfe193441dae3da1b16aa2b7a716fde8ede601791a483",
+   "in": "git"
+  },
+  {
+   "path": "text/config.json",
+   "size": 2907,
+   "sha256": "b90b86f35c8e6925ef74ee04d0e758f0a845c83a42089ad82bbaa948de9b4204",
+   "in": "git"
+  },
+  {
+   "path": "text/merges.txt",
+   "size": 3353259,
+   "sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+   "in": "git"
+  },
+  {
+   "path": "text/model.safetensors-00001-of-00001.safetensors",
+   "size": 1746942600,
+   "sha256": "a2856e4bb5a2ce76bed276a4121f70864e1273211d39ee42f36c64df1f640da3",
+   "in": "release",
+   "assets": [
+    {
+     "name": "text__model.safetensors-00001-of-00001.safetensors",
+     "size": 1746942600,
+     "sha256": "a2856e4bb5a2ce76bed276a4121f70864e1273211d39ee42f36c64df1f640da3"
+    }
+   ]
+  },
+  {
+   "path": "text/model.safetensors.index.json",
+   "size": 50900,
+   "sha256": "ce9a885efdf27d3664fdef5d512ad365216f1074051ef840c7cd8e5431495d0a",
+   "in": "git"
+  },
+  {
+   "path": "text/preprocessor_config.json",
+   "size": 390,
+   "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+   "in": "git"
+  },
+  {
+   "path": "text/tokenizer.json",
+   "size": 12807196,
+   "sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+   "in": "git"
+  },
+  {
+   "path": "text/tokenizer_config.json",
+   "size": 7708,
+   "sha256": "376b303057955de90952c6a672403539eb1f588547748168c17d2b8000b4f144",
+   "in": "git"
+  },
+  {
+   "path": "text/video_preprocessor_config.json",
+   "size": 386,
+   "sha256": "d039cd7d88b3502a99edd455496b75b44ecf7dd3b3669748bafac37e6cecc085",
+   "in": "git"
+  },
+  {
+   "path": "text/vocab.json",
+   "size": 6722759,
+   "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+   "in": "git"
+  }
+ ]
+}
