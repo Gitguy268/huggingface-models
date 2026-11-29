@@ -1,0 +1,3 @@
+third_party/if_functions.py: from allenai/open-instruct (Apache-2.0), unmodified.
+third_party/instructions*.py: from google-research/google-research instruction_following_eval (Apache-2.0); imports changed to relative.
+Everything else in this folder: Apache-2.0, written for this release.
