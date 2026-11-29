@@ -1,0 +1,106 @@
+{
+ "name": "wiki-model",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/wiki-model",
+ "revision": "83990dbd4dc9d9a107f2b62dc192be801139e960",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 10173,
+   "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 4691,
+   "sha256": "a7731661417103068744adf01c525378353e32707768b60e6249afc8ab1d1b06",
+   "in": "git"
+  },
+  {
+   "path": "config.json",
+   "size": 823,
+   "sha256": "2d24c895294dbaa188514a1fedb800af4f6db3c0d658972779b2c5021c8ad205",
+   "in": "git"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 111,
+   "sha256": "0b698db11d5efe1fd7e6c7300ad02fef168fbe3a357c1d65fd4bf9265827e645",
+   "in": "git"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 269060552,
+   "sha256": "7fe60e9b87978cbd9807d79243b028da38fe4da48ece4df3cf00b570b81060ed",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model.safetensors",
+     "size": 269060552,
+     "sha256": "7fe60e9b87978cbd9807d79243b028da38fe4da48ece4df3cf00b570b81060ed"
+    }
+   ]
+  },
+  {
+   "path": "pyproject.toml",
+   "size": 615,
+   "sha256": "235365f7fb00bd415ac86b6a1a0637c855fe50602a5c517d9dbdffd9bbcd42bd",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 3522871,
+   "sha256": "bf346d64f6f0fbcefb4c1b6928a98241467dff36c6fbae5fe1785c4ff90667f4",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 763,
+   "sha256": "0c7269d9ba79f0ec4c3bc92039df425e050af002e67b1988ed1e046178f7af68",
+   "in": "git"
+  },
+  {
+   "path": "wiki_model/__init__.py",
+   "size": 92,
+   "sha256": "50ebe21c37637a7015e82cd5fefe72f8dcf4170aa9af670a0a4483912707a8e3",
+   "in": "git"
+  },
+  {
+   "path": "wiki_model/__main__.py",
+   "size": 50,
+   "sha256": "6ce05b79ee1666025af142adc913f1d468781e77af67ae431fe163472a52fb3a",
+   "in": "git"
+  },
+  {
+   "path": "wiki_model/cli.py",
+   "size": 9638,
+   "sha256": "a8efcf80a5707578d53722fc308066afe292ee4a63b3a609259564a47ea44e2a",
+   "in": "git"
+  },
+  {
+   "path": "wiki_model/index.py",
+   "size": 4175,
+   "sha256": "9da779a74f731318b6af11bac6ae744fd43e69f6ec1599075cdbaab20943d181",
+   "in": "git"
+  },
+  {
+   "path": "wiki_model/model.py",
+   "size": 5639,
+   "sha256": "9bd8350199422b8045f095273f8fb9969946f1b9c02d47ac2b1f93ee3b2e18cc",
+   "in": "git"
+  },
+  {
+   "path": "wiki_model/prompts.py",
+   "size": 393,
+   "sha256": "151872b3eb12cb7a9852931f219adcada28b4271f89f67176ec44f291e345bb3",
+   "in": "git"
+  },
+  {
+   "path": "wiki_model/topics.txt",
+   "size": 37022,
+   "sha256": "17f857e0c9fe6e5d2b6de5b291853579203249c531bcaf3c379ca8a333282cf5",
+   "in": "git"
+  }
+ ]
+}
