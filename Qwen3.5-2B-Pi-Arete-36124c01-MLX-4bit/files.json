@@ -1,0 +1,82 @@
+{
+ "name": "Qwen3.5-2B-Pi-Arete-36124c01-MLX-4bit",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/Qwen3.5-2B-Pi-Arete-36124c01-MLX-4bit",
+ "revision": "9e701420c9eeec3cc1b49684aa18d6b48f4b0995",
+ "license": null,
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 11544,
+   "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 2733,
+   "sha256": "1ea4bb3ef064764db7ae6a3dd4a0a72997c509e7e25eaebe1d31b147b0342a6b",
+   "in": "git"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 601,
+   "sha256": "cb4a826a0dc062995f54e9c22e74bb816b6573a003de9e627517079063ba4768",
+   "in": "git"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 7755,
+   "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+   "in": "git"
+  },
+  {
+   "path": "config.json",
+   "size": 2197,
+   "sha256": "bb911d66289cbefdd0c37e10b96a3292672bae5329e725c97b5e837bb2678444",
+   "in": "git"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 190,
+   "sha256": "9638e9d8e285a156b961f3bdcae08752220a71d9a7c49a1a3fb2eab7f91b8474",
+   "in": "git"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 1059404429,
+   "sha256": "b20d7742cc31096eed1d8ede68d4e62d4fca68f814c2f34d45f6b15015049349",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model.safetensors",
+     "size": 1059404429,
+     "sha256": "b20d7742cc31096eed1d8ede68d4e62d4fca68f814c2f34d45f6b15015049349"
+    }
+   ]
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 60786,
+   "sha256": "0f3e25e8b0d783a6808ac27d8dca33875bbd9de77a782aa8d44946f062774e24",
+   "in": "git"
+  },
+  {
+   "path": "pi-models.json",
+   "size": 329,
+   "sha256": "04f4dbe4ca3c7fc8f3414a416b6787359287f567a0fe0f13fc899d1adffd613f",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 19989339,
+   "sha256": "a5cd9732badce41de57e6efce8302930ded1c1188c5f81feb2bd6c24c4a1941f",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 1502,
+   "sha256": "4d2fc7899270dc76b57a7aa1d5ec3234e6a25934c6e2aea6166f989f1d453892",
+   "in": "git"
+  }
+ ]
+}
