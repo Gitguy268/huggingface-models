@@ -1,0 +1,27 @@
+{
+  "repo": "Lucasgitguy-co/Qwen3.5-2B-Mermaid-MLX-LoRA",
+  "reviewed_revision": "0b0b4c16c0c1dacffdc38814bddf516a92b0577e",
+  "review_date": "2026-11-07",
+  "sources": [
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/Qwen3.5-2B-Mermaid-MLX-LoRA/blob/0b0b4c16c0c1dacffdc38814bddf516a92b0577e/README.md",
+      "sha256": "9c2463254d5dbc374de54237458a0fef7ce8dd36ef09ea9cba2f1d87673203fd"
+    },
+    {
+      "path": "evaluation.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/Qwen3.5-2B-Mermaid-MLX-LoRA/blob/0b0b4c16c0c1dacffdc38814bddf516a92b0577e/evaluation.json",
+      "sha256": "e68d4c8fe51959a54e034e6e0869313d21aaa63a20e3ecb8f2ab541d78ef31bf"
+    },
+    {
+      "path": "provenance.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/Qwen3.5-2B-Mermaid-MLX-LoRA/blob/0b0b4c16c0c1dacffdc38814bddf516a92b0577e/provenance.json",
+      "sha256": "7107b2e5e00d09e9b8dfc6cb00d1f838cfc705fb7519c699f93009f5340f1a8a"
+    },
+    {
+      "path": "environment.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/Qwen3.5-2B-Mermaid-MLX-LoRA/blob/0b0b4c16c0c1dacffdc38814bddf516a92b0577e/environment.json",
+      "sha256": "604166b870cf2e8c70f2db8e9f882ac81bbc3a0268970a164d23c5ca8ca321ac"
+    }
+  ]
+}

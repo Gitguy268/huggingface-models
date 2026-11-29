@@ -1,0 +1,100 @@
+{
+ "name": "Qwen3.5-2B-Mermaid-MLX-LoRA",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/Qwen3.5-2B-Mermaid-MLX-LoRA",
+ "revision": "7789686c87481cf30c8b7d5edc037a3501b38185",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 11544,
+   "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 2440,
+   "sha256": "9fa0bf602a7c03701f737dcbd014353a44ed791b55b84d11ba757bb85e8c4daa",
+   "in": "git"
+  },
+  {
+   "path": "adapter_config.json",
+   "size": 34956,
+   "sha256": "a3cfb1140229a08fcbc8224aca52b6256aa8ccf4e200011e5d7f318706a4bc62",
+   "in": "git"
+  },
+  {
+   "path": "adapters.safetensors",
+   "size": 33684820,
+   "sha256": "772973e06f35ccb0ee77712168d5021d710b671d6a5daba3360a7170a2519de2",
+   "in": "release",
+   "assets": [
+    {
+     "name": "adapters.safetensors",
+     "size": 33684820,
+     "sha256": "772973e06f35ccb0ee77712168d5021d710b671d6a5daba3360a7170a2519de2"
+    }
+   ]
+  },
+  {
+   "path": "docs/MODEL_INDEX.md",
+   "size": 9887,
+   "sha256": "1bc40deb445513e42b2f940dbf71ccbb40e79364e02517325cd2535d86c9b6fe",
+   "in": "git"
+  },
+  {
+   "path": "docs/USAGE.md",
+   "size": 3840,
+   "sha256": "4ee86c38423942ab3b9533573c116ca51c7e71e22624fb602dc63d7d9060a1f1",
+   "in": "git"
+  },
+  {
+   "path": "docs/citation.bib",
+   "size": 374,
+   "sha256": "dc3a8606ec19e6c123a884bd8dd330f82e62bdb6ece8fffb99209e6b3f5aaed2",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.md",
+   "size": 4325,
+   "sha256": "ea57a8a09b90634670be62fec4ee92e4104f3a43556be7aaaebc84bb568a5f4e",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.pdf",
+   "size": 7064,
+   "sha256": "cbe95510ca19f494b879633b6227784890874700985ab5d4c616047f8230bc8c",
+   "in": "git"
+  },
+  {
+   "path": "docs/source-manifest.json",
+   "size": 1258,
+   "sha256": "a9e954052bb967f35d852493b450de8849cbbd28041ba284c7ef877c34714fce",
+   "in": "git"
+  },
+  {
+   "path": "environment.json",
+   "size": 1785,
+   "sha256": "604166b870cf2e8c70f2db8e9f882ac81bbc3a0268970a164d23c5ca8ca321ac",
+   "in": "git"
+  },
+  {
+   "path": "evaluation.json",
+   "size": 4313,
+   "sha256": "e68d4c8fe51959a54e034e6e0869313d21aaa63a20e3ecb8f2ab541d78ef31bf",
+   "in": "git"
+  },
+  {
+   "path": "examples/run_mlx_adapter.py",
+   "size": 1123,
+   "sha256": "e0e10ca9a02b7a2596cdef077708b76924235ee544171d6d6e2a63966fc61e90",
+   "in": "git"
+  },
+  {
+   "path": "provenance.json",
+   "size": 546,
+   "sha256": "7107b2e5e00d09e9b8dfc6cb00d1f838cfc705fb7519c699f93009f5340f1a8a",
+   "in": "git"
+  }
+ ]
+}

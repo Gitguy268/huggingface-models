@@ -1,0 +1,14 @@
+{
+  "upstream": "Qwen/Qwen3.5-2B",
+  "mlx_model": "mlx-community/Qwen3.5-2B-4bit",
+  "mlx_revision": "674aaa7240b91e8012fcad5d791b7dfe5ba90207",
+  "mlx_vlm_commit": "4693cd0eaf022ae7ef61c6fdb55e17e6399879a7",
+  "dataset": "Lucasgitguy-co/mermaid-diagram-text-images",
+  "dataset_revision": "21bd67796259d0f5c8bf67d00f45f3d59ba8f73a",
+  "stage": "vision",
+  "seed": 42,
+  "loss": "assistant-completion-only SFT",
+  "quantization": "4-bit MLX base; LoRA rank 8, alpha 16",
+  "vision_tower": "frozen",
+  "training_does_not_prove_improvement": true
+}
