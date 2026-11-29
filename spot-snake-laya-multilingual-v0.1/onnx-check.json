@@ -1,0 +1,22 @@
+{
+  "graph": "model_fp16.onnx",
+  "provider": "CPUExecutionProvider",
+  "teacher_agreement": {
+    "test.jsonl": {
+      "en": {
+        "agreement": 1.0,
+        "rows": 1708
+      }
+    },
+    "challenge_test.jsonl": {
+      "en": {
+        "agreement": 1.0,
+        "rows": 800
+      },
+      "nl": {
+        "agreement": 0.99875,
+        "rows": 800
+      }
+    }
+  }
+}

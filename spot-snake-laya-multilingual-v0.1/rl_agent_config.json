@@ -1,0 +1,207 @@
+{
+  "encoder": "jhu-clsp/mmBERT-base",
+  "head_layers": 2,
+  "max_len": 1024,
+  "head_max_len": 256,
+  "max_prefixes": 6,
+  "act_costs": {
+    "escalate": 0.5
+  },
+  "cost_wrong_act": 3.0,
+  "amp_dtype": "bf16",
+  "model_name": "rl-agent",
+  "temperature": [
+    0.9999933242797852,
+    1.0,
+    1.0
+  ],
+  "training": {
+    "updates": 15987,
+    "epochs_completed": 4,
+    "hours": 4.97,
+    "world_size": 1,
+    "fine_tuned_from_checkpoint": false,
+    "laya_train": {
+      "epochs": 3,
+      "micro_batch": 4,
+      "grad_accum": 8,
+      "encoder_lr": 2.5e-05,
+      "head_lr": 0.0001,
+      "min_lr": 1e-06,
+      "weight_decay": 0.01,
+      "grad_clip": 1.0,
+      "loss": "rlcd",
+      "rl_samples": 4,
+      "sigma_start": 0.4,
+      "sigma_end": 0.1,
+      "w_sph": 0.75,
+      "w_rps": 1.0,
+      "shuffle_options": [
+        "choice"
+      ],
+      "option_layout": null,
+      "freeze_encoder": false,
+      "calib_max": 400,
+      "calib_frac": 0.1,
+      "calib_seed": 20260922,
+      "seed": 317,
+      "max_len": null,
+      "head_max_len": null,
+      "amp": null,
+      "gradient_checkpointing": true,
+      "log_every": 100,
+      "label_smoothing": 0.0,
+      "text_column": "text",
+      "label_column": "label",
+      "question_id": "label",
+      "instructions": null,
+      "eval_data": null,
+      "target_error": 0.1,
+      "min_abstain_n": 10
+    },
+    "laya_train_calibration": {
+      "choice": {
+        "items": 400,
+        "temperature": 0.9999933242797852,
+        "issues": [
+          "the fit came back unchanged at 1.0 (accuracy 0.95, mean confidence 0.965 on the calibration items), which usually means they gave it nothing to correct; this type's confidences are uncalibrated"
+        ],
+        "accuracy": 0.955,
+        "mean_confidence": 0.9653303622128994
+      },
+      "score": {
+        "items": 0,
+        "temperature": 1.0,
+        "issues": []
+      },
+      "noul": {
+        "items": 0,
+        "temperature": 1.0,
+        "issues": []
+      }
+    },
+    "train_report": {
+      "eval_source": "calibration_slice",
+      "eval_mode": "in_sample_calibration",
+      "is_held_out": false,
+      "eval_items": 400,
+      "note": "Metrics reflect in-sample calibration fit, not independent held-out evaluation. Provide --eval for held-out validation.",
+      "before": {
+        "items": 400,
+        "loss": 1.0971,
+        "accuracy": 0.5475,
+        "mean_confidence": 0.7309,
+        "ece": 0.2077,
+        "brier": 0.6066,
+        "brier_top1": 0.3018,
+        "by_type": {
+          "choice": {
+            "items": 400,
+            "loss": 1.0971,
+            "accuracy": 0.5475,
+            "mean_confidence": 0.7309,
+            "ece": 0.2077,
+            "brier": 0.6066,
+            "brier_top1": 0.3018
+          }
+        }
+      },
+      "after": {
+        "items": 400,
+        "loss": 0.0485,
+        "accuracy": 0.955,
+        "mean_confidence": 0.9653,
+        "ece": 0.0103,
+        "brier": 0.0,
+        "brier_top1": 0.0176,
+        "by_type": {
+          "choice": {
+            "items": 400,
+            "loss": 0.0485,
+            "accuracy": 0.955,
+            "mean_confidence": 0.9653,
+            "ece": 0.0103,
+            "brier": 0.0,
+            "brier_top1": 0.0176
+          }
+        }
+      },
+      "comparison": {
+        "delta_accuracy": 0.4075,
+        "delta_loss": -1.0486,
+        "delta_ece": -0.1974,
+        "delta_brier": -0.6066,
+        "delta_brier_top1": -0.2842,
+        "delta_mean_confidence": 0.2344
+      },
+      "calibration": {
+        "choice": {
+          "items": 400,
+          "temperature": 0.9999933242797852,
+          "issues": [
+            "the fit came back unchanged at 1.0 (accuracy 0.95, mean confidence 0.965 on the calibration items), which usually means they gave it nothing to correct; this type's confidences are uncalibrated"
+          ],
+          "accuracy": 0.955,
+          "mean_confidence": 0.9653303622128994
+        },
+        "score": {
+          "items": 0,
+          "temperature": 1.0,
+          "issues": []
+        },
+        "noul": {
+          "items": 0,
+          "temperature": 1.0,
+          "issues": []
+        }
+      },
+      "abstention_thresholds": {
+        "choice:2": 1.0,
+        "choice:3-5": 0.5022
+      },
+      "training": {
+        "epochs": 3,
+        "micro_batch": 4,
+        "grad_accum": 8,
+        "encoder_lr": 2.5e-05,
+        "head_lr": 0.0001,
+        "min_lr": 1e-06,
+        "weight_decay": 0.01,
+        "grad_clip": 1.0,
+        "loss": "rlcd",
+        "rl_samples": 4,
+        "sigma_start": 0.4,
+        "sigma_end": 0.1,
+        "w_sph": 0.75,
+        "w_rps": 1.0,
+        "shuffle_options": [
+          "choice"
+        ],
+        "option_layout": null,
+        "freeze_encoder": false,
+        "calib_max": 400,
+        "calib_frac": 0.1,
+        "calib_seed": 20260922,
+        "seed": 317,
+        "max_len": null,
+        "head_max_len": null,
+        "amp": null,
+        "gradient_checkpointing": true,
+        "log_every": 100,
+        "label_smoothing": 0.0,
+        "text_column": "text",
+        "label_column": "label",
+        "question_id": "label",
+        "instructions": null,
+        "eval_data": null,
+        "target_error": 0.1,
+        "min_abstain_n": 10
+      }
+    },
+    "abstention_thresholds": {
+      "choice:2": 1.0,
+      "choice:3-5": 0.5022
+    }
+  },
+  "fine_tuned": true
+}

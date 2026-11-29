@@ -1,0 +1,174 @@
+{
+ "name": "spot-snake-laya-multilingual-v0.1",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/spot-snake-laya-multilingual-v0.1",
+ "revision": "55fefe647b868d4e33ccbb9781e68cdcd6ec7756",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 10173,
+   "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 411,
+   "sha256": "e01f581a18c5a88b798021cc35c4e11904bb9337e0cadd81caab6798e647b82d",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 3874,
+   "sha256": "87c20151f7844afec5f3b374edbb8ace85107f1d494a4db0f985e6e578caa71e",
+   "in": "git"
+  },
+  {
+   "path": "config.json",
+   "size": 160,
+   "sha256": "7add7c041b53f7091e65908553af79ab3f077946e5f2312d510ae13b17c7c134",
+   "in": "git"
+  },
+  {
+   "path": "conversion/laya_eval.py",
+   "size": 2337,
+   "sha256": "0b27a1589c0a54cd103848df621d15d9af6d473ada0aaf636f9da838628de1bb",
+   "in": "git"
+  },
+  {
+   "path": "conversion/laya_export.py",
+   "size": 7260,
+   "sha256": "9ac77112d5aa6ec54b803ce6704ef8ab5efaaea66a2ac30ea757166380f3e1c4",
+   "in": "git"
+  },
+  {
+   "path": "conversion/laya_fp16.py",
+   "size": 2731,
+   "sha256": "b0512c0b222a4b1cd8537245d37621ef877fc0e3a2198f426fa19a5bf4dc7355",
+   "in": "git"
+  },
+  {
+   "path": "docs/MODEL_INDEX.md",
+   "size": 9887,
+   "sha256": "1bc40deb445513e42b2f940dbf71ccbb40e79364e02517325cd2535d86c9b6fe",
+   "in": "git"
+  },
+  {
+   "path": "docs/citation.bib",
+   "size": 400,
+   "sha256": "6cb4bdbe4053b96b999b401b20f960596eb1175176ff9f3b91153a4559f9dd66",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.md",
+   "size": 4292,
+   "sha256": "a8e14e2cd022866e29e1e0f55d79d5837efdd5e2d97c0b11115ae8ed2b597dcc",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.pdf",
+   "size": 6899,
+   "sha256": "d99518001b3a2faef1e29cf592f30eb662ed63445df9a74c11fe1b7a7b6b9dc3",
+   "in": "git"
+  },
+  {
+   "path": "docs/source-manifest.json",
+   "size": 1021,
+   "sha256": "a2bb7c91b6c17977a312bf7f423b7540a32b555fb2ef86613096febccf215815",
+   "in": "git"
+  },
+  {
+   "path": "encoder/config.json",
+   "size": 1939,
+   "sha256": "361c4272a584354ab2439579ddf91e8a88e16f5344b3dac93a84e761f036e843",
+   "in": "git"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 643835524,
+   "sha256": "5ecfb9e9c3807360b37b8f059c5174168ae047ad3a86fe4f5535d0935d5412bf",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model.safetensors",
+     "size": 643835524,
+     "sha256": "5ecfb9e9c3807360b37b8f059c5174168ae047ad3a86fe4f5535d0935d5412bf"
+    }
+   ]
+  },
+  {
+   "path": "onnx-check.json",
+   "size": 374,
+   "sha256": "25593fa59c2f5f4c3855543a203db4d1b198d71ce289206ee34056debe176b62",
+   "in": "git"
+  },
+  {
+   "path": "onnx/model_fp16.onnx",
+   "size": 3172891,
+   "sha256": "2d535d0321950078da062447d988a6df3f1a8d874a23b3db30feeb7db4b02b2a",
+   "in": "release",
+   "assets": [
+    {
+     "name": "onnx__model_fp16.onnx",
+     "size": 3172891,
+     "sha256": "2d535d0321950078da062447d988a6df3f1a8d874a23b3db30feeb7db4b02b2a"
+    }
+   ]
+  },
+  {
+   "path": "onnx/model_fp16.onnx.data",
+   "size": 643817472,
+   "sha256": "47bfbd264c80f0878f74f21f6a0dadca111cfe6eef79275052e21b3f5f81abc4",
+   "in": "release",
+   "assets": [
+    {
+     "name": "onnx__model_fp16.onnx.data",
+     "size": 643817472,
+     "sha256": "47bfbd264c80f0878f74f21f6a0dadca111cfe6eef79275052e21b3f5f81abc4"
+    }
+   ]
+  },
+  {
+   "path": "rl_agent_config.json",
+   "size": 5394,
+   "sha256": "3c921b8369cb74e82858f53c8f389746f6c6d4c531e3fa89157c23f80b40908c",
+   "in": "git"
+  },
+  {
+   "path": "spot-snake-test.json",
+   "size": 11261,
+   "sha256": "bc9089498c6808c8223da098aae091dbc6c3f96f2a6cef816164e9e34c95b980",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 34363285,
+   "sha256": "dbba919c6e5e492bc22beb80abb64e6fcc7e8744dc696e8388b8c977767afa4b",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer/tokenizer.json",
+   "size": 34363285,
+   "sha256": "dbba919c6e5e492bc22beb80abb64e6fcc7e8744dc696e8388b8c977767afa4b",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer/tokenizer_config.json",
+   "size": 624,
+   "sha256": "f2ff584a8f78ac9f3b6fd0afcf9ab310e41c2d445ef628f9ab4b0d594e992b7a",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 624,
+   "sha256": "f2ff584a8f78ac9f3b6fd0afcf9ab310e41c2d445ef628f9ab4b0d594e992b7a",
+   "in": "git"
+  },
+  {
+   "path": "train_report.json",
+   "size": 2783,
+   "sha256": "b5283d3db69877399090148a8c3196d23c20deb96f985d710d4e93bf6c8363ae",
+   "in": "git"
+  }
+ ]
+}

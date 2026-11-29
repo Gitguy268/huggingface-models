@@ -1,0 +1,368 @@
+{
+  "split": "test",
+  "rows_limit_per_split": 0,
+  "base_path": "../../base-laya",
+  "tuned_path": "runs/spot-snake-laya-multilingual-v0.1",
+  "base": {
+    "test": {
+      "all": {
+        "rows": 1708,
+        "teacher_agreement": 0.5357142857142857,
+        "heading_baseline": 0.9994145199063232,
+        "food_baseline": 0.4894613583138173,
+        "random_baseline": 0.49804839968774395,
+        "mean_choice_probability": 0.7475502341920375,
+        "ece_10_bins": 0.21269449648711944
+      },
+      "en": {
+        "rows": 1708,
+        "teacher_agreement": 0.5357142857142857,
+        "heading_baseline": 0.9994145199063232,
+        "food_baseline": 0.4894613583138173,
+        "random_baseline": 0.49804839968774395,
+        "mean_choice_probability": 0.7475502341920375,
+        "ece_10_bins": 0.21269449648711944
+      },
+      "en/legacy": {
+        "rows": 1708,
+        "teacher_agreement": 0.5357142857142857,
+        "heading_baseline": 0.9994145199063232,
+        "food_baseline": 0.4894613583138173,
+        "random_baseline": 0.49804839968774395,
+        "mean_choice_probability": 0.7475502341920375,
+        "ece_10_bins": 0.21269449648711944
+      },
+      "legacy": {
+        "rows": 1708,
+        "teacher_agreement": 0.5357142857142857,
+        "heading_baseline": 0.9994145199063232,
+        "food_baseline": 0.4894613583138173,
+        "random_baseline": 0.49804839968774395,
+        "mean_choice_probability": 0.7475502341920375,
+        "ece_10_bins": 0.21269449648711944
+      }
+    },
+    "challenge_test": {
+      "all": {
+        "rows": 1600,
+        "teacher_agreement": 0.468125,
+        "heading_baseline": 0.6275,
+        "food_baseline": 0.39,
+        "random_baseline": 0.445,
+        "mean_choice_probability": 0.7321202499999999,
+        "ece_10_bins": 0.26399525
+      },
+      "en": {
+        "rows": 800,
+        "teacher_agreement": 0.46875,
+        "heading_baseline": 0.6275,
+        "food_baseline": 0.39,
+        "random_baseline": 0.445,
+        "mean_choice_probability": 0.673381875,
+        "ece_10_bins": 0.204631875
+      },
+      "en/equal_room": {
+        "rows": 200,
+        "teacher_agreement": 0.63,
+        "heading_baseline": 1.0,
+        "food_baseline": 0.465,
+        "random_baseline": 0.3883333333333333,
+        "mean_choice_probability": 0.671923,
+        "ece_10_bins": 0.089712
+      },
+      "en/heading_loses": {
+        "rows": 200,
+        "teacher_agreement": 0.255,
+        "heading_baseline": 0.0,
+        "food_baseline": 0.165,
+        "random_baseline": 0.5325,
+        "mean_choice_probability": 0.6850799999999999,
+        "ece_10_bins": 0.432148
+      },
+      "en/heading_unavailable": {
+        "rows": 200,
+        "teacher_agreement": 0.415,
+        "heading_baseline": 0.51,
+        "food_baseline": 0.565,
+        "random_baseline": 0.5,
+        "mean_choice_probability": 0.6823965,
+        "ece_10_bins": 0.26739650000000004
+      },
+      "en/heading_wins": {
+        "rows": 200,
+        "teacher_agreement": 0.575,
+        "heading_baseline": 1.0,
+        "food_baseline": 0.365,
+        "random_baseline": 0.35916666666666663,
+        "mean_choice_probability": 0.654128,
+        "ece_10_bins": 0.12270099999999999
+      },
+      "equal_room": {
+        "rows": 400,
+        "teacher_agreement": 0.66,
+        "heading_baseline": 1.0,
+        "food_baseline": 0.465,
+        "random_baseline": 0.3883333333333333,
+        "mean_choice_probability": 0.7131515,
+        "ece_10_bins": 0.057305
+      },
+      "heading_loses": {
+        "rows": 400,
+        "teacher_agreement": 0.18,
+        "heading_baseline": 0.0,
+        "food_baseline": 0.165,
+        "random_baseline": 0.5325,
+        "mean_choice_probability": 0.7711807500000001,
+        "ece_10_bins": 0.59634925
+      },
+      "heading_unavailable": {
+        "rows": 400,
+        "teacher_agreement": 0.4775,
+        "heading_baseline": 0.51,
+        "food_baseline": 0.565,
+        "random_baseline": 0.5,
+        "mean_choice_probability": 0.7265887499999999,
+        "ece_10_bins": 0.24908874999999997
+      },
+      "heading_wins": {
+        "rows": 400,
+        "teacher_agreement": 0.555,
+        "heading_baseline": 1.0,
+        "food_baseline": 0.365,
+        "random_baseline": 0.35916666666666663,
+        "mean_choice_probability": 0.71756,
+        "ece_10_bins": 0.189495
+      },
+      "nl": {
+        "rows": 800,
+        "teacher_agreement": 0.4675,
+        "heading_baseline": 0.6275,
+        "food_baseline": 0.39,
+        "random_baseline": 0.445,
+        "mean_choice_probability": 0.790858625,
+        "ece_10_bins": 0.32335862499999996
+      },
+      "nl/equal_room": {
+        "rows": 200,
+        "teacher_agreement": 0.69,
+        "heading_baseline": 1.0,
+        "food_baseline": 0.465,
+        "random_baseline": 0.3883333333333333,
+        "mean_choice_probability": 0.75438,
+        "ece_10_bins": 0.06437999999999999
+      },
+      "nl/heading_loses": {
+        "rows": 200,
+        "teacher_agreement": 0.105,
+        "heading_baseline": 0.0,
+        "food_baseline": 0.165,
+        "random_baseline": 0.5325,
+        "mean_choice_probability": 0.8572815,
+        "ece_10_bins": 0.7605504999999999
+      },
+      "nl/heading_unavailable": {
+        "rows": 200,
+        "teacher_agreement": 0.54,
+        "heading_baseline": 0.51,
+        "food_baseline": 0.565,
+        "random_baseline": 0.5,
+        "mean_choice_probability": 0.770781,
+        "ece_10_bins": 0.230781
+      },
+      "nl/heading_wins": {
+        "rows": 200,
+        "teacher_agreement": 0.535,
+        "heading_baseline": 1.0,
+        "food_baseline": 0.365,
+        "random_baseline": 0.35916666666666663,
+        "mean_choice_probability": 0.7809919999999999,
+        "ece_10_bins": 0.269444
+      },
+      "language_pairs": {
+        "scenarios": 800,
+        "same_move": 0.6575
+      }
+    }
+  },
+  "tuned": {
+    "test": {
+      "all": {
+        "rows": 1708,
+        "teacher_agreement": 1.0,
+        "heading_baseline": 0.9994145199063232,
+        "food_baseline": 0.4894613583138173,
+        "random_baseline": 0.49804839968774395,
+        "mean_choice_probability": 1.0,
+        "ece_10_bins": 0.0
+      },
+      "en": {
+        "rows": 1708,
+        "teacher_agreement": 1.0,
+        "heading_baseline": 0.9994145199063232,
+        "food_baseline": 0.4894613583138173,
+        "random_baseline": 0.49804839968774395,
+        "mean_choice_probability": 1.0,
+        "ece_10_bins": 0.0
+      },
+      "en/legacy": {
+        "rows": 1708,
+        "teacher_agreement": 1.0,
+        "heading_baseline": 0.9994145199063232,
+        "food_baseline": 0.4894613583138173,
+        "random_baseline": 0.49804839968774395,
+        "mean_choice_probability": 1.0,
+        "ece_10_bins": 0.0
+      },
+      "legacy": {
+        "rows": 1708,
+        "teacher_agreement": 1.0,
+        "heading_baseline": 0.9994145199063232,
+        "food_baseline": 0.4894613583138173,
+        "random_baseline": 0.49804839968774395,
+        "mean_choice_probability": 1.0,
+        "ece_10_bins": 0.0
+      }
+    },
+    "challenge_test": {
+      "all": {
+        "rows": 1600,
+        "teacher_agreement": 0.999375,
+        "heading_baseline": 0.6275,
+        "food_baseline": 0.39,
+        "random_baseline": 0.445,
+        "mean_choice_probability": 0.9519506875,
+        "ece_10_bins": 0.0483219375
+      },
+      "en": {
+        "rows": 800,
+        "teacher_agreement": 1.0,
+        "heading_baseline": 0.6275,
+        "food_baseline": 0.39,
+        "random_baseline": 0.445,
+        "mean_choice_probability": 0.952665875,
+        "ece_10_bins": 0.047334125
+      },
+      "en/equal_room": {
+        "rows": 200,
+        "teacher_agreement": 1.0,
+        "heading_baseline": 1.0,
+        "food_baseline": 0.465,
+        "random_baseline": 0.3883333333333333,
+        "mean_choice_probability": 1.0,
+        "ece_10_bins": 0.0
+      },
+      "en/heading_loses": {
+        "rows": 200,
+        "teacher_agreement": 1.0,
+        "heading_baseline": 0.0,
+        "food_baseline": 0.165,
+        "random_baseline": 0.5325,
+        "mean_choice_probability": 0.8106635,
+        "ece_10_bins": 0.1893365
+      },
+      "en/heading_unavailable": {
+        "rows": 200,
+        "teacher_agreement": 1.0,
+        "heading_baseline": 0.51,
+        "food_baseline": 0.565,
+        "random_baseline": 0.5,
+        "mean_choice_probability": 1.0,
+        "ece_10_bins": 0.0
+      },
+      "en/heading_wins": {
+        "rows": 200,
+        "teacher_agreement": 1.0,
+        "heading_baseline": 1.0,
+        "food_baseline": 0.365,
+        "random_baseline": 0.35916666666666663,
+        "mean_choice_probability": 1.0,
+        "ece_10_bins": 0.0
+      },
+      "equal_room": {
+        "rows": 400,
+        "teacher_agreement": 1.0,
+        "heading_baseline": 1.0,
+        "food_baseline": 0.465,
+        "random_baseline": 0.3883333333333333,
+        "mean_choice_probability": 0.99958675,
+        "ece_10_bins": 0.00041325
+      },
+      "heading_loses": {
+        "rows": 400,
+        "teacher_agreement": 0.9975,
+        "heading_baseline": 0.0,
+        "food_baseline": 0.165,
+        "random_baseline": 0.5325,
+        "mean_choice_probability": 0.808216,
+        "ece_10_bins": 0.19370099999999998
+      },
+      "heading_unavailable": {
+        "rows": 400,
+        "teacher_agreement": 1.0,
+        "heading_baseline": 0.51,
+        "food_baseline": 0.565,
+        "random_baseline": 0.5,
+        "mean_choice_probability": 1.0,
+        "ece_10_bins": 0.0
+      },
+      "heading_wins": {
+        "rows": 400,
+        "teacher_agreement": 1.0,
+        "heading_baseline": 1.0,
+        "food_baseline": 0.365,
+        "random_baseline": 0.35916666666666663,
+        "mean_choice_probability": 1.0,
+        "ece_10_bins": 0.0
+      },
+      "nl": {
+        "rows": 800,
+        "teacher_agreement": 0.99875,
+        "heading_baseline": 0.6275,
+        "food_baseline": 0.39,
+        "random_baseline": 0.445,
+        "mean_choice_probability": 0.9512354999999999,
+        "ece_10_bins": 0.04930975
+      },
+      "nl/equal_room": {
+        "rows": 200,
+        "teacher_agreement": 1.0,
+        "heading_baseline": 1.0,
+        "food_baseline": 0.465,
+        "random_baseline": 0.3883333333333333,
+        "mean_choice_probability": 0.9991734999999999,
+        "ece_10_bins": 0.0008265
+      },
+      "nl/heading_loses": {
+        "rows": 200,
+        "teacher_agreement": 0.995,
+        "heading_baseline": 0.0,
+        "food_baseline": 0.165,
+        "random_baseline": 0.5325,
+        "mean_choice_probability": 0.8057684999999999,
+        "ece_10_bins": 0.19806549999999998
+      },
+      "nl/heading_unavailable": {
+        "rows": 200,
+        "teacher_agreement": 1.0,
+        "heading_baseline": 0.51,
+        "food_baseline": 0.565,
+        "random_baseline": 0.5,
+        "mean_choice_probability": 1.0,
+        "ece_10_bins": 0.0
+      },
+      "nl/heading_wins": {
+        "rows": 200,
+        "teacher_agreement": 1.0,
+        "heading_baseline": 1.0,
+        "food_baseline": 0.365,
+        "random_baseline": 0.35916666666666663,
+        "mean_choice_probability": 1.0,
+        "ece_10_bins": 0.0
+      },
+      "language_pairs": {
+        "scenarios": 800,
+        "same_move": 0.94625
+      }
+    }
+  }
+}

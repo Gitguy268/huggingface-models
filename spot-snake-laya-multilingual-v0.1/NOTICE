@@ -1,0 +1,4 @@
+Derived from convaiinnovations/laya-multilingual at 1720e3e3357cfe1e281542e223f8273b0890ca34, developed by Convai Innovations under Apache-2.0.
+The checkpoint uses mmBERT-base by JHU CLSP. Its model card declares MIT.
+Encoder source and attribution: https://huggingface.co/jhu-clsp/mmBERT-base
+The Spot Snake fine-tune modifies checkpoint weights and calibration using Lucasgitguy-co/spot-snake-decisions-v0.2.

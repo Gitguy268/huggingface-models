@@ -1,0 +1,22 @@
+{
+  "repo": "Lucasgitguy-co/spot-snake-laya-multilingual-v0.1",
+  "reviewed_revision": "caa63a22430b084d2d02e571b78f6cdbf1a4cf9b",
+  "review_date": "2026-11-07",
+  "sources": [
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/spot-snake-laya-multilingual-v0.1/blob/caa63a22430b084d2d02e571b78f6cdbf1a4cf9b/README.md",
+      "sha256": "62da70df84ff5132dfbb25b4c781597b5065bbb30f1dda518ce596907c9b1d2e"
+    },
+    {
+      "path": "spot-snake-test.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/spot-snake-laya-multilingual-v0.1/blob/caa63a22430b084d2d02e571b78f6cdbf1a4cf9b/spot-snake-test.json",
+      "sha256": "bc9089498c6808c8223da098aae091dbc6c3f96f2a6cef816164e9e34c95b980"
+    },
+    {
+      "path": "train_report.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/spot-snake-laya-multilingual-v0.1/blob/caa63a22430b084d2d02e571b78f6cdbf1a4cf9b/train_report.json",
+      "sha256": "b5283d3db69877399090148a8c3196d23c20deb96f985d710d4e93bf6c8363ae"
+    }
+  ]
+}
