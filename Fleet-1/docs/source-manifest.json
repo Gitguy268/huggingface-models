@@ -1,0 +1,27 @@
+{
+  "repo": "Lucasgitguy-co/Fleet-1",
+  "reviewed_revision": "0cc581616f7e5493e2e3999e71c134cedc879a6d",
+  "review_date": "2026-11-07",
+  "sources": [
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/Fleet-1/blob/0cc581616f7e5493e2e3999e71c134cedc879a6d/README.md",
+      "sha256": "9c20a3af31aed67df0d97c7777439ead4579f0a466caf5d16131cb3df14d1fe0"
+    },
+    {
+      "path": "evaluation.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/Fleet-1/blob/0cc581616f7e5493e2e3999e71c134cedc879a6d/evaluation.json",
+      "sha256": "5162027b31b3378851bbf1dc439749c4d08aa91b122171a5730410c1f9ad0aae"
+    },
+    {
+      "path": "training_manifest.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/Fleet-1/blob/0cc581616f7e5493e2e3999e71c134cedc879a6d/training_manifest.json",
+      "sha256": "ecfba0b409a6da4a71581206ce6f48486d633be962eae4e9a1d9f7c9400c99e5"
+    },
+    {
+      "path": "UPSTREAM_MODEL_CARD.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/Fleet-1/blob/0cc581616f7e5493e2e3999e71c134cedc879a6d/UPSTREAM_MODEL_CARD.md",
+      "sha256": "00b3e1fcf20787b40232e460d65298070fc3298383921b441598894ad246ef05"
+    }
+  ]
+}

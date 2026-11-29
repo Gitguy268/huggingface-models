@@ -1,0 +1,41 @@
+{
+  "model_type": "whistle",
+  "weights_version": "2.0.0",
+  "engine": "Cactus-Compute/needle3",
+  "architectures": [
+    "WhistleForSpeechRecognition"
+  ],
+  "name_or_path": "Lucasgitguy-co/Fleet-1",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "nl",
+    "pl",
+    "ko"
+  ],
+  "sample_rate": 16000,
+  "max_audio_seconds": 30,
+  "encoder_frame_ms": 80,
+  "attention": "gqa",
+  "mlp": "hadamard",
+  "quantization": {
+    "method": "cactus-quants",
+    "group_size": 128
+  },
+  "deployment": {
+    "format": "cact",
+    "runtime": "self-contained C++ / WebAssembly, no dependencies"
+  },
+  "base_model": "Sky-Kim/whistle-finetuned-ko",
+  "vocab_size": 10604,
+  "finetune": {
+    "method": "continued LoRA",
+    "rank": 32,
+    "alpha": 64,
+    "epochs": 2,
+    "adapter": "fleet_lora.safetensors"
+  }
+}

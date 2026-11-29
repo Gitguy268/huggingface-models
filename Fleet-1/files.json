@@ -1,0 +1,113 @@
+{
+ "name": "Fleet-1",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/Fleet-1",
+ "revision": "e0f66117480ebffa791e2466d12154f441157892",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 3844,
+   "sha256": "a09936f4c7a1d6a51207d22c08c432b46418bd1a85a6c5a5350234317f487f13",
+   "in": "git"
+  },
+  {
+   "path": "UPSTREAM_MODEL_CARD.md",
+   "size": 6481,
+   "sha256": "00b3e1fcf20787b40232e460d65298070fc3298383921b441598894ad246ef05",
+   "in": "git"
+  },
+  {
+   "path": "config.json",
+   "size": 827,
+   "sha256": "7d3dc5567a0f64fdab28b4fef811042aaff157971e5bceb6e0d9c0b74b1fc4f9",
+   "in": "git"
+  },
+  {
+   "path": "docs/MODEL_INDEX.md",
+   "size": 9887,
+   "sha256": "1bc40deb445513e42b2f940dbf71ccbb40e79364e02517325cd2535d86c9b6fe",
+   "in": "git"
+  },
+  {
+   "path": "docs/citation.bib",
+   "size": 347,
+   "sha256": "d3055aecff65802ccf2a0faafa65323618d503909c9a5ab682757612b807e6c4",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.md",
+   "size": 4442,
+   "sha256": "f8a706accaca21d887cc35ead0c01096a99b9f8329b46feb1b600d3ee302871e",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.pdf",
+   "size": 7318,
+   "sha256": "c6fba8eb72d3377b3721d19eb76cf34929097ea8fb0c13ad27b1cce59f3ba845",
+   "in": "git"
+  },
+  {
+   "path": "docs/source-manifest.json",
+   "size": 1184,
+   "sha256": "dabad65a924b199309f274b83dfdefcead0155f09e450c381a5fc2501be39755",
+   "in": "git"
+  },
+  {
+   "path": "evaluation.json",
+   "size": 3032,
+   "sha256": "5162027b31b3378851bbf1dc439749c4d08aa91b122171a5730410c1f9ad0aae",
+   "in": "git"
+  },
+  {
+   "path": "fleet_lora.safetensors",
+   "size": 18535104,
+   "sha256": "f9767fe2edc3ee147639d8e18af8fa9f85949fbe9cd543c7070573c2ddda6e9f",
+   "in": "release",
+   "assets": [
+    {
+     "name": "fleet_lora.safetensors",
+     "size": 18535104,
+     "sha256": "f9767fe2edc3ee147639d8e18af8fa9f85949fbe9cd543c7070573c2ddda6e9f"
+    }
+   ]
+  },
+  {
+   "path": "fleet_train.py",
+   "size": 21120,
+   "sha256": "24ad65a403bc3bc870aafea2d7216384d5548cf76bed1183f88caea491ba810c",
+   "in": "git"
+  },
+  {
+   "path": "requirements.lock",
+   "size": 1347,
+   "sha256": "d150f7bd94f3e2f0f335e4b167d658ba10912222d601b6b60a4f2579d2d78120",
+   "in": "git"
+  },
+  {
+   "path": "training_manifest.json",
+   "size": 2241450,
+   "sha256": "ecfba0b409a6da4a71581206ce6f48486d633be962eae4e9a1d9f7c9400c99e5",
+   "in": "git"
+  },
+  {
+   "path": "whistle.cact",
+   "size": 30009274,
+   "sha256": "cf0b5e29401f01763409d33e0c5ce5902c668b209ba617b74e2802adca76965e",
+   "in": "release",
+   "assets": [
+    {
+     "name": "whistle.cact",
+     "size": 30009274,
+     "sha256": "cf0b5e29401f01763409d33e0c5ce5902c668b209ba617b74e2802adca76965e"
+    }
+   ]
+  }
+ ]
+}
