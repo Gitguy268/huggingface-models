@@ -1,0 +1,60 @@
+{
+ "name": "wiki-model-GGUF",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/wiki-model-GGUF",
+ "revision": "1fd4211c9ce5963af2150606916e4637d26f9d74",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 10173,
+   "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 2432,
+   "sha256": "9e0bacd85f0e2e921818918d8f38e692498e4ecbdac4c68a7450c03a3f345da1",
+   "in": "git"
+  },
+  {
+   "path": "wiki-model-F16.gguf",
+   "size": 270885376,
+   "sha256": "00037ee1e81d18c54b617645f595ae2cda5c113497b12007d5f34fb11e191023",
+   "in": "release",
+   "assets": [
+    {
+     "name": "wiki-model-F16.gguf",
+     "size": 270885376,
+     "sha256": "00037ee1e81d18c54b617645f595ae2cda5c113497b12007d5f34fb11e191023"
+    }
+   ]
+  },
+  {
+   "path": "wiki-model-Q4_K_M.gguf",
+   "size": 105453568,
+   "sha256": "e7f5a28483be0361bfb06bd886c230fb3fd24b46d1ba447e5b223a8d636d7720",
+   "in": "release",
+   "assets": [
+    {
+     "name": "wiki-model-Q4_K_M.gguf",
+     "size": 105453568,
+     "sha256": "e7f5a28483be0361bfb06bd886c230fb3fd24b46d1ba447e5b223a8d636d7720"
+    }
+   ]
+  },
+  {
+   "path": "wiki-model-Q8_0.gguf",
+   "size": 144810496,
+   "sha256": "7904e0fe9b325c9773ff1d869cf3f855272238eb3e38b8d3e2188506350ae1f0",
+   "in": "release",
+   "assets": [
+    {
+     "name": "wiki-model-Q8_0.gguf",
+     "size": 144810496,
+     "sha256": "7904e0fe9b325c9773ff1d869cf3f855272238eb3e38b8d3e2188506350ae1f0"
+    }
+   ]
+  }
+ ]
+}
