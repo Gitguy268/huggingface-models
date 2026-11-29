@@ -1,0 +1,204 @@
+{
+ "name": "minimind-mermaid-run2",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/minimind-mermaid-run2",
+ "revision": "77123a7a862b059297e77f0c023bb1a5c3fcc4a8",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "CHANGELOG.md",
+   "size": 293,
+   "sha256": "b399b682573e0b01bdd0948549a838f475650cdc9f0633e6db30e2b05056a673",
+   "in": "git"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 451,
+   "sha256": "67174d1808d966202d61b832f904ddeab8bd1c683a2dec4322cdd836ab5951a6",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 2900,
+   "sha256": "bef921f28b6133a04b16a136141363286dd488fd4aff86e001f8da62a31f86b8",
+   "in": "git"
+  },
+  {
+   "path": "docs/FILE_STRUCTURE.md",
+   "size": 1575,
+   "sha256": "7173696b2dbd3d2e3a19077d282cd2da07cbac0a92c2c001c0739764e2fdcb09",
+   "in": "git"
+  },
+  {
+   "path": "docs/MODEL_INDEX.md",
+   "size": 9887,
+   "sha256": "1bc40deb445513e42b2f940dbf71ccbb40e79364e02517325cd2535d86c9b6fe",
+   "in": "git"
+  },
+  {
+   "path": "docs/PROVENANCE.md",
+   "size": 1058,
+   "sha256": "95c2400d7dfc5e2a2640e7f239fcf448882fb069bf15acd5bbb320b5d58fbc1d",
+   "in": "git"
+  },
+  {
+   "path": "docs/USAGE.md",
+   "size": 4210,
+   "sha256": "024459f13b4ec5164548ea7cfb124e613df6cb3e77353575efc5c9974f1bd6e6",
+   "in": "git"
+  },
+  {
+   "path": "docs/citation.bib",
+   "size": 372,
+   "sha256": "eb11e2a2146382d43da523aeea662a41cc24ae5f3827ed56dbb56633ba7b4d65",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.md",
+   "size": 3504,
+   "sha256": "590080809852e4d326a9420cb8e5a1956047b8920d9095bafcff410a07dff3eb",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.pdf",
+   "size": 6127,
+   "sha256": "6c0b4c0154bf919da1ae9db1631114ff8616379eb13cce564f0a9bf25e16ccb0",
+   "in": "git"
+  },
+  {
+   "path": "docs/source-manifest.json",
+   "size": 965,
+   "sha256": "773250a35b77fdcc9640a6a642a5a5a6051da38aa12c37e0b608a6e5f7ad9503",
+   "in": "git"
+  },
+  {
+   "path": "ep1/config.json",
+   "size": 863,
+   "sha256": "efcfa39ede9bbb5b64ded2bb90969e4b840f0f9e1e36725d386acb7eca1c6d05",
+   "in": "git"
+  },
+  {
+   "path": "ep1/generation_config.json",
+   "size": 69,
+   "sha256": "9db6be60a6a21e6646280be507945751cb9ec8bc350628627f8f06898df08d63",
+   "in": "git"
+  },
+  {
+   "path": "ep1/model.safetensors",
+   "size": 255658640,
+   "sha256": "fb0ec4bda12377c724af37e210e737c0e988ad158d855034641771906066cdb2",
+   "in": "release",
+   "assets": [
+    {
+     "name": "ep1__model.safetensors",
+     "size": 255658640,
+     "sha256": "fb0ec4bda12377c724af37e210e737c0e988ad158d855034641771906066cdb2"
+    }
+   ]
+  },
+  {
+   "path": "ep1/tokenizer.json",
+   "size": 451182,
+   "sha256": "71f32c68cf63a15355a8fc171b7594b3d41870fe0ddb54fc6aefa55f73a4a668",
+   "in": "git"
+  },
+  {
+   "path": "ep1/tokenizer_config.json",
+   "size": 7545,
+   "sha256": "04ae7620b9cf93fd2d6fbf94936b0c3c4be65f30cd6ef6fa8741baac986525d1",
+   "in": "git"
+  },
+  {
+   "path": "ep2/config.json",
+   "size": 863,
+   "sha256": "efcfa39ede9bbb5b64ded2bb90969e4b840f0f9e1e36725d386acb7eca1c6d05",
+   "in": "git"
+  },
+  {
+   "path": "ep2/generation_config.json",
+   "size": 69,
+   "sha256": "9db6be60a6a21e6646280be507945751cb9ec8bc350628627f8f06898df08d63",
+   "in": "git"
+  },
+  {
+   "path": "ep2/model.safetensors",
+   "size": 255658640,
+   "sha256": "b7880068c41e4e9e5b1b656fa273d1d970464185bf1acf0c74c1d19a190ac1aa",
+   "in": "release",
+   "assets": [
+    {
+     "name": "ep2__model.safetensors",
+     "size": 255658640,
+     "sha256": "b7880068c41e4e9e5b1b656fa273d1d970464185bf1acf0c74c1d19a190ac1aa"
+    }
+   ]
+  },
+  {
+   "path": "ep2/tokenizer.json",
+   "size": 451182,
+   "sha256": "71f32c68cf63a15355a8fc171b7594b3d41870fe0ddb54fc6aefa55f73a4a668",
+   "in": "git"
+  },
+  {
+   "path": "ep2/tokenizer_config.json",
+   "size": 7545,
+   "sha256": "04ae7620b9cf93fd2d6fbf94936b0c3c4be65f30cd6ef6fa8741baac986525d1",
+   "in": "git"
+  },
+  {
+   "path": "ep3/config.json",
+   "size": 863,
+   "sha256": "efcfa39ede9bbb5b64ded2bb90969e4b840f0f9e1e36725d386acb7eca1c6d05",
+   "in": "git"
+  },
+  {
+   "path": "ep3/generation_config.json",
+   "size": 69,
+   "sha256": "9db6be60a6a21e6646280be507945751cb9ec8bc350628627f8f06898df08d63",
+   "in": "git"
+  },
+  {
+   "path": "ep3/model.safetensors",
+   "size": 255658640,
+   "sha256": "d080ecadda6d739de8e61d235c0321ddf52b5bcad5a2e81266b768f65850d20b",
+   "in": "release",
+   "assets": [
+    {
+     "name": "ep3__model.safetensors",
+     "size": 255658640,
+     "sha256": "d080ecadda6d739de8e61d235c0321ddf52b5bcad5a2e81266b768f65850d20b"
+    }
+   ]
+  },
+  {
+   "path": "ep3/tokenizer.json",
+   "size": 451182,
+   "sha256": "71f32c68cf63a15355a8fc171b7594b3d41870fe0ddb54fc6aefa55f73a4a668",
+   "in": "git"
+  },
+  {
+   "path": "ep3/tokenizer_config.json",
+   "size": 7545,
+   "sha256": "04ae7620b9cf93fd2d6fbf94936b0c3c4be65f30cd6ef6fa8741baac986525d1",
+   "in": "git"
+  },
+  {
+   "path": "examples/run_text.py",
+   "size": 1171,
+   "sha256": "24e09db6569252c0f87009287e001c5fd6f732dbca70998a7cce0c3d4b840346",
+   "in": "git"
+  },
+  {
+   "path": "licenses/MiniMind-APACHE-2.0.txt",
+   "size": 11357,
+   "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+   "in": "git"
+  }
+ ]
+}

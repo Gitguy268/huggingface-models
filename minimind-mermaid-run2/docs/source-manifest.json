@@ -1,0 +1,22 @@
+{
+  "repo": "Lucasgitguy-co/minimind-mermaid-run2",
+  "reviewed_revision": "1d1ff9a5bef6f00d4b19a8e6b32da50e5490f973",
+  "review_date": "2026-11-07",
+  "sources": [
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/minimind-mermaid-run2/blob/1d1ff9a5bef6f00d4b19a8e6b32da50e5490f973/README.md",
+      "sha256": "cca52e8a9c208d6e50c5380347d478913c55e2719b2d9a5dfbe9bb68a504699d"
+    },
+    {
+      "path": "ep3/config.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/minimind-mermaid-run2/blob/1d1ff9a5bef6f00d4b19a8e6b32da50e5490f973/ep3/config.json",
+      "sha256": "efcfa39ede9bbb5b64ded2bb90969e4b840f0f9e1e36725d386acb7eca1c6d05"
+    },
+    {
+      "path": "docs/PROVENANCE.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/minimind-mermaid-run2/blob/1d1ff9a5bef6f00d4b19a8e6b32da50e5490f973/docs/PROVENANCE.md",
+      "sha256": "95c2400d7dfc5e2a2640e7f239fcf448882fb069bf15acd5bbb320b5d58fbc1d"
+    }
+  ]
+}
