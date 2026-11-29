@@ -1,0 +1,40 @@
+{
+ "name": "MiniCPM5-2B-Pi-Arete-f04bd1bc-GGUF",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/MiniCPM5-2B-Pi-Arete-f04bd1bc-GGUF",
+ "revision": "a26e1d587ae1c4cd0043706bf6372285aa45ce25",
+ "license": null,
+ "files": [
+  {
+   "path": "README.md",
+   "size": 2607,
+   "sha256": "aa96045e78d12ff593e2cf06b8c71d9ba837c3884357659da2e0a8e4f8111005",
+   "in": "git"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 84,
+   "sha256": "3498bca30b1cad045ecfebeb7e18399ff87d87f76dc971504326b7405775b83d",
+   "in": "git"
+  },
+  {
+   "path": "model-Q4_K_M.gguf",
+   "size": 1561318144,
+   "sha256": "f3e14260f097719de5511ff600d9a53085d9a75acc25198fb4d32fab49675183",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model-Q4_K_M.gguf",
+     "size": 1561318144,
+     "sha256": "f3e14260f097719de5511ff600d9a53085d9a75acc25198fb4d32fab49675183"
+    }
+   ]
+  },
+  {
+   "path": "pi-models.json",
+   "size": 283,
+   "sha256": "99fe345a40823dcb1f3fc028ed4b92d19417d395bcc88b958155d84f962e856c",
+   "in": "git"
+  }
+ ]
+}
