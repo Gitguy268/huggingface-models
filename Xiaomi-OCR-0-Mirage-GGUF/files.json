@@ -1,0 +1,136 @@
+{
+ "name": "Xiaomi-OCR-0-Mirage-GGUF",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-Mirage-GGUF",
+ "revision": "e56950207abd8b734a03a4e0021083ea171f4776",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "GUIDE.md",
+   "size": 9956,
+   "sha256": "6e67db5867cce64f760a04fd15111047de948da840bd1860cd6ccf68cc49d74e",
+   "in": "git"
+  },
+  {
+   "path": "LICENSE",
+   "size": 10173,
+   "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 1328,
+   "sha256": "6f5d236a73a33144dad4ac61c474a9d4948e0c26133166a0ff3fdf69c4cb5aaa",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 7370,
+   "sha256": "0dd8fb8b396d35a420ac38e35f7352f5f9ebad1153f7062db315cc6a726a1d93",
+   "in": "git"
+  },
+  {
+   "path": "Xiaomi-OCR-0-Mirage-bundle.gguf",
+   "size": 949515776,
+   "sha256": "5e4e3dad7aadf9e9c58ead3ec8efcbc65238a8aefd9d12a6ea630f932ff9b380",
+   "in": "release",
+   "assets": [
+    {
+     "name": "Xiaomi-OCR-0-Mirage-bundle.gguf",
+     "size": 949515776,
+     "sha256": "5e4e3dad7aadf9e9c58ead3ec8efcbc65238a8aefd9d12a6ea630f932ff9b380"
+    }
+   ]
+  },
+  {
+   "path": "Xiaomi-OCR-0-Q4_K_M-imat.gguf",
+   "size": 541903616,
+   "sha256": "19ce3b4794228e22b19d8e06f27d54b160460675ac23907e2d42c3f82720a319",
+   "in": "release",
+   "assets": [
+    {
+     "name": "Xiaomi-OCR-0-Q4_K_M-imat.gguf",
+     "size": 541903616,
+     "sha256": "19ce3b4794228e22b19d8e06f27d54b160460675ac23907e2d42c3f82720a319"
+    }
+   ]
+  },
+  {
+   "path": "Xiaomi-OCR-0-Q6_K-imat.gguf",
+   "size": 646540544,
+   "sha256": "33e5c843105d506a8d3d0bb2fadc3abc2bd5f8618df8fe1eeb5f824886cbc4c2",
+   "in": "release",
+   "assets": [
+    {
+     "name": "Xiaomi-OCR-0-Q6_K-imat.gguf",
+     "size": 646540544,
+     "sha256": "33e5c843105d506a8d3d0bb2fadc3abc2bd5f8618df8fe1eeb5f824886cbc4c2"
+    }
+   ]
+  },
+  {
+   "path": "Xiaomi-OCR-0-Q6_K.gguf",
+   "size": 646540320,
+   "sha256": "2c1f7789471ca893c9639f3ba66ec40ef8081c6d4da48d77c7ca7942e659c628",
+   "in": "release",
+   "assets": [
+    {
+     "name": "Xiaomi-OCR-0-Q6_K.gguf",
+     "size": 646540320,
+     "sha256": "2c1f7789471ca893c9639f3ba66ec40ef8081c6d4da48d77c7ca7942e659c628"
+    }
+   ]
+  },
+  {
+   "path": "Xiaomi-OCR-0-Q8_0.gguf",
+   "size": 833591840,
+   "sha256": "0f1be5cf3eca4e932cc82a84693b5d5d04a28f6728defabb9aecaa53e5248686",
+   "in": "release",
+   "assets": [
+    {
+     "name": "Xiaomi-OCR-0-Q8_0.gguf",
+     "size": 833591840,
+     "sha256": "0f1be5cf3eca4e932cc82a84693b5d5d04a28f6728defabb9aecaa53e5248686"
+    }
+   ]
+  },
+  {
+   "path": "gguf_bundle.py",
+   "size": 6661,
+   "sha256": "0e405ce3f184f77938617bb6bc5afaaa2647c3d7a6e4682483a22d5df6bef1b3",
+   "in": "git"
+  },
+  {
+   "path": "mirage_ocr.py",
+   "size": 9185,
+   "sha256": "01286af643813f9c654f679a5d5555edda1ace467a939562105b377206cf24eb",
+   "in": "git"
+  },
+  {
+   "path": "mmproj-F16.gguf",
+   "size": 204986560,
+   "sha256": "2cf64ccd66db24e74d5f275347a06e8b6c4012bb2f542191419dcdf6fa96560a",
+   "in": "release",
+   "assets": [
+    {
+     "name": "mmproj-F16.gguf",
+     "size": 204986560,
+     "sha256": "2cf64ccd66db24e74d5f275347a06e8b6c4012bb2f542191419dcdf6fa96560a"
+    }
+   ]
+  },
+  {
+   "path": "mmproj-Q8_0.gguf",
+   "size": 115923136,
+   "sha256": "eeeae3cb01dcb6e3fe987854593650d4f055ba49d174b863089b4fd2f9861ade",
+   "in": "release",
+   "assets": [
+    {
+     "name": "mmproj-Q8_0.gguf",
+     "size": 115923136,
+     "sha256": "eeeae3cb01dcb6e3fe987854593650d4f055ba49d174b863089b4fd2f9861ade"
+    }
+   ]
+  }
+ ]
+}
