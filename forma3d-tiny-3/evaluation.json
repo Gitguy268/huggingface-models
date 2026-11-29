@@ -1,0 +1,41 @@
+{
+  "base_v2": {
+    "sha256": "c051b3f93d874f7c638588c9d0381754d3f954b1cd271121a033b2478d36bb1a",
+    "metrics": {
+      "occupancy": 0.5241638378953779,
+      "position": 0.0944967952302911,
+      "colour": 0.03564881652105273,
+      "scale": 0.0022415842836557938,
+      "rotation": 1.5440619935813406e-05,
+      "opacity": 0.00036697591761591643,
+      "geometry": 0.0,
+      "loss": 0.6905509463765405,
+      "occupancy_iou": 0.2868661397414935
+    }
+  },
+  "candidate_v3": {
+    "sha256": "ec7c37e8ff293877149822150a5e08e8dde3e37fe0e6cfc1dc71e05adecd7790",
+    "metrics": {
+      "occupancy": 0.38844528866859224,
+      "position": 0.09291809090933242,
+      "colour": 0.03145392079041612,
+      "scale": 0.0012586073008405238,
+      "rotation": 2.456774355854217e-06,
+      "opacity": 8.929977638831883e-05,
+      "geometry": 0.0,
+      "loss": 0.5444866280954379,
+      "occupancy_iou": 0.33986033104940666
+    }
+  },
+  "gates": {
+    "training_complete": true,
+    "validation_loss_improved": true,
+    "test_loss_improved_at_least_half_percent": true,
+    "test_occupancy_iou_not_worse": true,
+    "weights_changed": true
+  },
+  "passed": true,
+  "test_manifest_sha256": "c8f927c42ba2ccecd960536de8c7c7431c8fe674401e1fbe7d7613d18cab860d",
+  "measurement": "mean per-view proxy loss and occupancy IoU, threshold 0.5, batch size 1",
+  "limitation": "Not evidence of natural-photo, mesh, texture or photorealistic rendering quality."
+}

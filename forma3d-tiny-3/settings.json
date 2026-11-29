@@ -1,0 +1,12 @@
+{
+  "objects": 512,
+  "steps": 6000,
+  "batch_size": 4,
+  "lr": 5e-05,
+  "eval_every": 250,
+  "seed": 44,
+  "device": "mps",
+  "base_revision": "1648582b07a0f7f9d482a8c0f4cf89e6ecd86972",
+  "data_revision": "c7c8293fed3b7ab122ef5d7896521a187e0962d7",
+  "recipe_sha256": "33ef603b3550a78eb982138540bcdbbca596d3b3f697368593a6d5ca3ff4b436"
+}

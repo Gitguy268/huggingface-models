@@ -1,0 +1,256 @@
+{
+ "name": "forma3d-tiny-3",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/forma3d-tiny-3",
+ "revision": "f29c128d73b0de803bcaa3820dcdb951a2cb9b03",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "ATTRIBUTIONS.json",
+   "size": 695729,
+   "sha256": "952b78774f6d41182b685271d6ed64abbca9b0c5ff4081e8e55ab92ce256e737",
+   "in": "git"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 1097,
+   "sha256": "d84c0de5fa230ed94d4a2c84c791ffe4a13a2f73ac2657b19bcf0b55f11726a7",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 3319,
+   "sha256": "0c9165b6e60815c36eae6044821122840771ce72e2f471211528b0b233232560",
+   "in": "git"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 2934,
+   "sha256": "98e1a1bde5da30ff2bf0a9c0774efce1cee79a91f565ba75801433087c89b78d",
+   "in": "git"
+  },
+  {
+   "path": "THIRD_PARTY.md",
+   "size": 749,
+   "sha256": "ef7c689f184a7921b02887eeb8d859e8cca77da6d2082999bb19bf29beda61f1",
+   "in": "git"
+  },
+  {
+   "path": "completed.json",
+   "size": 101,
+   "sha256": "54439a905e24b39dfc4d2c28a4b45b97e584a3cf40c612700e71aba4b51d9409",
+   "in": "git"
+  },
+  {
+   "path": "config.json",
+   "size": 31,
+   "sha256": "25d53c6500d9e45aca8a2ce1fe54030e05a0822c554ab24cfcbfeaa631ee9c91",
+   "in": "git"
+  },
+  {
+   "path": "docs/MODEL_INDEX.md",
+   "size": 9887,
+   "sha256": "1bc40deb445513e42b2f940dbf71ccbb40e79364e02517325cd2535d86c9b6fe",
+   "in": "git"
+  },
+  {
+   "path": "docs/citation.bib",
+   "size": 371,
+   "sha256": "95cf3663f4805fa992971fed53c9b63e58123987d29114ee17abc9cf599874c0",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.md",
+   "size": 4556,
+   "sha256": "e1adc88d92e7862c686e0424dae1520d6282520daa62b8768dff33f8310f996c",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.pdf",
+   "size": 7382,
+   "sha256": "62cf1ea9705f20d8fad99ff24febc34937d8cbc3741e4370984fb2a52c40d157",
+   "in": "git"
+  },
+  {
+   "path": "docs/source-manifest.json",
+   "size": 1441,
+   "sha256": "a79b97e333949fafb210a41ac808adef74ab5db4fe25e5cb781d563a8afb14e8",
+   "in": "git"
+  },
+  {
+   "path": "environment.txt",
+   "size": 438,
+   "sha256": "e6aca692ff4fe1a6066c67152253435bebb86bcd33983efa73d9b45b0709da23",
+   "in": "git"
+  },
+  {
+   "path": "evaluation.json",
+   "size": 1443,
+   "sha256": "5bab5e4f1938a873a5f2eb8405fe4d94e0b532bc566250189c5b1e764ed3eebf",
+   "in": "git"
+  },
+  {
+   "path": "licenses/Idol-APACHE-2.0.txt",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "licenses/LICENSE-ABO-CC-BY-4.0.txt",
+   "size": 14527,
+   "sha256": "419896aea50c15d6e40c5b4baf4bd346f78223b9a354c7357ad00262afdc08ec",
+   "in": "git"
+  },
+  {
+   "path": "metrics.jsonl",
+   "size": 7949,
+   "sha256": "c9175419fd345f1b2831201495cf27d9929b92dee52288c798ece243b13f6db1",
+   "in": "git"
+  },
+  {
+   "path": "model.pt",
+   "size": 1725673,
+   "sha256": "ec7c37e8ff293877149822150a5e08e8dde3e37fe0e6cfc1dc71e05adecd7790",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model.pt",
+     "size": 1725673,
+     "sha256": "ec7c37e8ff293877149822150a5e08e8dde3e37fe0e6cfc1dc71e05adecd7790"
+    }
+   ]
+  },
+  {
+   "path": "preparation.json",
+   "size": 805,
+   "sha256": "14d89f03bdae1c5cb416b121248d024a49c30d5545bd560b6b390c52afa049c2",
+   "in": "git"
+  },
+  {
+   "path": "pyproject.toml",
+   "size": 887,
+   "sha256": "e8f66f2a90fbe6c42cc098357cc862d8ea00eaf3a4f38fa22eb59b168eab2ee9",
+   "in": "git"
+  },
+  {
+   "path": "recipe/decode.mjs",
+   "size": 608,
+   "sha256": "da5bb78d178599428987111fc83e27678fd3589e59c4756653f612114e139a29",
+   "in": "git"
+  },
+  {
+   "path": "recipe/package-lock.json",
+   "size": 25773,
+   "sha256": "72730d8990cffc36b3f77ced370306978d01ddeb9b417c891613c0e95cb475ac",
+   "in": "git"
+  },
+  {
+   "path": "recipe/package.json",
+   "size": 178,
+   "sha256": "4d87fdff2312cb3afc1ecd98c39e152c6b44e792b4ea717c8f94204ab8d857a7",
+   "in": "git"
+  },
+  {
+   "path": "recipe/pipeline.py",
+   "size": 28981,
+   "sha256": "33ef603b3550a78eb982138540bcdbbca596d3b3f697368593a6d5ca3ff4b436",
+   "in": "git"
+  },
+  {
+   "path": "recipe/requirements.txt",
+   "size": 125,
+   "sha256": "890fa9075ec44ab44d42db01a893df1fd1ab8b6c989324041f4ee3537a2d5720",
+   "in": "git"
+  },
+  {
+   "path": "recipe/run.command",
+   "size": 1242,
+   "sha256": "b9e8acb85f25b4e35ab555e81d09a3679e5daa4edafdc5f28a80c4442da83db3",
+   "in": "git"
+  },
+  {
+   "path": "settings.json",
+   "size": 339,
+   "sha256": "2d0c28622dfb8d3a51f1cc631bbb62ed48c135c83aee2b9edf72aed161b9a3e3",
+   "in": "git"
+  },
+  {
+   "path": "splits/test.jsonl",
+   "size": 555878,
+   "sha256": "c8f927c42ba2ccecd960536de8c7c7431c8fe674401e1fbe7d7613d18cab860d",
+   "in": "git"
+  },
+  {
+   "path": "splits/train.jsonl",
+   "size": 2513368,
+   "sha256": "65af1c16cefde7e9cd411af055ccdee36c183382db18a4fd9a9d4ea82fb248ee",
+   "in": "git"
+  },
+  {
+   "path": "splits/validation.jsonl",
+   "size": 628462,
+   "sha256": "65ca208e5b7d59d398056c997751b12a18ce05c9361e37f4160f3b1420cbe52a",
+   "in": "git"
+  },
+  {
+   "path": "src/image3d_student/__init__.py",
+   "size": 178,
+   "sha256": "c09ce8cb78cd68ae32b618ba49f97508b6ce14bc89e88c5b80cc3e2487bd919c",
+   "in": "git"
+  },
+  {
+   "path": "src/image3d_student/cli.py",
+   "size": 7173,
+   "sha256": "b4be53a864458a84009e91277ff64767dffc6139ca3afcc50526747743722c02",
+   "in": "git"
+  },
+  {
+   "path": "src/image3d_student/data.py",
+   "size": 7414,
+   "sha256": "d34f9fa50d574764e5e2c1c31c1ca477f2bc4a1887e103c5c47b754f1f1d8c72",
+   "in": "git"
+  },
+  {
+   "path": "src/image3d_student/demo.py",
+   "size": 1407,
+   "sha256": "e01d1b42929c993d92cad1bde8944b14c6a8e325fc279d8fd3e9c7287523ad69",
+   "in": "git"
+  },
+  {
+   "path": "src/image3d_student/engine.py",
+   "size": 10568,
+   "sha256": "7335dcc99fcd9cea5c217841376f0ca8c0ca179809b4df34e344bf929d11da51",
+   "in": "git"
+  },
+  {
+   "path": "src/image3d_student/model.py",
+   "size": 3811,
+   "sha256": "a18005f75a66846446b2574b4f1b085ebde5321e835c4e5b4507e15e812ee5ef",
+   "in": "git"
+  },
+  {
+   "path": "src/image3d_student/splats.py",
+   "size": 4992,
+   "sha256": "41961fae62d2819c1e3f455e74539a66b8c4f57bedd9fb9379497b3a5764c692",
+   "in": "git"
+  },
+  {
+   "path": "src/image3d_student/teacher_idol.py",
+   "size": 7102,
+   "sha256": "2e2439bc0a48c52e32a8e273f879ed7328fdb82632a996ed3e239e0391ca3a59",
+   "in": "git"
+  },
+  {
+   "path": "training.json",
+   "size": 1803,
+   "sha256": "ebe640c6078f02ef84fb9992bd3f7585a326b523e9f480526c2057d5a2892074",
+   "in": "git"
+  }
+ ]
+}

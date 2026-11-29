@@ -1,0 +1,23 @@
+{
+  "dataset": "codepawl/abo-glb",
+  "revision": "c7c8293fed3b7ab122ef5d7896521a187e0962d7",
+  "objects": 512,
+  "views": 2048,
+  "groups": {
+    "train": 348,
+    "validation": 87,
+    "test": 77
+  },
+  "split_views": {
+    "train": 1392,
+    "validation": 348,
+    "test": 308
+  },
+  "manifest_sha256": {
+    "train": "65af1c16cefde7e9cd411af055ccdee36c183382db18a4fd9a9d4ea82fb248ee",
+    "validation": "65ca208e5b7d59d398056c997751b12a18ce05c9361e37f4160f3b1420cbe52a",
+    "test": "c8f927c42ba2ccecd960536de8c7c7431c8fe674401e1fbe7d7613d18cab860d"
+  },
+  "grouping": "object IDs, shared Amazon item IDs, exact mesh/image/target hashes",
+  "limitations": "Near duplicates can remain. Cross-dataset overlap with ancestor training is not fully known; only recorded exact source hashes were excluded."
+}
