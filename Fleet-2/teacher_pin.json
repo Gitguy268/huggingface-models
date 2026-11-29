@@ -1,0 +1,6 @@
+{
+  "repo": "mlx-community/whisper-large-v3-turbo",
+  "revision": "a4aaeec0636e6fef84abdcbe3544cb2bf7e9f6fb",
+  "upstream": "openai/whisper-large-v3-turbo",
+  "upstream_license": "MIT"
+}

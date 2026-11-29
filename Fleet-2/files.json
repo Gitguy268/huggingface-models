@@ -1,0 +1,113 @@
+{
+ "name": "Fleet-2",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/Fleet-2",
+ "revision": "51757dd939e2b5d100a1c96f8011e517f6fb7d45",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 884,
+   "sha256": "e53d8378e49573035df5392893c86e9a292ad2b4b510ee2c986bae2a902a2304",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 6277,
+   "sha256": "678e4d074d357826d5b2d4c4f860022929fd3fed9fec126438625d553857277c",
+   "in": "git"
+  },
+  {
+   "path": "UPSTREAM_MODEL_CARD.md",
+   "size": 6481,
+   "sha256": "00b3e1fcf20787b40232e460d65298070fc3298383921b441598894ad246ef05",
+   "in": "git"
+  },
+  {
+   "path": "config.json",
+   "size": 944,
+   "sha256": "bd4fcd94824e4d9327ae7f8e298bb75ccf07d293eaa0f0300183ede378a55397",
+   "in": "git"
+  },
+  {
+   "path": "evaluation.json",
+   "size": 16884,
+   "sha256": "eb494c640025262e2ae1271f398cd2a784d5f767995160e92b032f9c1fedc9cb",
+   "in": "git"
+  },
+  {
+   "path": "fleet2.py",
+   "size": 45774,
+   "sha256": "7e751641b512bde02cec576db49833dbbafa10da2579b1dd74200c74855005d6",
+   "in": "git"
+  },
+  {
+   "path": "fleet2_lora.safetensors",
+   "size": 18535072,
+   "sha256": "341474cfb15286ba27bbe6e4cd57d192ccad12519d7750a697997cd7471fe393",
+   "in": "release",
+   "assets": [
+    {
+     "name": "fleet2_lora.safetensors",
+     "size": 18535072,
+     "sha256": "341474cfb15286ba27bbe6e4cd57d192ccad12519d7750a697997cd7471fe393"
+    }
+   ]
+  },
+  {
+   "path": "requirements-student.lock",
+   "size": 1347,
+   "sha256": "d150f7bd94f3e2f0f335e4b167d658ba10912222d601b6b60a4f2579d2d78120",
+   "in": "git"
+  },
+  {
+   "path": "requirements-teacher.lock",
+   "size": 637,
+   "sha256": "57499075edd5397bff794d7d9cbb67d5b2e8a3ea5cc9642d7213d1087a23185c",
+   "in": "git"
+  },
+  {
+   "path": "run.sh",
+   "size": 1507,
+   "sha256": "7e476a98307e428d0be7a9e4d48d9f1aa0c8cb385025e8f0b137db3e04c90e5b",
+   "in": "git"
+  },
+  {
+   "path": "teacher.py",
+   "size": 3242,
+   "sha256": "48bea694d1b40b5e515e85e5c5debec8ce7c74aaa993524f4395fc9d0fe3045b",
+   "in": "git"
+  },
+  {
+   "path": "teacher_pin.json",
+   "size": 187,
+   "sha256": "5939b57ab20158f05ed39e8b749f1332a713c5d70991857966bbe0103a846197",
+   "in": "git"
+  },
+  {
+   "path": "training_manifest.json",
+   "size": 3004982,
+   "sha256": "73af15e522e16b0c799f90d9f42d8c9f61be7b8ba6e1b232ef0d34ac2ef5e849",
+   "in": "git"
+  },
+  {
+   "path": "whistle.cact",
+   "size": 30009274,
+   "sha256": "5379f387fed44c6093a627d124a67dc0a5dc40a1e2bc41f270d041e5b6662898",
+   "in": "release",
+   "assets": [
+    {
+     "name": "whistle.cact",
+     "size": 30009274,
+     "sha256": "5379f387fed44c6093a627d124a67dc0a5dc40a1e2bc41f270d041e5b6662898"
+    }
+   ]
+  }
+ ]
+}
