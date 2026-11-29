@@ -1,0 +1,148 @@
+{
+ "name": "RE-USE-Lite",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/RE-USE-Lite",
+ "revision": "b7fb9b03ba3650ff02ff6ade24a787b979510623",
+ "license": "openmdw-1.1",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 3211,
+   "sha256": "a3d882953f026d3e2fdd57842d9c522c8320d4c0388af2278bcf4d438d255a2c",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 1649,
+   "sha256": "6097a344b56e7a065aff7f2580c6cc7c909ff7b13dcb02927db8333ecc4636f5",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 6835,
+   "sha256": "b5e227d4a929a9c2dc2f8c44fa2de1f4e91abc40f79e039874926de397682eae",
+   "in": "git"
+  },
+  {
+   "path": "config.json",
+   "size": 863,
+   "sha256": "ba20772a6137dc2ae14bf8d5ad281a464f9dfd4dab69affc6b4f5ef904abf2aa",
+   "in": "git"
+  },
+  {
+   "path": "eval/gate.json",
+   "size": 3391,
+   "sha256": "b66c9d369c9da32adc8b73648360cd3e223611608c86482033f9e2b52dc4881d",
+   "in": "git"
+  },
+  {
+   "path": "eval/report.json",
+   "size": 2388,
+   "sha256": "6b4b157554e513456475f16b61ef3d2a43f07624457cddac04e8ce7ab1de09f4",
+   "in": "git"
+  },
+  {
+   "path": "inference.py",
+   "size": 5344,
+   "sha256": "4ed81b4c8338a70a998bdbe0916946ef4fd1e76d3b86312415dcb008d7691b4d",
+   "in": "git"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 9560756,
+   "sha256": "e279cf3dee8a833e69f6aabdbba66f251d9b4edeff641abe90c9e66f3fddc50b",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model.safetensors",
+     "size": 9560756,
+     "sha256": "e279cf3dee8a833e69f6aabdbba66f251d9b4edeff641abe90c9e66f3fddc50b"
+    }
+   ]
+  },
+  {
+   "path": "models/codec_module_time_d4.py",
+   "size": 6059,
+   "sha256": "02bd1d478f36a9b38dce7d44368805298f42798ea239304580f1ccffafe766a0",
+   "in": "git"
+  },
+  {
+   "path": "models/generator_SEMamba_time_d4.py",
+   "size": 3311,
+   "sha256": "beebaf2d9ab7b83c101f46246ae7a7a8a2d2f57b6683025d3712c64c1b7d6817",
+   "in": "git"
+  },
+  {
+   "path": "models/mamba_block2_SEMamba.py",
+   "size": 2733,
+   "sha256": "97397af2d7e0f5e6530aa8c4a45b4f0f0030b4b56d8c9922a9b0bc25f8b5962e",
+   "in": "git"
+  },
+  {
+   "path": "models/stfts.py",
+   "size": 3303,
+   "sha256": "b82383c1ec7d7e9fe9bca1f93b3c0afe9609e191c38efc16f705e7145198d835",
+   "in": "git"
+  },
+  {
+   "path": "requirements.txt",
+   "size": 62,
+   "sha256": "7da03f60e301aa05fdfd901d18facfa77bfbca195c3a171cb35dcaf3c850e275",
+   "in": "git"
+  },
+  {
+   "path": "reuse_lite/__init__.py",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in": "git"
+  },
+  {
+   "path": "reuse_lite/mamba_torch.py",
+   "size": 4993,
+   "sha256": "9610415b6de8d2a9543daa81f2bc47b182ef801964b6e56e67bf7a6e7ce21a4c",
+   "in": "git"
+  },
+  {
+   "path": "reuse_lite/scan_metal.py",
+   "size": 5605,
+   "sha256": "412bfc308858ac898e0d322dc239c273b2cf43031b38d49f3679e8d0cbf09604",
+   "in": "git"
+  },
+  {
+   "path": "samples/mic_test2.wav",
+   "size": 449896,
+   "sha256": "e6433420a00163f30a339fc83a191517a82597cf2141cbd310233470e83ce0d7",
+   "in": "git"
+  },
+  {
+   "path": "samples/mic_test2_enhanced.wav",
+   "size": 899716,
+   "sha256": "841515b6b43b5bc389b957603c88236a7ca7962e0d36099d43e38ce573e59c95",
+   "in": "git"
+  },
+  {
+   "path": "samples/vbd_p232_013.wav",
+   "size": 126234,
+   "sha256": "aab1cb5260f9df321acbc09a264933b158d86a8d46d7cf741ac0965c0db6defa",
+   "in": "git"
+  },
+  {
+   "path": "samples/vbd_p232_013_enhanced.wav",
+   "size": 252460,
+   "sha256": "cb14f933a2583570df7cdca5c04958bb95fd37dfe4d41f056ef07a056d7d52e9",
+   "in": "git"
+  },
+  {
+   "path": "samples/vbd_p257_070.wav",
+   "size": 76508,
+   "sha256": "7a6b3560d9ca6cb594dfc229ba78eed9e5b01b378750d7925d155361a3ae142d",
+   "in": "git"
+  },
+  {
+   "path": "samples/vbd_p257_070_enhanced.wav",
+   "size": 153008,
+   "sha256": "142046fe1845967da70f23c5887d8176d594feb1a16d6b9eb760fa46285811c1",
+   "in": "git"
+  }
+ ]
+}
