@@ -1,0 +1,36 @@
+{
+  "gaussians": 40,
+  "seconds_preprocess_and_forward": 1.8782236250117421,
+  "device": "mps",
+  "checkpoint_step": 100,
+  "training": {
+    "synthetic_only": true,
+    "contains_synthetic": true,
+    "device": "mps",
+    "torch": "2.15.0",
+    "seed": 42,
+    "train_ids": [
+      "fixture-002",
+      "fixture-008",
+      "fixture-009",
+      "fixture-006",
+      "fixture-011",
+      "fixture-003",
+      "fixture-004",
+      "fixture-000",
+      "fixture-001",
+      "fixture-010"
+    ],
+    "val_ids": [
+      "fixture-007",
+      "fixture-005"
+    ],
+    "parameters": 306321,
+    "teachers": [
+      "synthetic"
+    ],
+    "validation": "held-out objects",
+    "dataset": "examples/synthetic-smoke/dataset/manifest.jsonl"
+  },
+  "note": "Synthetic-trained output is a pipeline demonstration, not a pretrained image-to-3D result."
+}

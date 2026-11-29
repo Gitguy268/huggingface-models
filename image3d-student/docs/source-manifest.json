@@ -1,0 +1,27 @@
+{
+  "repo": "Lucasgitguy-co/image3d-student",
+  "reviewed_revision": "1738cdfaf1bb940bf576a96d11b742ce014b9139",
+  "review_date": "2026-11-07",
+  "sources": [
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/image3d-student/blob/1738cdfaf1bb940bf576a96d11b742ce014b9139/README.md",
+      "sha256": "8f8237ad374e3a45fc4b66504c30e6e4d671cc0a0f78471c5e758b2bbb64a3e3"
+    },
+    {
+      "path": "VERIFICATION.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/image3d-student/blob/1738cdfaf1bb940bf576a96d11b742ce014b9139/VERIFICATION.md",
+      "sha256": "3180b6089fea90fba33dd0e1981e0624bb1c21104aaa8fc5ed7a1cfa02cca983"
+    },
+    {
+      "path": "src/image3d_student/model.py",
+      "url": "https://huggingface.co/Lucasgitguy-co/image3d-student/blob/1738cdfaf1bb940bf576a96d11b742ce014b9139/src/image3d_student/model.py",
+      "sha256": "a18005f75a66846446b2574b4f1b085ebde5321e835c4e5b4507e15e812ee5ef"
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/image3d-student/blob/1738cdfaf1bb940bf576a96d11b742ce014b9139/THIRD_PARTY.md",
+      "sha256": "3afc5f958305e31c116b19e64690543a49b1f787547f1d5f53e52958f511ea4a"
+    }
+  ]
+}
