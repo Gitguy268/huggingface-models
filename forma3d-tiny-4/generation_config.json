@@ -1,0 +1,6 @@
+{
+  "occupancy_threshold": 0.6,
+  "device": "auto",
+  "output": "Gaussian PLY",
+  "max_splats": 4096
+}

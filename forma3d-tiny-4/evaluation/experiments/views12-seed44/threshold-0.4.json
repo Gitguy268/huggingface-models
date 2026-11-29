@@ -1,0 +1,13 @@
+{
+  "loss": 0.5873468451458832,
+  "occupancy_iou": 0.3550792109424444,
+  "silhouette_iou": 0.4965776902019987,
+  "chamfer": 0.05737969926781404,
+  "latency_seconds": 0.0073955535109893515,
+  "threshold": 0.4,
+  "examples": 348,
+  "empty_outputs": 0,
+  "manifest_sha256": "d681d064d4cc59bb3742c58efed8e73068d175742779acc089ef40943d37adb1",
+  "rss_bytes": 420855808,
+  "peak_rss_bytes": 420855808
+}

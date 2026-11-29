@@ -1,0 +1,10 @@
+{
+  "variant": "views12",
+  "seed": 44,
+  "initial_batch": 8,
+  "steps": 6000,
+  "lr": 5e-05,
+  "starting_sha256": "ec7c37e8ff293877149822150a5e08e8dde3e37fe0e6cfc1dc71e05adecd7790",
+  "manifest_sha256": "1bdbbe30bac30e58b7fd4afd4c7e3eacfe6f44b166b61d0213e6162be9f6f525",
+  "script": "7762c8ddc40bc3ba82b4f7d9ef9a1eb6fbb661f5be7d8f1d3068e07dcc301a5f"
+}

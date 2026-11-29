@@ -1,0 +1,10 @@
+{
+  "batch": 16,
+  "steps": 35401,
+  "seconds": 900.0236777910031,
+  "samples_per_second": 629.334554164395,
+  "steps_per_second": 39.333409635274684,
+  "mps_driver_bytes": 1187954688,
+  "rss_bytes": 526614528,
+  "peak_rss_bytes": 526614528
+}

@@ -1,0 +1,10 @@
+{
+  "variant": "objects1024",
+  "seed": 45,
+  "initial_batch": 8,
+  "steps": 6000,
+  "lr": 5e-05,
+  "starting_sha256": "ec7c37e8ff293877149822150a5e08e8dde3e37fe0e6cfc1dc71e05adecd7790",
+  "manifest_sha256": "01e35e4806aebf7611397ead83342cb61d5726cd3de5bea5e03a03019f90264a",
+  "script": "7762c8ddc40bc3ba82b4f7d9ef9a1eb6fbb661f5be7d8f1d3068e07dcc301a5f"
+}
