@@ -1,0 +1,190 @@
+{
+ "name": "lfm3-vl-2b-heretic-mlx-4bit",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/lfm3-vl-2b-heretic-mlx-4bit",
+ "revision": "b7b2a6c6ecbf3088f34af2c4d3a22a8caf5b8d63",
+ "license": "lfm-open-license-v1.0",
+ "files": [
+  {
+   "path": "CHANGELOG.md",
+   "size": 293,
+   "sha256": "b399b682573e0b01bdd0948549a838f475650cdc9f0633e6db30e2b05056a673",
+   "in": "git"
+  },
+  {
+   "path": "LICENSE",
+   "size": 10574,
+   "sha256": "30adf9d6478191fb87f2424f63ba0728598335aaf99cd2848ef17e8e545fe94b",
+   "in": "git"
+  },
+  {
+   "path": "LICENSE-APACHE-2.0",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 340,
+   "sha256": "7711975a739cf4ba4ff20be1fbcb77cdb18863418563b02c9d312b25e1ef9587",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 2470,
+   "sha256": "fb743b8030d98694464af3e71376156ae44ebe820fec0dfb67f8df0475e270f4",
+   "in": "git"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 12129,
+   "sha256": "f45005c50cd2a97329722bf3a2dee9f16c04cdf825a589b280fb7e99e6827818",
+   "in": "git"
+  },
+  {
+   "path": "config.json",
+   "size": 5072,
+   "sha256": "ef71753a4f5ae86afe4bd36bdbf529c68a5e4a15d9dcc99ef39e55e0675c0f9f",
+   "in": "git"
+  },
+  {
+   "path": "configuration_lfm3.py",
+   "size": 6105,
+   "sha256": "dd2f4b18eed69f3a303dbf438a5ecd20d6375abad8d1aa62699b3d5294e6a71a",
+   "in": "git"
+  },
+  {
+   "path": "configuration_lfm3_vl.py",
+   "size": 9138,
+   "sha256": "ddd68fa327d634db8bbaade1080264dc1206be613db6fbc3521998251a00e2a5",
+   "in": "git"
+  },
+  {
+   "path": "docs/FILE_STRUCTURE.md",
+   "size": 1571,
+   "sha256": "597b64b3981cee0fd9863510b2cbf8c9d96dc10d86aae24e3490df52d9ef17f7",
+   "in": "git"
+  },
+  {
+   "path": "docs/MODEL_INDEX.md",
+   "size": 9887,
+   "sha256": "1bc40deb445513e42b2f940dbf71ccbb40e79364e02517325cd2535d86c9b6fe",
+   "in": "git"
+  },
+  {
+   "path": "docs/PROVENANCE.md",
+   "size": 1241,
+   "sha256": "2625448a875beabe5f4f711132f593a15cf153d1fe6ccccf9880932d530d651f",
+   "in": "git"
+  },
+  {
+   "path": "docs/USAGE.md",
+   "size": 3716,
+   "sha256": "662bbdd00369ecb1fd55d8f517ea2a719cb4ae66317c5b8c8c2a2c59dce4ec2c",
+   "in": "git"
+  },
+  {
+   "path": "docs/citation.bib",
+   "size": 369,
+   "sha256": "2c293e70dfaff108453a9f17381ea886eb843974097e0fdcf7dadb87775125e3",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.md",
+   "size": 3806,
+   "sha256": "810b29802bd3ad7804dcd30d995bc6e821ebaebe4564ac206c5f82ab8f7b8898",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.pdf",
+   "size": 6462,
+   "sha256": "4e06ce8ce03c5b19eac790ec6bed19f86753be70cec0bcb342e347f0e77b017f",
+   "in": "git"
+  },
+  {
+   "path": "docs/source-manifest.json",
+   "size": 1250,
+   "sha256": "e29158235d76308a5c92bcd086056c0c7e41e7b923d4b5ef5a05c0a2bae3fe6a",
+   "in": "git"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 350,
+   "sha256": "b95f752ddfcba40136e823862fd139bd4df0efadd022f7d278a012041bd42da7",
+   "in": "git"
+  },
+  {
+   "path": "image_processing_lfm3_vl.py",
+   "size": 12036,
+   "sha256": "57db0cfa668bf89a6ff898874e1321e78c257d200f25c98e0ea52b30b8740088",
+   "in": "git"
+  },
+  {
+   "path": "lfm3_conv.py",
+   "size": 8532,
+   "sha256": "80d4a985382a22774212759248a6b4c737bfbf9c2a47b3dd7f797dda748e4bb4",
+   "in": "git"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 1351860854,
+   "sha256": "c0850e11c8b2bd3a761ad672cb20d0ae7c4f9c40b93db652998c3a0d97ab4716",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model.safetensors",
+     "size": 1351860854,
+     "sha256": "c0850e11c8b2bd3a761ad672cb20d0ae7c4f9c40b93db652998c3a0d97ab4716"
+    }
+   ]
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 61255,
+   "sha256": "0e3b025269674d88b6fb1400c95ff25ef2b30d558b59c00199fa51fad0d190c5",
+   "in": "git"
+  },
+  {
+   "path": "modeling_lfm3.py",
+   "size": 42343,
+   "sha256": "4a676bee2cf184d51a9dacbb9d7c4abae85515a042a920f8e2578b22bba3d6e8",
+   "in": "git"
+  },
+  {
+   "path": "modeling_lfm3_vl.py",
+   "size": 44999,
+   "sha256": "a41cbe7242f379808bcc005207ee0d7b1709528966c1e4da46baa7c41827ac79",
+   "in": "git"
+  },
+  {
+   "path": "processing_lfm3_vl.py",
+   "size": 12152,
+   "sha256": "d770011e71c8b8e94ea9436d4f6768b42db60c5db70145d47f326f5d76f633f6",
+   "in": "git"
+  },
+  {
+   "path": "processor_config.json",
+   "size": 1254,
+   "sha256": "f183f5a5e5b3a32e666fce05033e6cb7ca496d26e709a2cee611a13eb7d6b610",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 17908258,
+   "sha256": "a39eed58008cbcbc09e5b629b81338a654269c64cd13348aaa6090f4db75c7e7",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 1838,
+   "sha256": "67108eb88ec961ff85e4d35a663a419ca5ac43596106fa66abb9245f5e33aca0",
+   "in": "git"
+  },
+  {
+   "path": "video_processing_lfm3_vl.py",
+   "size": 17161,
+   "sha256": "9a6b7804c520b59ae6a20bff4814196c187ef5b3ed8c93cbd7d0a9a66c413478",
+   "in": "git"
+  }
+ ]
+}

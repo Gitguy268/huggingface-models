@@ -1,0 +1,27 @@
+{
+  "repo": "Lucasgitguy-co/lfm3-vl-2b-heretic-mlx-4bit",
+  "reviewed_revision": "d1121f749f6a5cdd004a8be2a4ba5dd5b37a5333",
+  "review_date": "2026-11-07",
+  "sources": [
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/lfm3-vl-2b-heretic-mlx-4bit/blob/d1121f749f6a5cdd004a8be2a4ba5dd5b37a5333/README.md",
+      "sha256": "203f236d0cdfa94ffda5e852f7ae79d354de38663d82e4dbbfd8441700fc2b09"
+    },
+    {
+      "path": "docs/PROVENANCE.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/lfm3-vl-2b-heretic-mlx-4bit/blob/d1121f749f6a5cdd004a8be2a4ba5dd5b37a5333/docs/PROVENANCE.md",
+      "sha256": "2625448a875beabe5f4f711132f593a15cf153d1fe6ccccf9880932d530d651f"
+    },
+    {
+      "path": "docs/USAGE.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/lfm3-vl-2b-heretic-mlx-4bit/blob/d1121f749f6a5cdd004a8be2a4ba5dd5b37a5333/docs/USAGE.md",
+      "sha256": "662bbdd00369ecb1fd55d8f517ea2a719cb4ae66317c5b8c8c2a2c59dce4ec2c"
+    },
+    {
+      "path": "config.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/lfm3-vl-2b-heretic-mlx-4bit/blob/d1121f749f6a5cdd004a8be2a4ba5dd5b37a5333/config.json",
+      "sha256": "ef71753a4f5ae86afe4bd36bdbf529c68a5e4a15d9dcc99ef39e55e0675c0f9f"
+    }
+  ]
+}
