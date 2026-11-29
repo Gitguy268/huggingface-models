@@ -1,0 +1,71 @@
+{
+ "name": "RE-USE-Lite-GGUF",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/RE-USE-Lite-GGUF",
+ "revision": "4315b070350cf8df6a70bb6ad01da6ca9e826a0e",
+ "license": "openmdw-1.1",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 3211,
+   "sha256": "a3d882953f026d3e2fdd57842d9c522c8320d4c0388af2278bcf4d438d255a2c",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 1649,
+   "sha256": "6097a344b56e7a065aff7f2580c6cc7c909ff7b13dcb02927db8333ecc4636f5",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 7627,
+   "sha256": "d0b613c1d1766b50417d6cb24a30013388c44b65c03185da50809fcf8ddd36d7",
+   "in": "git"
+  },
+  {
+   "path": "audiocpp-reuse-depth.patch",
+   "size": 2596,
+   "sha256": "7b2744c3be7b32530d11ff2a274a066a110ec1dbcd0cb038ad5000b6f805e318",
+   "in": "git"
+  },
+  {
+   "path": "eval/gate.json",
+   "size": 3391,
+   "sha256": "b66c9d369c9da32adc8b73648360cd3e223611608c86482033f9e2b52dc4881d",
+   "in": "git"
+  },
+  {
+   "path": "eval/report.json",
+   "size": 2388,
+   "sha256": "6b4b157554e513456475f16b61ef3d2a43f07624457cddac04e8ce7ab1de09f4",
+   "in": "git"
+  },
+  {
+   "path": "re-use-lite-f16.gguf",
+   "size": 5016288,
+   "sha256": "f6c8c99e4de5a5020ddb8ad3ae190f19f70093d4fc1a4f7c010637f9b21a46da",
+   "in": "release",
+   "assets": [
+    {
+     "name": "re-use-lite-f16.gguf",
+     "size": 5016288,
+     "sha256": "f6c8c99e4de5a5020ddb8ad3ae190f19f70093d4fc1a4f7c010637f9b21a46da"
+    }
+   ]
+  },
+  {
+   "path": "re-use-lite-f32.gguf",
+   "size": 9579872,
+   "sha256": "7649ac97cdb876a770d9e926825104be87581255ca4ebca8d6351157bdf2b7e4",
+   "in": "release",
+   "assets": [
+    {
+     "name": "re-use-lite-f32.gguf",
+     "size": 9579872,
+     "sha256": "7649ac97cdb876a770d9e926825104be87581255ca4ebca8d6351157bdf2b7e4"
+    }
+   ]
+  }
+ ]
+}
