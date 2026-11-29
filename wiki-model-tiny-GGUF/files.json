@@ -1,0 +1,53 @@
+{
+ "name": "wiki-model-tiny-GGUF",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/wiki-model-tiny-GGUF",
+ "revision": "bb16b1fc8b5231b7d71057cda1dcac8c8e57d1fd",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 10173,
+   "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 2024,
+   "sha256": "cbca3d4c31d9b26658ed9e68e179783f1faa45c8ec6895f62924cd816459909f",
+   "in": "git"
+  },
+  {
+   "path": "convert_tiny.py",
+   "size": 3471,
+   "sha256": "a52c66482b4932e4d3958949d2a608e59fcc2e4baddb00f7a14ffde12a2f1375",
+   "in": "git"
+  },
+  {
+   "path": "wiki-model-tiny-F16.gguf",
+   "size": 25359296,
+   "sha256": "82a7c992ba51b8024e573a59aabcfed79c70e6788b38ffeaf35c54f9a87f0531",
+   "in": "release",
+   "assets": [
+    {
+     "name": "wiki-model-tiny-F16.gguf",
+     "size": 25359296,
+     "sha256": "82a7c992ba51b8024e573a59aabcfed79c70e6788b38ffeaf35c54f9a87f0531"
+    }
+   ]
+  },
+  {
+   "path": "wiki-model-tiny-Q8_0.gguf",
+   "size": 13608928,
+   "sha256": "bd19dc5eb1096767e8a5fe8c698f431d2742f679ca48f94c5ec2982795abeb61",
+   "in": "release",
+   "assets": [
+    {
+     "name": "wiki-model-tiny-Q8_0.gguf",
+     "size": 13608928,
+     "sha256": "bd19dc5eb1096767e8a5fe8c698f431d2742f679ca48f94c5ec2982795abeb61"
+    }
+   ]
+  }
+ ]
+}
