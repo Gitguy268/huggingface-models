@@ -1,0 +1,143 @@
+{
+ "name": "Xiaomi-OCR-0-Mirage-MLX",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-Mirage-MLX",
+ "revision": "3778c8b0ce37521ae1bb7052fcf2f75552bdde37",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "4bit/chat_template.jinja",
+   "size": 7755,
+   "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+   "in": "git"
+  },
+  {
+   "path": "4bit/config.json",
+   "size": 3401,
+   "sha256": "08762ae54842105cbb8aa9d5dcce11a1e7217998a0d8cc965011d5a93c5c6138",
+   "in": "git"
+  },
+  {
+   "path": "4bit/model.safetensors",
+   "size": 625228929,
+   "sha256": "923b7aa08a6d036c64322207f6c61ada3b1d854944e0675869afb376b6f04357",
+   "in": "release",
+   "assets": [
+    {
+     "name": "4bit__model.safetensors",
+     "size": 625228929,
+     "sha256": "923b7aa08a6d036c64322207f6c61ada3b1d854944e0675869afb376b6f04357"
+    }
+   ]
+  },
+  {
+   "path": "4bit/model.safetensors.index.json",
+   "size": 71473,
+   "sha256": "537647c932f13ff73ffac6a96ff846182e9ab67f28e91a29111af482d81e2eda",
+   "in": "git"
+  },
+  {
+   "path": "4bit/processor_config.json",
+   "size": 991,
+   "sha256": "0b6914a28baac03bd598699d7223d2df2403a904baded62b7ed1fcb5c3b53205",
+   "in": "git"
+  },
+  {
+   "path": "4bit/tokenizer.json",
+   "size": 19989325,
+   "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+   "in": "git"
+  },
+  {
+   "path": "4bit/tokenizer_config.json",
+   "size": 1190,
+   "sha256": "7d884d6eaf8142a3343a933ca5ab6ccc2fa93d52591cdbbe2ea33559bb2b503a",
+   "in": "git"
+  },
+  {
+   "path": "GUIDE.md",
+   "size": 9956,
+   "sha256": "6e67db5867cce64f760a04fd15111047de948da840bd1860cd6ccf68cc49d74e",
+   "in": "git"
+  },
+  {
+   "path": "LICENSE",
+   "size": 10173,
+   "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 1328,
+   "sha256": "6f5d236a73a33144dad4ac61c474a9d4948e0c26133166a0ff3fdf69c4cb5aaa",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 6477,
+   "sha256": "95e20feaa3b69c7f2fe16d9a93e530876af4694a41eafc50e440f7c34ad261e0",
+   "in": "git"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 7755,
+   "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+   "in": "git"
+  },
+  {
+   "path": "config.json",
+   "size": 3401,
+   "sha256": "06b5cd311169ae397900db5519e6469fb91301530d9909725d62822fee617638",
+   "in": "git"
+  },
+  {
+   "path": "mirage_ocr.py",
+   "size": 9185,
+   "sha256": "01286af643813f9c654f679a5d5555edda1ace467a939562105b377206cf24eb",
+   "in": "git"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 813202689,
+   "sha256": "41b99ff6e45be2fbc4f47cd858e8cc102d1182132590459bf74b951600363c7c",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model.safetensors",
+     "size": 813202689,
+     "sha256": "41b99ff6e45be2fbc4f47cd858e8cc102d1182132590459bf74b951600363c7c"
+    }
+   ]
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 71473,
+   "sha256": "9111ad30dac1220b50f3c0326e79305cb061704aa185eabdbd5fb6c1acbf737e",
+   "in": "git"
+  },
+  {
+   "path": "processor_config.json",
+   "size": 991,
+   "sha256": "0b6914a28baac03bd598699d7223d2df2403a904baded62b7ed1fcb5c3b53205",
+   "in": "git"
+  },
+  {
+   "path": "requirements.txt",
+   "size": 1185,
+   "sha256": "ad9c7ad03e782d44b9ef97461e28be119676afd1029a28e141d94aded7d90614",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 19989325,
+   "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 1190,
+   "sha256": "7d884d6eaf8142a3343a933ca5ab6ccc2fa93d52591cdbbe2ea33559bb2b503a",
+   "in": "git"
+  }
+ ]
+}
