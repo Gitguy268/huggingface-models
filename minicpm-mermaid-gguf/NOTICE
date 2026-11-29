@@ -1,0 +1,7 @@
+MiniCPM-V 4.7 1B Mermaid — GGUF Q4_K_M
+Published by Lucasgitguy-co.
+
+Derived from the openbmb/MiniCPM-V-4.7-1B model family.
+Upstream: https://huggingface.co/openbmb/MiniCPM-V-4.7-1B
+
+2026-11-01: documentation, license declarations, and repository guides added/updated. Existing derived model weights and dataset contents were not modified by this update.

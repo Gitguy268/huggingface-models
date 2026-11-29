@@ -1,0 +1,78 @@
+---
+language: en
+library_name: gguf
+pipeline_tag: image-text-to-text
+tags:
+- gguf
+- vision-language-model
+- mermaid
+- minicpm-v
+model_name: MiniCPM-V 4.7 1B Mermaid - GGUF Q4_K_M
+license: apache-2.0
+---
+
+<!-- model-research-publication -->
+**Technical report:** [Read paper](docs/paper.md) · [PDF](docs/paper.pdf) · [BibTeX](docs/citation.bib) · [All models](docs/MODEL_INDEX.md)
+
+**Collection:** [Mermaid models](https://huggingface.co/collections/Lucasgitguy-co/mermaid-models-6aec32e19fcffdc51361686e)
+<!-- /model-research-publication -->
+
+
+**Usage:** [Step-by-step Windows, Linux and macOS instructions](docs/USAGE.md).
+
+# MiniCPM-V 4.7 1B Mermaid — GGUF Q4_K_M
+
+MiniCPM Mermaid GGUF artifacts for local vision-language inference. The repository contains a Q4_K_M language model and an F16 vision projector; load both for image input.
+
+| File | Size (decimal GB) |
+| --- | ---: |
+| `mmproj-model-f16.gguf` | 1.109 |
+| `model-Q4_K_M.gguf` | 0.672 |
+
+## Download and run
+
+```bash
+pip install -U huggingface_hub
+hf download Lucasgitguy-co/minicpm-mermaid-gguf --local-dir ./minicpm-mermaid-gguf
+```
+
+Use a llama.cpp build that supports MiniCPM-V 4.7 and its projector architecture. With the downloaded files:
+
+```bash
+llama-mtmd-cli \
+  -m ./minicpm-mermaid-gguf/model-Q4_K_M.gguf \
+  --mmproj ./minicpm-mermaid-gguf/mmproj-model-f16.gguf \
+  --image diagram.png \
+  -p "Convert this diagram into Mermaid code."
+```
+
+The command is an example and was not inference-tested as part of this documentation update. Check your runtime’s MiniCPM-V 4.7 support before downloading.
+
+## One-file bundle
+
+`minicpm-mermaid-bundle.gguf` (1.781 GB) holds `model-Q4_K_M.gguf` and `mmproj-model-f16.gguf` in one file, byte for byte. The name has no quant tag or "mmproj" in it, so llama.cpp `-hf`, Ollama and LM Studio keep picking the separate files. Use it if you'd rather download one file. llama.cpp can't run the bundle directly, because it always needs the model and mmproj as two files. Unpack it with `gguf_bundle.py` (Python 3, no packages needed):
+
+```bash
+hf download Lucasgitguy-co/minicpm-mermaid-gguf minicpm-mermaid-bundle.gguf gguf_bundle.py --local-dir .
+python3 gguf_bundle.py unpack minicpm-mermaid-bundle.gguf -o .
+```
+
+The script checks each file's sha256 while it unpacks. `python3 gguf_bundle.py list <bundle>` shows what's inside.
+
+Checked 2026-11-16: the unpacked files have the same sha256 as the separate files in this repo. The unpacked pair was also run on a flowchart image with `llama-mtmd-cli` and gave correct Mermaid code.
+
+## Evaluation and provenance
+
+This card describes the repository files and configuration. Detailed training data, training procedure, and benchmark results are not documented in the inspected artifacts. Loading examples are guidance, not a claim of measured model quality.
+
+## License and attribution
+
+This release is licensed under **Apache 2.0**; see [LICENSE](LICENSE) and [NOTICE](NOTICE). Upstream attribution and applicable third-party notices must be retained when redistributing.
+
+## Repository guide
+
+- [File layout and artifact roles](docs/FILE_STRUCTURE.md)
+- [Provenance and reproducibility](docs/PROVENANCE.md)
+- [Release history](CHANGELOG.md)
+
+Related project data: [text and image collection](https://huggingface.co/datasets/Lucasgitguy-co/mermaid-diagram-text-images) and [original English/Dutch text collection](https://huggingface.co/datasets/Lucasgitguy-co/mermaid-text-en-nl). These links describe related project resources; they do not establish the exact training split of every checkpoint.
