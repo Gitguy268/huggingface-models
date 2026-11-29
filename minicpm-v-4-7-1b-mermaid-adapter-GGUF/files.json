@@ -1,0 +1,40 @@
+{
+ "name": "minicpm-v-4-7-1b-mermaid-adapter-GGUF",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/minicpm-v-4-7-1b-mermaid-adapter-GGUF",
+ "revision": "67e4de3c98a04208623d513def882501b2c6e43b",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 481,
+   "sha256": "99f5b707fff934f07c0bf78cb12f3417977e3ac3d8097aa5c28dfb500628f405",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 1951,
+   "sha256": "1773ff6d7b59894063ad45456c068ad393898e6e7a4cca3e8691f09f898c1535",
+   "in": "git"
+  },
+  {
+   "path": "minicpm-v-4-7-1b-mermaid-LoRA-F16.gguf",
+   "size": 10244864,
+   "sha256": "b0dfef9bc5408448ab2c27abb3259989a72ab357c6de4a82cb84f700e4c50663",
+   "in": "release",
+   "assets": [
+    {
+     "name": "minicpm-v-4-7-1b-mermaid-LoRA-F16.gguf",
+     "size": 10244864,
+     "sha256": "b0dfef9bc5408448ab2c27abb3259989a72ab357c6de4a82cb84f700e4c50663"
+    }
+   ]
+  }
+ ]
+}
