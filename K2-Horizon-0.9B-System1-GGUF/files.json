@@ -1,0 +1,41 @@
+{
+ "name": "K2-Horizon-0.9B-System1-GGUF",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/K2-Horizon-0.9B-System1-GGUF",
+ "revision": "f367c4d90a942e9f092e390650de76fc37bf2426",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "K2-Horizon-0.9B-System1-Q4_K_M.gguf",
+   "size": 666194336,
+   "sha256": "9010cbff6ba8be272c08ee2a877c36f061f0c3c370113a81158cecfa743c4c05",
+   "in": "release",
+   "assets": [
+    {
+     "name": "K2-Horizon-0.9B-System1-Q4_K_M.gguf",
+     "size": 666194336,
+     "sha256": "9010cbff6ba8be272c08ee2a877c36f061f0c3c370113a81158cecfa743c4c05"
+    }
+   ]
+  },
+  {
+   "path": "K2-Horizon-0.9B-System1-Q8_0.gguf",
+   "size": 1148624288,
+   "sha256": "df509b7a1ba85aa47fbb98a579d275699cc6e4266d46d032c33943d49d506d4e",
+   "in": "release",
+   "assets": [
+    {
+     "name": "K2-Horizon-0.9B-System1-Q8_0.gguf",
+     "size": 1148624288,
+     "sha256": "df509b7a1ba85aa47fbb98a579d275699cc6e4266d46d032c33943d49d506d4e"
+    }
+   ]
+  },
+  {
+   "path": "README.md",
+   "size": 1458,
+   "sha256": "38b9caf4a9cfb90ef0f5c121eb4aa2fbb3014003c8c035ba9e7001ee4c6da850",
+   "in": "git"
+  }
+ ]
+}
