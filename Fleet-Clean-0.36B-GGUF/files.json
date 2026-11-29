@@ -1,0 +1,194 @@
+{
+ "name": "Fleet-Clean-0.36B-GGUF",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/Fleet-Clean-0.36B-GGUF",
+ "revision": "58fbc4bc275fb9d34786380eef407e1a6321fd66",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 1100,
+   "sha256": "bf0576fef5a7ba285b42c1ced5b2a3bcf9bf8a525c18ac4215e289555286e28d",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 4027,
+   "sha256": "14b70ca30e77c5823d84b5c61e2991978fbb3f503d2a24414164fecd5d08e1f0",
+   "in": "git"
+  },
+  {
+   "path": "fleet-clean-tagger-F16.gguf",
+   "size": 628820096,
+   "sha256": "30982fd4db8cd691096d0833dac29fbff707f4cb874b504b26a7ade9e25230fb",
+   "in": "release",
+   "assets": [
+    {
+     "name": "fleet-clean-tagger-F16.gguf",
+     "size": 628820096,
+     "sha256": "30982fd4db8cd691096d0833dac29fbff707f4cb874b504b26a7ade9e25230fb"
+    }
+   ]
+  },
+  {
+   "path": "fleet-clean-tagger-Q8_0.gguf",
+   "size": 341096576,
+   "sha256": "32d0786569132820f8c1acece59fbac9ac0dc92bafc5103d8a3a1275066262dd",
+   "in": "release",
+   "assets": [
+    {
+     "name": "fleet-clean-tagger-Q8_0.gguf",
+     "size": 341096576,
+     "sha256": "32d0786569132820f8c1acece59fbac9ac0dc92bafc5103d8a3a1275066262dd"
+    }
+   ]
+  },
+  {
+   "path": "fleet-clean-tagger-head.gguf",
+   "size": 31680,
+   "sha256": "5f765619e3335f0b1472311c83b1e4da8a8f7c8567d4ecad393141de11b55e11",
+   "in": "release",
+   "assets": [
+    {
+     "name": "fleet-clean-tagger-head.gguf",
+     "size": 31680,
+     "sha256": "5f765619e3335f0b1472311c83b1e4da8a8f7c8567d4ecad393141de11b55e11"
+    }
+   ]
+  },
+  {
+   "path": "fleet_clean_gguf.py",
+   "size": 11107,
+   "sha256": "a2168992f8ab5e80ac09a039d146bfca6db3119e474fc2c03f6e9e16fa98ebc5",
+   "in": "git"
+  },
+  {
+   "path": "fleet_clean_words.py",
+   "size": 4413,
+   "sha256": "c2af4e043d5ee38586cdd568508fde64d580eaf7ecc798686e38d39bfd5fdd8d",
+   "in": "git"
+  },
+  {
+   "path": "parity/compare_cli_whistle-fleet2-F16.json",
+   "size": 1322,
+   "sha256": "a8f6723a8ac4713352fbd5d81d5774674dd0280371d342ede9bf019880824971",
+   "in": "git"
+  },
+  {
+   "path": "parity/compare_cli_whistle-fleet2-F32.json",
+   "size": 1321,
+   "sha256": "ce7499e8f26734e56ff64e7217aa6a38b58ea0382fe8187159b20791b2c2b0ff",
+   "in": "git"
+  },
+  {
+   "path": "parity/compare_cli_whistle-fleet2-Q8_0.json",
+   "size": 1322,
+   "sha256": "b27215457c12f60b5046a9770a29a95e8a288bd45659119ca533f8844d547350",
+   "in": "git"
+  },
+  {
+   "path": "parity/gguf_check_fleet-clean-tagger-F16.json",
+   "size": 308,
+   "sha256": "bc7e4d11e1a0db3f88b12e515008a612ab4d407048d3e25cc941000426aa0033",
+   "in": "git"
+  },
+  {
+   "path": "parity/gguf_check_fleet-clean-tagger-Q8_0.json",
+   "size": 309,
+   "sha256": "19cd9bc1104a3c2397b09e0001a104539169c42bfc5201f8bdbf3a3cc65972e9",
+   "in": "git"
+  },
+  {
+   "path": "parity/wer_native_jax_de_100.json",
+   "size": 30635,
+   "sha256": "b2f295a07b76d8a0e407223951fee8469dfdc945e07c4669b676ee1cf1c268d8",
+   "in": "git"
+  },
+  {
+   "path": "parity/wer_native_jax_en_100.json",
+   "size": 38464,
+   "sha256": "a3816913960ed7d374f6b357303c3a016099a1a32f95462a15431766720b0038",
+   "in": "git"
+  },
+  {
+   "path": "parity/wer_native_jax_es_30.json",
+   "size": 8560,
+   "sha256": "5e96b3b33b47e4dcc21194c26802f5216c41c9e5c25528a31ec5c6386d4986b1",
+   "in": "git"
+  },
+  {
+   "path": "parity/wer_native_jax_fr_30.json",
+   "size": 9385,
+   "sha256": "62b53f52b8ce23687305703a3c3fc67be98d8a4bf1db32a38d528773db8ab583",
+   "in": "git"
+  },
+  {
+   "path": "parity/wer_native_jax_it_30.json",
+   "size": 8043,
+   "sha256": "a2de63411e51922759fb177de8a8afe2d554cf4e9c1289f7454d792dca57506d",
+   "in": "git"
+  },
+  {
+   "path": "parity/wer_native_jax_ko_30.json",
+   "size": 8094,
+   "sha256": "4b7e9e9f25db98b21df41c222e277946e9decd2129b817a7c568b76505a8e531",
+   "in": "git"
+  },
+  {
+   "path": "parity/wer_native_jax_nl_30.json",
+   "size": 9586,
+   "sha256": "0e11bbee14180d671007b8fb529d207e8c6eac2ec09836a0ce14dddee0f5d2e9",
+   "in": "git"
+  },
+  {
+   "path": "parity/wer_native_jax_pl_30.json",
+   "size": 8592,
+   "sha256": "3be90d9fdbccf4edd3db968b32b7a3c4d10ff57d4df9f7060c89b3619336b8e2",
+   "in": "git"
+  },
+  {
+   "path": "whistle-fleet2-F16.gguf",
+   "size": 115613280,
+   "sha256": "a2807fcfe1c69936cf015aee32ad30b9347e5201bc7bd5dbe1082abaccce301f",
+   "in": "release",
+   "assets": [
+    {
+     "name": "whistle-fleet2-F16.gguf",
+     "size": 115613280,
+     "sha256": "a2807fcfe1c69936cf015aee32ad30b9347e5201bc7bd5dbe1082abaccce301f"
+    }
+   ]
+  },
+  {
+   "path": "whistle-fleet2-F32.gguf",
+   "size": 225889888,
+   "sha256": "5f09719b720173beb02bb2bae5176fe8e696706d2f04c7b11225309b4e7a2cd0",
+   "in": "release",
+   "assets": [
+    {
+     "name": "whistle-fleet2-F32.gguf",
+     "size": 225889888,
+     "sha256": "5f09719b720173beb02bb2bae5176fe8e696706d2f04c7b11225309b4e7a2cd0"
+    }
+   ]
+  },
+  {
+   "path": "whistle/build.sh",
+   "size": 571,
+   "sha256": "a89b8a24fe4625192fbb0c6e1b0942f2fa8124a8a836cec50460d8b0c0ae1aa1",
+   "in": "git"
+  },
+  {
+   "path": "whistle/whistle.cpp",
+   "size": 48309,
+   "sha256": "78f4cc2b7b65f944a8e962da66f0ec876db11ad6d5d19848bf505c622dbd4fe4",
+   "in": "git"
+  }
+ ]
+}

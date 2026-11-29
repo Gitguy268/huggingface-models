@@ -1,0 +1,12 @@
+{
+ "gguf": "fleet-clean-tagger-F16.gguf",
+ "texts": 2635,
+ "token_id_mismatch": 0,
+ "word_map_mismatch": 0,
+ "cosine_min": 0.9813967943191528,
+ "cosine_mean": 0.9999986126481695,
+ "word_tag_agreement": 0.9998567283928508,
+ "rows_identical": 0.9969639468690702,
+ "examples_token_mismatch": [],
+ "pass": true
+}

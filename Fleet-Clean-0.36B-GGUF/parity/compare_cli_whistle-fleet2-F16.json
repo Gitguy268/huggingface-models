@@ -1,0 +1,58 @@
+{
+ "de": {
+  "clips": 100,
+  "identical_to_jax_float": 99,
+  "wer_cli": 0.25053191489361704,
+  "wer_jax_float": 0.251063829787234,
+  "wer_native": 0.22021276595744682
+ },
+ "en": {
+  "clips": 100,
+  "identical_to_jax_float": 100,
+  "wer_cli": 0.17554032683183976,
+  "wer_jax_float": 0.17554032683183976,
+  "wer_native": 0.14496573537163943
+ },
+ "es": {
+  "clips": 30,
+  "identical_to_jax_float": 30,
+  "wer_cli": 0.125,
+  "wer_jax_float": 0.125,
+  "wer_native": 0.11333333333333333
+ },
+ "fr": {
+  "clips": 30,
+  "identical_to_jax_float": 30,
+  "wer_cli": 0.3068017366136035,
+  "wer_jax_float": 0.3068017366136035,
+  "wer_native": 0.2735166425470333
+ },
+ "it": {
+  "clips": 30,
+  "identical_to_jax_float": 30,
+  "wer_cli": 0.19318181818181818,
+  "wer_jax_float": 0.19318181818181818,
+  "wer_native": 0.1856060606060606
+ },
+ "ko": {
+  "clips": 30,
+  "identical_to_jax_float": 30,
+  "wer_cli": 0.45306513409961685,
+  "wer_jax_float": 0.45306513409961685,
+  "wer_native": 0.3438697318007663
+ },
+ "nl": {
+  "clips": 30,
+  "identical_to_jax_float": 30,
+  "wer_cli": 0.366306027820711,
+  "wer_jax_float": 0.366306027820711,
+  "wer_native": 0.32457496136012365
+ },
+ "pl": {
+  "clips": 30,
+  "identical_to_jax_float": 29,
+  "wer_cli": 0.4752688172043011,
+  "wer_jax_float": 0.4860215053763441,
+  "wer_native": 0.432258064516129
+ }
+}

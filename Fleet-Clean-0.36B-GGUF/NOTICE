@@ -1,0 +1,15 @@
+Fleet-Clean
+Copyright 2026 Lucasgitguy-co. Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Components:
+- Fleet-2 (Lucasgitguy-co, Apache-2.0), itself derived from Whistle by Cactus Compute (Apache-2.0),
+  Sky-Kim/whistle-finetuned-ko (Apache-2.0) and Lucasgitguy-co/Fleet-1 (Apache-2.0); training targets by
+  openai/whisper-large-v3-turbo (MIT, Copyright (c) 2022 OpenAI), no Whisper weights included.
+- The cleanup tagger's encoder: convaiinnovations/laya-multilingual (Apache-2.0, Convai Innovations), built on
+  jhu-clsp/mmBERT-base (MIT License).
+- Tag data: DisfluencySpeech (Apache-2.0), VoxPopuli (CC0 1.0), Zeroth-Korean (CC BY 4.0, Atlas Guide Inc. and
+  Gridspace Inc.), FLEURS (CC BY 4.0, Conneau et al. 2022). No audio is redistributed.
+- whistle/whistle.cpp: a C++ port of cactus/model/whistle.py and cactus/model/architecture.py from
+  cactus-compute (https://github.com/cactus-compute/cactus, revision ee2ffc67, Apache-2.0, Cactus Compute).
+- The tagger GGUF carries the tokenizer of jhu-clsp/mmBERT-base (MIT License) and was converted with llama.cpp
+  (MIT License).

@@ -1,0 +1,12 @@
+{
+ "gguf": "fleet-clean-tagger-Q8_0.gguf",
+ "texts": 2635,
+ "token_id_mismatch": 0,
+ "word_map_mismatch": 0,
+ "cosine_min": 0.15314073860645294,
+ "cosine_mean": 0.9995554860448023,
+ "word_tag_agreement": 0.998227013861528,
+ "rows_identical": 0.9639468690702088,
+ "examples_token_mismatch": [],
+ "pass": true
+}
