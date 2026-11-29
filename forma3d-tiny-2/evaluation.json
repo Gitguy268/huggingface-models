@@ -1,0 +1,40 @@
+{
+  "checkpoint_sha256": "e0fd24520297a11102412ba8cf5a0fcc1f1103100368d0a438ca63507f581665",
+  "base_sha256": "83c065d2a50cf086928542cf8d40dc4416b379e38b9aa61d842dc9106d4b3306",
+  "test_manifest_sha256": "5d93ad4fb6c0b9047d06aeae0bd8df76bedcbb3a591d39e00f112c2d7cabfcb1",
+  "test_objects": 36,
+  "test_samples": 156,
+  "baseline_test": {
+    "occupancy": 0.45381076557513994,
+    "position": 0.09375727468003066,
+    "colour": 0.03423368351128048,
+    "scale": 0.0023920839437498497,
+    "rotation": 9.140115868761383e-05,
+    "opacity": 0.00022972543981781293,
+    "geometry": 0.0,
+    "loss": 0.6165134836083803,
+    "occupancy_iou": 0.28632665831500137
+  },
+  "posttrained_test": {
+    "occupancy": 0.4105527498401128,
+    "position": 0.093269259071885,
+    "colour": 0.033224766163561396,
+    "scale": 0.001095225648150051,
+    "rotation": 5.7498695502416895e-06,
+    "opacity": 0.00010812017677754062,
+    "geometry": 0.0,
+    "loss": 0.5704897603927515,
+    "occupancy_iou": 0.32786990109926617
+  },
+  "checks": {
+    "validation_loss_improved": true,
+    "test_loss_improved": true,
+    "test_occupancy_iou_improved": true,
+    "test_occupancy_iou_at_least_005": true
+  },
+  "passed": true,
+  "scope": "Rendered mesh-proxy evaluation only; does not establish real-photo or mesh reconstruction quality",
+  "base_model": "Lucasgitguy-co/forma3d-tiny",
+  "base_revision": "e80b8d895cc2e405894473abe4ce40b3472eaca7",
+  "published_model_sha256": "c051b3f93d874f7c638588c9d0381754d3f954b1cd271121a033b2478d36bb1a"
+}

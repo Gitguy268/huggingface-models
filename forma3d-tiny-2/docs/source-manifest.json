@@ -1,0 +1,27 @@
+{
+  "repo": "Lucasgitguy-co/forma3d-tiny-2",
+  "reviewed_revision": "1648582b07a0f7f9d482a8c0f4cf89e6ecd86972",
+  "review_date": "2026-11-07",
+  "sources": [
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/forma3d-tiny-2/blob/1648582b07a0f7f9d482a8c0f4cf89e6ecd86972/README.md",
+      "sha256": "345b746672faf2fcc79e7936de113ef7c16ce3c2e4d65220c2c7e5a0aaafc083"
+    },
+    {
+      "path": "evaluation.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/forma3d-tiny-2/blob/1648582b07a0f7f9d482a8c0f4cf89e6ecd86972/evaluation.json",
+      "sha256": "27bdd414748a7e0ceccfce35b7f3c6dbc5398c5c35ef1bfc7f4538d0d437ada0"
+    },
+    {
+      "path": "training.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/forma3d-tiny-2/blob/1648582b07a0f7f9d482a8c0f4cf89e6ecd86972/training.json",
+      "sha256": "0148fd204dd45f37ed53746859cf1d953ac49d16aa9cf3bcd77946a4c4f8c613"
+    },
+    {
+      "path": "config.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/forma3d-tiny-2/blob/1648582b07a0f7f9d482a8c0f4cf89e6ecd86972/config.json",
+      "sha256": "25d53c6500d9e45aca8a2ce1fe54030e05a0822c554ab24cfcbfeaa631ee9c91"
+    }
+  ]
+}

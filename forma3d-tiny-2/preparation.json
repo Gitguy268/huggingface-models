@@ -1,0 +1,36 @@
+{
+  "counts": {
+    "scenario-labs/3d-collection": {
+      "requested": 128,
+      "prepared": 128
+    },
+    "allenai/objaverse": {
+      "requested": 128,
+      "prepared": 128
+    }
+  },
+  "samples": 1024,
+  "objects": 256,
+  "distinct_groups": 239,
+  "settings": {
+    "scenario": 128,
+    "objaverse": 128,
+    "objaverse_shards": 16,
+    "resume": true,
+    "grid": 16,
+    "views": 4,
+    "surface_points": 4096,
+    "seed": 43,
+    "max_file_mb": 16,
+    "max_download_mb": 4096,
+    "reserve_gb": 8.0
+  },
+  "rendered_proxy_data": true,
+  "excluded": [
+    "scenario-labs/3d-collection-hunyuan",
+    "3dlg-hcvc/MultiScan",
+    "huanngzh/3D-Front",
+    "facebook/show3d-dataset",
+    "Voxel51/gaussian_splatting"
+  ]
+}
