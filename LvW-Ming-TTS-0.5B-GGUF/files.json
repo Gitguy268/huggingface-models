@@ -1,0 +1,52 @@
+{
+ "name": "LvW-Ming-TTS-0.5B-GGUF",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/LvW-Ming-TTS-0.5B-GGUF",
+ "revision": "11654f212e756d9d4a61fb43cd8dac032fea0d14",
+ "license": "mit",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 1067,
+   "sha256": "2872f1918dfc04fdeb7f5d66d8d1b773594c9375e7c8f7bda39780bb97ad4fba",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 2757,
+   "sha256": "eb3f11187e124f6e0728a386836967f4c7425ac30dcc1898457705110d26ce68",
+   "in": "git"
+  },
+  {
+   "path": "lvw-ming-tts-0.5b-bf16.gguf",
+   "size": 2998285312,
+   "sha256": "d53d66d9f8667d00f4a6ac8b280e0e20fee3a643e72d31f35eacbd51d5758c90",
+   "in": "release",
+   "assets": [
+    {
+     "name": "lvw-ming-tts-0.5b-bf16.gguf.part00",
+     "size": 1900000000,
+     "sha256": "5a9bc713f7b02a259678cc6ec91396b747fa2e808daf5716b9780822ff913ab9"
+    },
+    {
+     "name": "lvw-ming-tts-0.5b-bf16.gguf.part01",
+     "size": 1098285312,
+     "sha256": "33e18c294764d48bc54c418a2bb8b44c1bad2f44b69c346fff924885da77dc0a"
+    }
+   ]
+  },
+  {
+   "path": "lvw-ming-tts-0.5b-q8_0.gguf",
+   "size": 1742281920,
+   "sha256": "a12c40c3e980cc75ebbb57cbb5c46ec4596a657335dbc6aa50b640a2ce0cd422",
+   "in": "release",
+   "assets": [
+    {
+     "name": "lvw-ming-tts-0.5b-q8_0.gguf",
+     "size": 1742281920,
+     "sha256": "a12c40c3e980cc75ebbb57cbb5c46ec4596a657335dbc6aa50b640a2ce0cd422"
+    }
+   ]
+  }
+ ]
+}
