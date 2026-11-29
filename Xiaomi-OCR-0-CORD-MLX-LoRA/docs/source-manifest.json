@@ -1,0 +1,47 @@
+{
+  "repo": "Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA",
+  "reviewed_revision": "90fb53d266b4ac60e00d53c0a7ae901178bcfff3",
+  "review_date": "2026-11-07",
+  "sources": [
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA/blob/90fb53d266b4ac60e00d53c0a7ae901178bcfff3/README.md",
+      "sha256": "a8c33dfdc9ad5d637532c09a776aa97721bc35c897642dccbd18a19f4f99da09"
+    },
+    {
+      "path": "train.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA/blob/90fb53d266b4ac60e00d53c0a7ae901178bcfff3/train.json",
+      "sha256": "6cf1416dd30a3f36d76102d692e90b042b1ae5e36543ebc6b984e8c3f16d8479"
+    },
+    {
+      "path": "preparation.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA/blob/90fb53d266b4ac60e00d53c0a7ae901178bcfff3/preparation.json",
+      "sha256": "592c37642fbdf4284f104e9821bdf74465197b43633de125c83b3e72df394dc6"
+    },
+    {
+      "path": "baseline.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA/blob/90fb53d266b4ac60e00d53c0a7ae901178bcfff3/baseline.json",
+      "sha256": "774caf3c604dafa89a2ee84d87501fd3abba9a6555d23353b2e5e44592ea2fcb"
+    },
+    {
+      "path": "quantized-baseline.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA/blob/90fb53d266b4ac60e00d53c0a7ae901178bcfff3/quantized-baseline.json",
+      "sha256": "3c57aac45d0e2b203936f86d3190e6325214d83ae3fdfa4474da01eebb96ce33"
+    },
+    {
+      "path": "finetuned.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA/blob/90fb53d266b4ac60e00d53c0a7ae901178bcfff3/finetuned.json",
+      "sha256": "c597abac93988c585cec154b2d1ed30beb572884ad6cf7065b7ef8f3df4ec8bf"
+    },
+    {
+      "path": "evaluate.py",
+      "url": "https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA/blob/90fb53d266b4ac60e00d53c0a7ae901178bcfff3/evaluate.py",
+      "sha256": "20b8405483f3788c08c0aa46c9e435a9aa19244ab7e6221138028024ddc98fa9"
+    },
+    {
+      "path": "selected_checkpoint.txt",
+      "url": "https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA/blob/90fb53d266b4ac60e00d53c0a7ae901178bcfff3/selected_checkpoint.txt",
+      "sha256": "b4875ec3e8dddc3ae26d9c6538d2f8d927e5c6d711ff6806e94735c5062c79ac"
+    }
+  ]
+}

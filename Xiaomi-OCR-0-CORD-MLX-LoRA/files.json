@@ -1,0 +1,136 @@
+{
+ "name": "Xiaomi-OCR-0-CORD-MLX-LoRA",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA",
+ "revision": "ff9766b2bae3c8c89fde5a11a1b801a7ccb5c15d",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 11544,
+   "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 592,
+   "sha256": "62b30b743522b2c0894f56847b68d9e837ad676b03f112368ef54dcf337df0fc",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 3368,
+   "sha256": "d8b084ce8e7cca1c8573ecb3f5a1197ab1388957e1420aae8e940f7c43ff64fd",
+   "in": "git"
+  },
+  {
+   "path": "RUN.md",
+   "size": 6196,
+   "sha256": "4ec0e08518df7675247ccfcb057a1b1d01e204e5858f05013ef56a55e9b0ce65",
+   "in": "git"
+  },
+  {
+   "path": "adapter_config.json",
+   "size": 40772,
+   "sha256": "9b84d97907b57b4e0c65e8d6fc4851875623f67cf10e133ff8a49da57afa45b7",
+   "in": "git"
+  },
+  {
+   "path": "baseline.json",
+   "size": 367,
+   "sha256": "774caf3c604dafa89a2ee84d87501fd3abba9a6555d23353b2e5e44592ea2fcb",
+   "in": "git"
+  },
+  {
+   "path": "docs/MODEL_INDEX.md",
+   "size": 9887,
+   "sha256": "1bc40deb445513e42b2f940dbf71ccbb40e79364e02517325cd2535d86c9b6fe",
+   "in": "git"
+  },
+  {
+   "path": "docs/citation.bib",
+   "size": 378,
+   "sha256": "fba8c4c2d09b476b137c17e891c0e3637d8305f07d5a15f490c6f6df6a28e938",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.md",
+   "size": 5203,
+   "sha256": "e4330c5dbc0e255e12f4dcecbf52d5a42a2b5eec82a817a3289c85ab4c5af99b",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.pdf",
+   "size": 8490,
+   "sha256": "9d004207eed345ccc52261a03f6a0586ab8b490ca9001513e940c117d64c3489",
+   "in": "git"
+  },
+  {
+   "path": "docs/source-manifest.json",
+   "size": 2349,
+   "sha256": "beb45a2fe5b361f7bddfe70aad1cc06fe3c71bac39498969b63fe05c0fe24c66",
+   "in": "git"
+  },
+  {
+   "path": "evaluate.py",
+   "size": 3750,
+   "sha256": "20b8405483f3788c08c0aa46c9e435a9aa19244ab7e6221138028024ddc98fa9",
+   "in": "git"
+  },
+  {
+   "path": "finetuned.json",
+   "size": 401,
+   "sha256": "c597abac93988c585cec154b2d1ed30beb572884ad6cf7065b7ef8f3df4ec8bf",
+   "in": "git"
+  },
+  {
+   "path": "preparation.json",
+   "size": 234,
+   "sha256": "592c37642fbdf4284f104e9821bdf74465197b43633de125c83b3e72df394dc6",
+   "in": "git"
+  },
+  {
+   "path": "prepare_data.py",
+   "size": 3214,
+   "sha256": "17fe23ad4b740217acadd3debc97fc58c84b285f81e46ebf19514ddc5fe646bb",
+   "in": "git"
+  },
+  {
+   "path": "quantized-baseline.json",
+   "size": 368,
+   "sha256": "3c57aac45d0e2b203936f86d3190e6325214d83ae3fdfa4474da01eebb96ce33",
+   "in": "git"
+  },
+  {
+   "path": "requirements-lock.txt",
+   "size": 1357,
+   "sha256": "acb5f5b03b807deb5387be97da25195d96bf3e7c6887cb1c05710b7b6376d311",
+   "in": "git"
+  },
+  {
+   "path": "selected_checkpoint.txt",
+   "size": 37,
+   "sha256": "b4875ec3e8dddc3ae26d9c6538d2f8d927e5c6d711ff6806e94735c5062c79ac",
+   "in": "git"
+  },
+  {
+   "path": "train.json",
+   "size": 522,
+   "sha256": "6cf1416dd30a3f36d76102d692e90b042b1ae5e36543ebc6b984e8c3f16d8479",
+   "in": "git"
+  },
+  {
+   "path": "weights.safetensors",
+   "size": 21691604,
+   "sha256": "9254667aa2313ed995b355af27d001fd5fb215057b43be8ac033179431167a5c",
+   "in": "release",
+   "assets": [
+    {
+     "name": "weights.safetensors",
+     "size": 21691604,
+     "sha256": "9254667aa2313ed995b355af27d001fd5fb215057b43be8ac033179431167a5c"
+    }
+   ]
+  }
+ ]
+}

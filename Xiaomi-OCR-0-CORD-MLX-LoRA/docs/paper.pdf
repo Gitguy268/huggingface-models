@@ -1,0 +1,173 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA)
+>> /Border [ 0 0 0 ] /Rect [ 108.68 698.29 284.704 707.89 ] /Subtype /Link /Type /Annot
+>>
+endobj
+5 0 obj
+<<
+/Annots [ 4 0 R ] /Contents 19 0 R /MediaBox [ 0 0 595.28 841.89 ] /Parent 18 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+6 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA/blob/90fb53d266b4ac60e00d53c0a7ae901178bcfff3/README.md)
+>> /Border [ 0 0 0 ] /Rect [ 135.368 332.29 255.84 341.89 ] /Subtype /Link /Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA/blob/90fb53d266b4ac60e00d53c0a7ae901178bcfff3/train.json)
+>> /Border [ 0 0 0 ] /Rect [ 135.368 315.29 240.736 324.89 ] /Subtype /Link /Type /Annot
+>>
+endobj
+8 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA/blob/90fb53d266b4ac60e00d53c0a7ae901178bcfff3/preparation.json)
+>> /Border [ 0 0 0 ] /Rect [ 135.368 298.29 265.64 307.89 ] /Subtype /Link /Type /Annot
+>>
+endobj
+9 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA/blob/90fb53d266b4ac60e00d53c0a7ae901178bcfff3/baseline.json)
+>> /Border [ 0 0 0 ] /Rect [ 135.368 281.29 254.968 290.89 ] /Subtype /Link /Type /Annot
+>>
+endobj
+10 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA/blob/90fb53d266b4ac60e00d53c0a7ae901178bcfff3/quantized-baseline.json)
+>> /Border [ 0 0 0 ] /Rect [ 135.368 264.29 292.32 273.89 ] /Subtype /Link /Type /Annot
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA/blob/90fb53d266b4ac60e00d53c0a7ae901178bcfff3/finetuned.json)
+>> /Border [ 0 0 0 ] /Rect [ 135.368 247.29 258.088 256.89 ] /Subtype /Link /Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA/blob/90fb53d266b4ac60e00d53c0a7ae901178bcfff3/evaluate.py)
+>> /Border [ 0 0 0 ] /Rect [ 135.368 230.29 249.192 239.89 ] /Subtype /Link /Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA/blob/90fb53d266b4ac60e00d53c0a7ae901178bcfff3/selected_checkpoint.txt)
+>> /Border [ 0 0 0 ] /Rect [ 135.368 213.29 291.432 222.89 ] /Subtype /Link /Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://huggingface.co/Lucasgitguy-co/image3d-student/blob/main/docs/references/model-evolution-paper.md)
+>> /Border [ 0 0 0 ] /Rect [ 135.368 196.29 419.912 205.89 ] /Subtype /Link /Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/Annots [ 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R ] /Contents 20 0 R /MediaBox [ 0 0 595.28 841.89 ] /Parent 18 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+16 0 obj
+<<
+/PageMode /UseNone /Pages 18 0 R /Type /Catalog
+>>
+endobj
+17 0 obj
+<<
+/Author (Lucas van de weerd) /CreationDate (D:20261107100307+01'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261107100307+01'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Xiaomi OCR on CORD: MLX receipt-extraction LoRA) /Trapped /False
+>>
+endobj
+18 0 obj
+<<
+/Count 2 /Kids [ 5 0 R 15 0 R ] /Type /Pages
+>>
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1629
+>>
+stream
+Gatm:D/\/e&H88.ESm&kP!Zk9lF3p#LCS$N\].HR(^c]m>APQ_V'tL1qscb2[M,Qu]+'Z#bE9cUkFR$l];37+Q25^P"8oZ^Mq9DR)(aC$(.ePM9DEdXQHUM?Q`P@s=])'#puP18`LrSa%qT(Y%ir;IgBEtVo6!suO69YL<])-+S'?k]Y%:J:%*Z^389Z1)>b8j=L\&\\n8T]?B"EnSL;.,QU/b+\%L`j$=LpABGC#2G$4UMsX1jAN-WpB+Z98Otjt%t)C`bTao[N'16f&/^q(.rc6il+=4N8'JLO!4R[:X,Y4TW_KX'Nr-f,8+u.lSta[HAVWf=cj<<t!@^?<o.3H3%q;57hdbEj.:T>/Q&Z>4'.r?g>VR8'$.Sf.jin5G2Ncp/<MfJ?gC`9g'-8,&FfA#2od61dp(7e3;iRmei)W,^>CtlkHJ"Xq%DE";<I/+RNUTq19ME8up4m$h3*g(AK1qjE6bS;PpdXjQ%@G7XG`WNJZDW`K&Z>R#SjL?T"na$[iE<9"_up3k(B7O;Ca"or?6*XK#;)(DT<WRPG\<cT"f7l"n'Hlh*;'M5EuH[FC)IdWWY&^,gbS)SMA1ALls*2ek#2IIX;'E>iB#Cur/c>GK0eUTu,+QCO6]j1lTt=AmCIRtJ4^cSl\F*WQ!8l5_uX4b5*e[`*m[l$tZ$Ode*qQJh_gTf3?]*%d+:-Z'!%M-Ud=\A\p`+BK#kUkmsHpY:WAU_3n-L_8FLZ?sZsjdg5)K8*SU%ts,c"I:V@os@"2&B8F'78e!Lb?I</-S';"mSlj@fp7Mmhar6f-mV)n%QU'$ANq#E+Q=b/fno:WO-m-F4\akJci\SX%!GTU"#nq=T1WJ?l.=`0qB*<JTRmE`H6Lq=o@NY2Oo-OlbRmV\LLV.O7e\T-V7^gA<X3ND>]\jMe/ToGQr]atM.qJ&r4?nc!P.G?naFo.FXQi7FTQJ482%rKDdknjEch!C29MKF@(]F&K>*4.BhQbndRi!IJFo^D&S=p+o&VRPG`9o(nK*nP6+IAqQL=HGi++N$@>17Q)mK1;(iA>'.Sj!9,NtXSpI?,f(-s!-&O@:#'u;GQq4B$]p1Ps>1Ur<Tb_sg<#>VFtrQmH>2I+@N8Yn73,aldG[mE^qK.LfJ<:j`)]l(&9e4G.P'*:N5O;,.8S`..AE,j-ZL5g9._\D&3RG+S#p*^euW7?NP.)[:T7",:o)&(`c\KmfB6#a+g1_'^H1:2_)9IQ!gSZ@])POc@uae$Lpp7sn\<rYtpbS#0df^`SFBNs;_8t:BP]?d&fd0M8C(iapB2P\*NqC^Ks9c4-VYpTe>:W.T(eK):.H]A"`OILE+9um$[IL\fZOu?jE2S/B>Ma]HEeMYPqi8)b#Wgu>!1NI&:Xh)-k%n].=l1@MIV#D:1-9mS&8Q`jnLFf_$o6ces#[u;&$u_s-4;VPrW=.RSdfaW*AqZIgOg`'-m&-H#;<+^/dI=]cDEO)Edt?3&,j8"sdZ9GG.e>,51Z6&CE;HJpU@1N/BC(cWBhO"a-ino%kAIh9F\&gm@SZBXc=''Z8_OsJd:gt-kU&eXNIm:G/ngo*'J54.5tfoOp==iTrF>95H6"YpS?u\jj/u%saOb*&NS==%Yl\Qf"1/hY_Z~>endstream
+endobj
+20 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2136
+>>
+stream
+Gatm<CN&":')h6*0jfh((;#O^=uGLKa%=_qH(`IB!_#s'>`$)96kU5so#=+Jr&pjO?/%;Ef8?j,4sY.1bjZ&(O?Rr7q<gDLLgDXsg!;kX!A2pa7kCCr)g\nS@1-P&fZWVO)T=mG]KW;DnL.#/U,\,!Q]aP&$jIJjI)_=hGSp3qOqEVbF:j6%N2+T)W86),rW!#^_N:&uS\F?/XuFdF]'FXEkT<ucHs=daQdgm^[0DsqHDdo6[1Y%p?BBP1bE'%._0W_%1(HG_a2)FJ\FJ)3PJ,k,daVof$n8u'jtQYM/ETBQccl!ej:5:FDG<=l3>f*aJisP\]t0A\W,k8;/q@#IV9q4As,P\_k=Oh'SU9eq?!#/+$T$g)?a98]pQuaMZ2h/sk]F?MAGE1CHcp2q[rNcO)1-M\$:1+fM1WY\00='IWbF%XTc)O'V;Q-hKP>!m'fYq(,K1Ij)eun95-nb;(kLk_2-dTD"Xl6B;/9n,'jN2TWOk0/>CK;H/O[eGX=S;beOW8l461`0)53&_<&GnddEUoZf"uO:.)tGX0Uc$IM\:4d5Bjauno%D'[-"2#cUl\?fYN\bnI*^p-/W*@.<5htFa7gGgA;_hd0_>G[klHiUnOdjW`g9D#rq)OED90.e/EtMEGg$;)[#AJ>1bZ.=76/MN,7t#jqeWNVWYiV&D>')_l44G>etD%*Y"E?[M\u-cR>/X32:.VnViVKV))<QFd,b[%6A,M>;%1d7D>CGcC&6dBK9,Rq1Ys0R-"EO-YWIr/I"8UH&cm\:s'#-WMS\gdY8uZh-scKMt2,Y89QY05DU3(9JHAGRCh'e&4LDueS)Yu+%D^SCHkKZ(//aff$iSab:,l@2i860`T9UllH>K_qdC#gT&:b`R-/nl5ea/K9on!KniXa-S/jJW!qN+'\eVMHZWf7.b4>`PhS2VQPFESu4MgGQ8Ue<@gR0ZERCDI%m6=/&8"1#lQ9@e!$0h,HLIqDWZU)UJoP8W"_uIajW%F;dJhVqn8co>M/(/rtkLOp7X3.R:pgSs2n,M9&i[c(\`n_S*r']fu@e<,jdL8a`l%duK\j5$:N\')g&M9_?Lp)W0?4n8(d[4)sIA^a'C=,@1^-BB"dCLjO3FnO-4/[]R'i\i.C-=4L`??JsP08a6W[u[1$DLO#Y9hQ7Kkq1^D?VW/kX3>4Eo6&L(6LjF?!GiU.O^*=._q=5"UCC?TtNisBZd"gn8otaQM&6Aftq9db8SQId;-)=NQ--FWC$50:]Jmn=Cm)U$J`qDQ"WhIcq^#]S\MpaC#rK!J#_$/;W?;32\8;6gnln"gP>Oli-qfTp^93W%E)#LpP&E&+95A30WSuK"F*XR%>RWI#L%7q3;P[#V\ahZ`4Y9BA<Im;.#`e[g3Y4N;@Ve/$E`9q<UC$U15DeB:6F*%'>*dtotlipNKo6&d2o+7='61a:IO$+d=m)X/204;=\<c&!mal;Q^u-t*eP'%nMKgjr+jijfM1Ru2gPj3b#asB;!8;8\[-m0a"9<TUtC[&JQhl&oF)t8d^NoaRI>(<.pgCV,WN,)Ct..OMB92[+@._LN?ZBZ'$QdG8bLZWolJV:2E(`])hh":C9MR)o*1c\#*W\&f&_\Xn!sMq+W@s&e@B-,3/ML'aLba\^ZucqfM<aF/Z^hl+#"4W*l#,uDa2K_0tBWZBu#$>Ck2[:[O,V=Pe"H#B\f0c]+We#!YK:B6cIg)k$^c(a<)sVqSr^7/a@VA]%SeMLCMR,IYL_r7/X\/6Sa\i28df<3Y>Z<ko7m]mi6$9VuIRhhNTg:DOB$c`6LQjJq-s^4[t[I5o6`M?G:j,Wktol,<t"NICU=[*7'ci:-osp5jddc(W<f"%^KUXlu3$mT".#CSd'S29`cD2!'bA*Sd9TS9L9dr5ec.Kc_!1OkamP!5Rbbf)"o=/:BWg_9S/j2J3L'?Ji20;Nna:UiEf3nh4I5piY!.Zs3rH=+_JHUDiVY@gp9iRdIA?b#sl4$p-A>RCWc&bUH_gB_e)VYqQBus0.#M_][HFU.!rh`X/=L]'(f)_mMUF36Ma,c-jb+SCE"t'\5YgOSl*/h_RC#*T=Y1^#W1`VAFD!uJ7q=Y!<?8?%k0U<_B!tgG>0Bm.^R)N=E3*)EIBdRFRhZ[p(V-~>endstream
+endobj
+xref
+0 21
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000530 00000 n 
+0000000749 00000 n 
+0000001014 00000 n 
+0000001281 00000 n 
+0000001553 00000 n 
+0000001823 00000 n 
+0000002103 00000 n 
+0000002375 00000 n 
+0000002644 00000 n 
+0000002925 00000 n 
+0000003176 00000 n 
+0000003449 00000 n 
+0000003519 00000 n 
+0000003839 00000 n 
+0000003906 00000 n 
+0000005627 00000 n 
+trailer
+<<
+/ID 
+[<a384031eebeba36e2a6c25e6b73bf648><a384031eebeba36e2a6c25e6b73bf648>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 17 0 R
+/Root 16 0 R
+/Size 21
+>>
+startxref
+7855
+%%EOF

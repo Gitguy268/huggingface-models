@@ -1,0 +1,22 @@
+{
+  "model": "xiaomi-research/Xiaomi-OCR-0",
+  "data": "data",
+  "algorithm": "sft",
+  "train_type": "lora",
+  "quantization_bits": 4,
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "batch_size": 1,
+  "gradient_accumulation_steps": 8,
+  "learning_rate": 0.00005,
+  "train_on_completions": true,
+  "max_seq_length": 1536,
+  "grad_checkpoint": true,
+  "cache_size": 2,
+  "steps_per_report": 10,
+  "steps_per_eval": 200,
+  "val_batches": 20,
+  "steps_per_save": 200,
+  "adapter_file": "adapters/weights.safetensors",
+  "seed": 42
+}

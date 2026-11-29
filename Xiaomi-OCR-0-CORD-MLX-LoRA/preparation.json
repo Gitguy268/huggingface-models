@@ -1,0 +1,14 @@
+{
+  "train": {
+    "retained": 800,
+    "excluded_for_length_or_mask": 0
+  },
+  "validation": {
+    "retained": 100,
+    "excluded_for_length_or_mask": 0
+  },
+  "test": {
+    "retained": 100,
+    "excluded_for_length_or_mask": 0
+  }
+}

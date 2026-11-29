@@ -1,0 +1,11 @@
+{
+  "base_model": "xiaomi-research/Xiaomi-OCR-0",
+  "adapter": null,
+  "baseline_quantized": false,
+  "split": "test",
+  "examples": 100,
+  "valid_json_rate": 0.66,
+  "exact_json_match": 0.0,
+  "leaf_micro_f1": 0.03987313094698686,
+  "note": "Exact path/value metric; menu array order matters. Resized, length-filtered CORD subset, not an official benchmark score."
+}
