@@ -1,0 +1,136 @@
+{
+ "name": "K2-Horizon-4x0.9B-MoE-heretic-GGUF",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-heretic-GGUF",
+ "revision": "7fa8d884a811df317000faac9f09eff19abe836f",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "K2-Horizon-4x0.9B-MoE-heretic-BF16.gguf",
+   "size": 6123744384,
+   "sha256": "56f9e2ef75afd77aadcc49dd1f03c7dc6a4e216b05e8e00e0a284f956955e22e",
+   "in": "release",
+   "assets": [
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-heretic-BF16.gguf.part00",
+     "size": 1900000000,
+     "sha256": "cc01b0fffcdf86013367b6b1efdda69365409dc49adac65ac86ff8e32844d139"
+    },
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-heretic-BF16.gguf.part01",
+     "size": 1900000000,
+     "sha256": "0cb750fb4822fb2ea751fd64e522c7c64d36e0c3133c365b53580fb9bcbcae24"
+    },
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-heretic-BF16.gguf.part02",
+     "size": 1900000000,
+     "sha256": "7569509bd04d9d822f620fa4f0e68cbbf60906985da3b54dae5553129905f217"
+    },
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-heretic-BF16.gguf.part03",
+     "size": 423744384,
+     "sha256": "cc7ccd8f5ab24c375b667036b2ac7236b9727c1d71eabb0003c4a84b0649a7e3"
+    }
+   ]
+  },
+  {
+   "path": "K2-Horizon-4x0.9B-MoE-heretic-Q3_K_M.gguf",
+   "size": 1492864128,
+   "sha256": "58703eb9f99c9d09ae26f2ac4f0591c7d8c53b28e0ab6738476300a2b0c47a9f",
+   "in": "release",
+   "assets": [
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-heretic-Q3_K_M.gguf",
+     "size": 1492864128,
+     "sha256": "58703eb9f99c9d09ae26f2ac4f0591c7d8c53b28e0ab6738476300a2b0c47a9f"
+    }
+   ]
+  },
+  {
+   "path": "K2-Horizon-4x0.9B-MoE-heretic-Q4_K_M.gguf",
+   "size": 1866809472,
+   "sha256": "d7fca25a105e3ff59f8981a3655535364bb7891d8680ea670043e8caf94af9ed",
+   "in": "release",
+   "assets": [
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-heretic-Q4_K_M.gguf",
+     "size": 1866809472,
+     "sha256": "d7fca25a105e3ff59f8981a3655535364bb7891d8680ea670043e8caf94af9ed"
+    }
+   ]
+  },
+  {
+   "path": "K2-Horizon-4x0.9B-MoE-heretic-Q4_K_S.gguf",
+   "size": 1762619520,
+   "sha256": "2e9797d5ecfe8fb0538369c46d9f49f9a4f05a900b783922d9adaa84a08a9b8d",
+   "in": "release",
+   "assets": [
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-heretic-Q4_K_S.gguf",
+     "size": 1762619520,
+     "sha256": "2e9797d5ecfe8fb0538369c46d9f49f9a4f05a900b783922d9adaa84a08a9b8d"
+    }
+   ]
+  },
+  {
+   "path": "K2-Horizon-4x0.9B-MoE-heretic-Q5_K_M.gguf",
+   "size": 2180546688,
+   "sha256": "886508890076167b64a44c610bde5f62c9b07bdcc1518185318a7317ae41e7a3",
+   "in": "release",
+   "assets": [
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-heretic-Q5_K_M.gguf.part00",
+     "size": 1900000000,
+     "sha256": "ab5969bda50b89ccb7f7fcde2cdffc8cd34b0337cf4020f0ef4013e7c575954a"
+    },
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-heretic-Q5_K_M.gguf.part01",
+     "size": 280546688,
+     "sha256": "0fe69ed80fa86235f8a4e1cd8f64363e9751bffbc60cf93bb657bb4c6604e33b"
+    }
+   ]
+  },
+  {
+   "path": "K2-Horizon-4x0.9B-MoE-heretic-Q6_K.gguf",
+   "size": 2513892480,
+   "sha256": "f4568dda3be74b99d08f47ff8cd6d1dbb506eb8971125c9b166b5bb5f67a1f24",
+   "in": "release",
+   "assets": [
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-heretic-Q6_K.gguf.part00",
+     "size": 1900000000,
+     "sha256": "35ea1e7fd9f56012e72faaa62091deedd1e31f959106437cf506259029a6878a"
+    },
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-heretic-Q6_K.gguf.part01",
+     "size": 613892480,
+     "sha256": "049c99c542de844efb28667d929119a400ee710efca9377e1549e5b028d3ca4c"
+    }
+   ]
+  },
+  {
+   "path": "K2-Horizon-4x0.9B-MoE-heretic-Q8_0.gguf",
+   "size": 3254987904,
+   "sha256": "2846f99ce93b511990ed6a341f0aa4cea11e7f0fffc4fe1a049126274797cae8",
+   "in": "release",
+   "assets": [
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-heretic-Q8_0.gguf.part00",
+     "size": 1900000000,
+     "sha256": "764842279954c2dff8821211459717ee988e4d55fb9cd1e854b13ca1a6a90fcf"
+    },
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-heretic-Q8_0.gguf.part01",
+     "size": 1354987904,
+     "sha256": "97ae19fd7f26b068abbb7cda212268310c04e27563fe413f67a5b6982ff7cee2"
+    }
+   ]
+  },
+  {
+   "path": "README.md",
+   "size": 5762,
+   "sha256": "9771333cd27316d710b912c5f23744f0df44d816994849c1c4a92cec02dbb5a9",
+   "in": "git"
+  }
+ ]
+}
