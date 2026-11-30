@@ -1,0 +1,20 @@
+{
+  "baseline_validation": {
+    "teacher_agreement": 0.25322128851540615,
+    "examples": 1785
+  },
+  "epochs": [
+    {
+      "teacher_agreement": 0.9803921568627451,
+      "examples": 1785
+    },
+    {
+      "teacher_agreement": 0.9910364145658264,
+      "examples": 1785
+    }
+  ],
+  "test": {
+    "teacher_agreement": 0.9941451990632318,
+    "examples": 1708
+  }
+}

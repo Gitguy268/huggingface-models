@@ -1,0 +1,13 @@
+{
+  "model": "d1-2B",
+  "out": "models/spot-snake-d1-2B-v0.1",
+  "epochs": 2,
+  "limit": 0,
+  "eval_limit": 0,
+  "lr": 0.0001,
+  "rank": 8,
+  "device": "mps",
+  "base_revision": "10e7671d44e4b37700020b1eed3f594c5f2af0b4",
+  "seed": 42,
+  "calibration": "reset to identity; probabilities are uncalibrated after adaptation"
+}

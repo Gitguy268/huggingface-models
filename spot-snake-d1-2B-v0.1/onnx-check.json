@@ -1,0 +1,10 @@
+{
+  "graph": "decoder_q4f16.onnx",
+  "provider": "CPUExecutionProvider",
+  "rows": 1708,
+  "teacher_agreement": 0.9894613583138173,
+  "same_move_as_safetensors": {
+    "rows": 32,
+    "agreement": 1.0
+  }
+}

@@ -1,0 +1,3 @@
+Modified checkpoint: post-trained for Spot Snake using the supplied synthetic room-teacher dataset.
+Upstream model: LiquidAI/d1-2B at 10e7671d44e4b37700020b1eed3f594c5f2af0b4.
+Training modifies weights, regenerates saved metadata and resets calibration. Upstream runtime source is retained unchanged. No upstream benchmark or calibration claims carry over.

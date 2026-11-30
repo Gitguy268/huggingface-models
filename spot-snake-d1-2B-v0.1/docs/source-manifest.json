@@ -1,0 +1,27 @@
+{
+  "repo": "Lucasgitguy-co/spot-snake-d1-2B-v0.1",
+  "reviewed_revision": "baf2bb6a85d3962af091dbf03a44d4377ff57aaa",
+  "review_date": "2026-11-07",
+  "sources": [
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/spot-snake-d1-2B-v0.1/blob/baf2bb6a85d3962af091dbf03a44d4377ff57aaa/README.md",
+      "sha256": "23561cfb38d51ae0cddb507747dd1be37f744ac1cc1dc1dc0358a6f04531ea4c"
+    },
+    {
+      "path": "metrics.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/spot-snake-d1-2B-v0.1/blob/baf2bb6a85d3962af091dbf03a44d4377ff57aaa/metrics.json",
+      "sha256": "2aea8c5d7ef536b301d4ac69f2fbcbccf4e038f879197c93c1222084d1fbf0fc"
+    },
+    {
+      "path": "training.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/spot-snake-d1-2B-v0.1/blob/baf2bb6a85d3962af091dbf03a44d4377ff57aaa/training.json",
+      "sha256": "0d621c9aad694ce14e0c5f4e50ba64282cda6e85eb786d9fccacfe5619e0844d"
+    },
+    {
+      "path": "reload-check.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/spot-snake-d1-2B-v0.1/blob/baf2bb6a85d3962af091dbf03a44d4377ff57aaa/reload-check.json",
+      "sha256": "6649c91a9357400a5c17ace8a3ae1c623ace42dfefcae7f94d33021ed3aa7739"
+    }
+  ]
+}
