@@ -1,0 +1,27 @@
+{
+  "repo": "Lucasgitguy-co/Lucas-Image-2.1-Turbo-Q2K-SakuraEncoder",
+  "reviewed_revision": "c8450700eb1d684d92e8c4b02767c11651bbca60",
+  "review_date": "2026-11-07",
+  "sources": [
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/Lucas-Image-2.1-Turbo-Q2K-SakuraEncoder/blob/c8450700eb1d684d92e8c4b02767c11651bbca60/README.md",
+      "sha256": "b00385f8a8b1043aaebbf3995b72753ea9d3b04fc42b400c30deeacc97438e97"
+    },
+    {
+      "path": "provenance.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/Lucas-Image-2.1-Turbo-Q2K-SakuraEncoder/blob/c8450700eb1d684d92e8c4b02767c11651bbca60/provenance.json",
+      "sha256": "41da54139a3c2ff46e311d588a5430c2bacb0af02afe521bdfbb7625a36ad9b3"
+    },
+    {
+      "path": "smoke-test.json",
+      "url": "https://huggingface.co/Lucasgitguy-co/Lucas-Image-2.1-Turbo-Q2K-SakuraEncoder/blob/c8450700eb1d684d92e8c4b02767c11651bbca60/smoke-test.json",
+      "sha256": "b26396b7b96355bf273f3e8612be33eb54516db2bea2a1ed99d6fd8d7c9ea47c"
+    },
+    {
+      "path": "docs/USAGE.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/Lucas-Image-2.1-Turbo-Q2K-SakuraEncoder/blob/c8450700eb1d684d92e8c4b02767c11651bbca60/docs/USAGE.md",
+      "sha256": "febf2d50436f08fa406a1f58929507be57fda003df78409e4a267082768ad26c"
+    }
+  ]
+}

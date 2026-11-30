@@ -1,0 +1,17 @@
+{
+  "result": "generated PNG; inspect visually",
+  "resolution": [
+    512,
+    512
+  ],
+  "seed": 42,
+  "prompt": "A red ceramic teapot on a wooden kitchen table, daylight",
+  "runtime_commit": "c6dfa9def12fd0cb36ac7149ba30a75792bedbf0",
+  "parameter_storage": "disk",
+  "managed_gpu_budget_gib": 6,
+  "model_sha256": [
+    "19c0c8aba44d7dbd760e0d916e3eae8dcc285244cbeca98c34aa0e59c32fb709",
+    "d18db8e88ba0d109c937abb878c15c592965867fd0ab5fa43bc206091b699151",
+    "bb21f7473051e1ac368515dd3f2e15cd44d7a11748ee8823e1ddca3e4876b7c9"
+  ]
+}

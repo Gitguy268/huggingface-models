@@ -1,0 +1,26 @@
+{
+  "files": [
+    {
+      "repo": "unsloth/Qwen-Image-2.1-Turbo-GGUF",
+      "revision": "5d1f9f759ea877ae556cda88dbec958b62ad3809",
+      "file": "qwen-image-2.1-turbo-Q2_K.gguf",
+      "sha256": "19c0c8aba44d7dbd760e0d916e3eae8dcc285244cbeca98c34aa0e59c32fb709",
+      "bytes": 2466137920
+    },
+    {
+      "repo": "webmp3/Sakura-Qwen-Image-2.1-Turbo-Uncensored-GGUF",
+      "revision": "accbcadb5d422f8cba0c44373b1229bfc9e7218b",
+      "file": "Sakura-TextEncoder-Qwen3VL-8B-Uncensored-4bit-4.68GiB.gguf",
+      "sha256": "d18db8e88ba0d109c937abb878c15c592965867fd0ab5fa43bc206091b699151",
+      "bytes": 5027784896
+    },
+    {
+      "repo": "webmp3/Sakura-Qwen-Image-2.1-Turbo-Uncensored-GGUF",
+      "revision": "accbcadb5d422f8cba0c44373b1229bfc9e7218b",
+      "file": "qwen_image_2.1_vae_bf16.safetensors",
+      "sha256": "bb21f7473051e1ac368515dd3f2e15cd44d7a11748ee8823e1ddca3e4876b7c9",
+      "bytes": 675509688
+    }
+  ],
+  "changes": "Packaging and documentation only; no new training or quantization."
+}

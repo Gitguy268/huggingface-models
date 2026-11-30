@@ -1,0 +1,9 @@
+Qwen is licensed under the Qwen RESEARCH LICENSE AGREEMENT, Copyright (c) 2026 Hangzhou Tongyi Laboratory Technology Co., Ltd. All Rights Reserved.
+
+Built with Qwen.
+
+This repository contains modified (quantized) versions of Qwen/Qwen-Image-2.1-Turbo and, where listed in the README, a modified version of its text encoder (part of its weights edited by us to reduce refusals).
+All modified files carry the changes described in README.md ("What we changed"). A copy of the Qwen RESEARCH LICENSE AGREEMENT is distributed with this work as LICENSE.
+Use is limited to non-commercial purposes (research or evaluation) as defined in that agreement.
+
+Changes: see "What we changed" in README.md. qwen_image_2.1_vae_bf16.safetensors is an unmodified copy of the official file (Comfy-Org/Qwen-Image-2.1). Tokenizer and scheduler are not part of this repository.

@@ -1,0 +1,147 @@
+{
+ "name": "Lucas-Image-2.1-Turbo-Q2K-SakuraEncoder",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/Lucas-Image-2.1-Turbo-Q2K-SakuraEncoder",
+ "revision": "0a1de4505f725dc510e7dd06b23f9d9caf16fa87",
+ "license": "qwen-research",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 7831,
+   "sha256": "8dc973f024ff95966bea25866efa443fd16776dcb1001e681e3d467ea572b28d",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 972,
+   "sha256": "09d1d93f36f56d1046f0b0e7188ae451e1493a0fe5e7ae363786e04625cd9290",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 2738,
+   "sha256": "2794fde56ee637160bfe5f9045a90a63c013e609aa2a76fb4fc0165f65736219",
+   "in": "git"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 324,
+   "sha256": "9211e1501b2d7c7c5cf23e4b052e8de5ca097395b15b569f5c053c39e77add5c",
+   "in": "git"
+  },
+  {
+   "path": "Sakura-TextEncoder-Qwen3VL-8B-Uncensored-4bit-4.68GiB.gguf",
+   "size": 5027784896,
+   "sha256": "d18db8e88ba0d109c937abb878c15c592965867fd0ab5fa43bc206091b699151",
+   "in": "release",
+   "assets": [
+    {
+     "name": "Sakura-TextEncoder-Qwen3VL-8B-Uncensored-4bit-4.68GiB.gguf.part00",
+     "size": 1900000000,
+     "sha256": "2514e41a2a9ced90d46d58ee1aae34e0c5a4ea30fd68903968f2530261e45b80"
+    },
+    {
+     "name": "Sakura-TextEncoder-Qwen3VL-8B-Uncensored-4bit-4.68GiB.gguf.part01",
+     "size": 1900000000,
+     "sha256": "eef9dc5e9aa0e153c3a226696a5f945928f7a439261bdf7048c271e87066468b"
+    },
+    {
+     "name": "Sakura-TextEncoder-Qwen3VL-8B-Uncensored-4bit-4.68GiB.gguf.part02",
+     "size": 1227784896,
+     "sha256": "0a601d3926d3962b3b17f8cd4e182cc90e149974178cfbe7ef9f87fcb0ed1a22"
+    }
+   ]
+  },
+  {
+   "path": "docs/MODEL_INDEX.md",
+   "size": 9887,
+   "sha256": "1bc40deb445513e42b2f940dbf71ccbb40e79364e02517325cd2535d86c9b6fe",
+   "in": "git"
+  },
+  {
+   "path": "docs/USAGE.md",
+   "size": 6421,
+   "sha256": "febf2d50436f08fa406a1f58929507be57fda003df78409e4a267082768ad26c",
+   "in": "git"
+  },
+  {
+   "path": "docs/citation.bib",
+   "size": 412,
+   "sha256": "e51f83be662029875ba63db2b6389fd0cc2f4316d70aa1b25bbdaade6095f128",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.md",
+   "size": 4127,
+   "sha256": "05101fc13d8c2315e84a04e74c43251ae353b6b4eadce40c2a6d931f68b4b387",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.pdf",
+   "size": 6737,
+   "sha256": "388fd553838c3c46d6c17d0a9888ff9a875134c5bdba610a6da55a8ab23ac862",
+   "in": "git"
+  },
+  {
+   "path": "docs/source-manifest.json",
+   "size": 1312,
+   "sha256": "41d79513974dda42cde9b5b89bf586be3930b27bb807885900808be961c56ec9",
+   "in": "git"
+  },
+  {
+   "path": "licenses/Sakura-LICENSE",
+   "size": 7831,
+   "sha256": "8dc973f024ff95966bea25866efa443fd16776dcb1001e681e3d467ea572b28d",
+   "in": "git"
+  },
+  {
+   "path": "licenses/Sakura-NOTICE",
+   "size": 854,
+   "sha256": "ee597de584e7103e98635f17bca2d1b2ce69df4a6a12354c7a3e01009f891cdd",
+   "in": "git"
+  },
+  {
+   "path": "provenance.json",
+   "size": 1020,
+   "sha256": "41da54139a3c2ff46e311d588a5430c2bacb0af02afe521bdfbb7625a36ad9b3",
+   "in": "git"
+  },
+  {
+   "path": "qwen-image-2.1-turbo-Q2_K.gguf",
+   "size": 2466137920,
+   "sha256": "19c0c8aba44d7dbd760e0d916e3eae8dcc285244cbeca98c34aa0e59c32fb709",
+   "in": "release",
+   "assets": [
+    {
+     "name": "qwen-image-2.1-turbo-Q2_K.gguf.part00",
+     "size": 1900000000,
+     "sha256": "a55ac6fe7fea70fdbec653e69e809fc2280e6086fe949d88246288734c964d21"
+    },
+    {
+     "name": "qwen-image-2.1-turbo-Q2_K.gguf.part01",
+     "size": 566137920,
+     "sha256": "f6ddeacd186338f9c5418422de0fec7e245b3e987f992b79b4b7a154f9c58a44"
+    }
+   ]
+  },
+  {
+   "path": "qwen_image_2.1_vae_bf16.safetensors",
+   "size": 675509688,
+   "sha256": "bb21f7473051e1ac368515dd3f2e15cd44d7a11748ee8823e1ddca3e4876b7c9",
+   "in": "release",
+   "assets": [
+    {
+     "name": "qwen_image_2.1_vae_bf16.safetensors",
+     "size": 675509688,
+     "sha256": "bb21f7473051e1ac368515dd3f2e15cd44d7a11748ee8823e1ddca3e4876b7c9"
+    }
+   ]
+  },
+  {
+   "path": "smoke-test.json",
+   "size": 541,
+   "sha256": "b26396b7b96355bf273f3e8612be33eb54516db2bea2a1ed99d6fd8d7c9ea47c",
+   "in": "git"
+  }
+ ]
+}
