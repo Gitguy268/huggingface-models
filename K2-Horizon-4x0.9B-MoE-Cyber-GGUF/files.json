@@ -1,0 +1,246 @@
+{
+ "name": "K2-Horizon-4x0.9B-MoE-Cyber-GGUF",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-Cyber-GGUF",
+ "revision": "ccbfea32950e3cbfc5ed50a74ac9b939e694d3d5",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "K2-Horizon-4x0.9B-MoE-Cyber-BF16.gguf",
+   "size": 6123743968,
+   "sha256": "f9e6a57e5f9a323ee5290e42129d637373bb90649c0f45fc53272edd0d6daf1b",
+   "in": "release",
+   "assets": [
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-Cyber-BF16.gguf.part00",
+     "size": 1900000000,
+     "sha256": "9a625becb14e57e9075e53ac2853c33dadd109e0d15a397e2c2261281055505d"
+    },
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-Cyber-BF16.gguf.part01",
+     "size": 1900000000,
+     "sha256": "720bf81330cafea88ce092a501b2d2f2f237a75de973d5d5de6a421ed6c4a8ac"
+    },
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-Cyber-BF16.gguf.part02",
+     "size": 1900000000,
+     "sha256": "0e694887d6e1fe725c2f055bfaf21ee8bc5e82ab932a67cc5326cc25b9d60d3b"
+    },
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-Cyber-BF16.gguf.part03",
+     "size": 423743968,
+     "sha256": "25ae175eab4a62fa3e96f970e6e4797d34d1dfaf4da4fba0e53c5af773de6997"
+    }
+   ]
+  },
+  {
+   "path": "K2-Horizon-4x0.9B-MoE-Cyber-Q4_K_M.gguf",
+   "size": 1866809248,
+   "sha256": "3ac4b853435763af6ec00b1b1deb9906981422f262845c0103c4a91a31a9702f",
+   "in": "release",
+   "assets": [
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-Cyber-Q4_K_M.gguf",
+     "size": 1866809248,
+     "sha256": "3ac4b853435763af6ec00b1b1deb9906981422f262845c0103c4a91a31a9702f"
+    }
+   ]
+  },
+  {
+   "path": "K2-Horizon-4x0.9B-MoE-Cyber-Q5_K_M.gguf",
+   "size": 2180546464,
+   "sha256": "7adbd45a9572421ad19964f10f32afedf245231b3fffedc63625b8b81866dbbe",
+   "in": "release",
+   "assets": [
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-Cyber-Q5_K_M.gguf.part00",
+     "size": 1900000000,
+     "sha256": "cf01d1e23d165915fe48326cf70605c7abb583d5aeddf79330a1845b37d85066"
+    },
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-Cyber-Q5_K_M.gguf.part01",
+     "size": 280546464,
+     "sha256": "7644ff35db8bf67db97622f8f81d35fc3c34f6b6c4c8ee5792b6e66d015dcb43"
+    }
+   ]
+  },
+  {
+   "path": "K2-Horizon-4x0.9B-MoE-Cyber-Q6_K.gguf",
+   "size": 2513892256,
+   "sha256": "dff9cfcf7de8f0ff2ca0f1d562f5e9246d00e50a85c2f2ae966e7dfddb58c05a",
+   "in": "release",
+   "assets": [
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-Cyber-Q6_K.gguf.part00",
+     "size": 1900000000,
+     "sha256": "8374f56d7d97bc3b30565eeb34586e83dea6af77764966a51abe8af3fc8d0193"
+    },
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-Cyber-Q6_K.gguf.part01",
+     "size": 613892256,
+     "sha256": "b6bbd989692d4a863ab812f5e8d76e40f017a6c4bf6dc80b40a740f0a4f1d87a"
+    }
+   ]
+  },
+  {
+   "path": "K2-Horizon-4x0.9B-MoE-Cyber-Q8_0.gguf",
+   "size": 3254987488,
+   "sha256": "9caeed2eb7f26427f74120a5b68b632c712aa522189277db0e08e3137c1eac84",
+   "in": "release",
+   "assets": [
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-Cyber-Q8_0.gguf.part00",
+     "size": 1900000000,
+     "sha256": "8bf5afb411524c6f3aa9d7dd36a285fb2365e030445c48a179d19a515d8d6c17"
+    },
+    {
+     "name": "K2-Horizon-4x0.9B-MoE-Cyber-Q8_0.gguf.part01",
+     "size": 1354987488,
+     "sha256": "4c518c2a46d0a1baa8c111b677f0e7ea472e4faa5956adcea3ebdd9e4b2b85d5"
+    }
+   ]
+  },
+  {
+   "path": "README.md",
+   "size": 6202,
+   "sha256": "e84695f39fe8c814ceb60d54164c1d37690da87969bd8eb7acb0fd02cd2fa589",
+   "in": "git"
+  },
+  {
+   "path": "SHA256SUMS",
+   "size": 1794,
+   "sha256": "7f86c0ab2d5560ca312227308c1f693b62df441f09f602e2ab4b39e12300842d",
+   "in": "git"
+  },
+  {
+   "path": "browser/K2-Horizon-4x0.9B-MoE-Cyber-Q4_K_M-00001-of-00004.gguf",
+   "size": 499988640,
+   "sha256": "fccd7a83c99e0d30e1ee2aeed49ee4059bf5e2ce3365469e1556b2c28b64a2ae",
+   "in": "release",
+   "assets": [
+    {
+     "name": "browser__K2-Horizon-4x0.9B-MoE-Cyber-Q4_K_M-00001-of-00004.gguf",
+     "size": 499988640,
+     "sha256": "fccd7a83c99e0d30e1ee2aeed49ee4059bf5e2ce3365469e1556b2c28b64a2ae"
+    }
+   ]
+  },
+  {
+   "path": "browser/K2-Horizon-4x0.9B-MoE-Cyber-Q4_K_M-00002-of-00004.gguf",
+   "size": 499316192,
+   "sha256": "dabc576debb623d4d04ffd188d335e48e4efd3fc6544e3cdd56c58af384c1a12",
+   "in": "release",
+   "assets": [
+    {
+     "name": "browser__K2-Horizon-4x0.9B-MoE-Cyber-Q4_K_M-00002-of-00004.gguf",
+     "size": 499316192,
+     "sha256": "dabc576debb623d4d04ffd188d335e48e4efd3fc6544e3cdd56c58af384c1a12"
+    }
+   ]
+  },
+  {
+   "path": "browser/K2-Horizon-4x0.9B-MoE-Cyber-Q4_K_M-00003-of-00004.gguf",
+   "size": 502793440,
+   "sha256": "0cf966f8ad2961e0c9b0d6fd221fa6871c6510ec00952bb66a399b4eabbc8b4d",
+   "in": "release",
+   "assets": [
+    {
+     "name": "browser__K2-Horizon-4x0.9B-MoE-Cyber-Q4_K_M-00003-of-00004.gguf",
+     "size": 502793440,
+     "sha256": "0cf966f8ad2961e0c9b0d6fd221fa6871c6510ec00952bb66a399b4eabbc8b4d"
+    }
+   ]
+  },
+  {
+   "path": "browser/K2-Horizon-4x0.9B-MoE-Cyber-Q4_K_M-00004-of-00004.gguf",
+   "size": 364711456,
+   "sha256": "49a59a9da78b1ba3c5b85a192c450483f43d4e731b697d4d126834ae1a076b01",
+   "in": "release",
+   "assets": [
+    {
+     "name": "browser__K2-Horizon-4x0.9B-MoE-Cyber-Q4_K_M-00004-of-00004.gguf",
+     "size": 364711456,
+     "sha256": "49a59a9da78b1ba3c5b85a192c450483f43d4e731b697d4d126834ae1a076b01"
+    }
+   ]
+  },
+  {
+   "path": "browser/K2-Horizon-4x0.9B-MoE-Cyber-Q5_K_M-00001-of-00005.gguf",
+   "size": 494341664,
+   "sha256": "a0fd7c52a209b84d5428850b7863dc930efe978e9c58eb0c39101708291134a6",
+   "in": "release",
+   "assets": [
+    {
+     "name": "browser__K2-Horizon-4x0.9B-MoE-Cyber-Q5_K_M-00001-of-00005.gguf",
+     "size": 494341664,
+     "sha256": "a0fd7c52a209b84d5428850b7863dc930efe978e9c58eb0c39101708291134a6"
+    }
+   ]
+  },
+  {
+   "path": "browser/K2-Horizon-4x0.9B-MoE-Cyber-Q5_K_M-00002-of-00005.gguf",
+   "size": 505121248,
+   "sha256": "ce6645fe8ac56a0e29d104763eb776576aa2b9222e60f9df7bacfe6464fa90c4",
+   "in": "release",
+   "assets": [
+    {
+     "name": "browser__K2-Horizon-4x0.9B-MoE-Cyber-Q5_K_M-00002-of-00005.gguf",
+     "size": 505121248,
+     "sha256": "ce6645fe8ac56a0e29d104763eb776576aa2b9222e60f9df7bacfe6464fa90c4"
+    }
+   ]
+  },
+  {
+   "path": "browser/K2-Horizon-4x0.9B-MoE-Cyber-Q5_K_M-00003-of-00005.gguf",
+   "size": 500838912,
+   "sha256": "86745ee00633047c0993a204c0723083eceef97f9f3f93bfe2c16f9d6dab6fb8",
+   "in": "release",
+   "assets": [
+    {
+     "name": "browser__K2-Horizon-4x0.9B-MoE-Cyber-Q5_K_M-00003-of-00005.gguf",
+     "size": 500838912,
+     "sha256": "86745ee00633047c0993a204c0723083eceef97f9f3f93bfe2c16f9d6dab6fb8"
+    }
+   ]
+  },
+  {
+   "path": "browser/K2-Horizon-4x0.9B-MoE-Cyber-Q5_K_M-00004-of-00005.gguf",
+   "size": 509403648,
+   "sha256": "aba890d9c90066248b12d0cf06cad87e1b6906524ebef40fdc0ad6eded0a189a",
+   "in": "release",
+   "assets": [
+    {
+     "name": "browser__K2-Horizon-4x0.9B-MoE-Cyber-Q5_K_M-00004-of-00005.gguf",
+     "size": 509403648,
+     "sha256": "aba890d9c90066248b12d0cf06cad87e1b6906524ebef40fdc0ad6eded0a189a"
+    }
+   ]
+  },
+  {
+   "path": "browser/K2-Horizon-4x0.9B-MoE-Cyber-Q5_K_M-00005-of-00005.gguf",
+   "size": 170841536,
+   "sha256": "4b62bce802e4130d858e1b4264151d0d6c2962e8ed3eb671dcf40a42ca0e48f8",
+   "in": "release",
+   "assets": [
+    {
+     "name": "browser__K2-Horizon-4x0.9B-MoE-Cyber-Q5_K_M-00005-of-00005.gguf",
+     "size": 170841536,
+     "sha256": "4b62bce802e4130d858e1b4264151d0d6c2962e8ed3eb671dcf40a42ca0e48f8"
+    }
+   ]
+  },
+  {
+   "path": "imatrix.gguf",
+   "size": 9254912,
+   "sha256": "7411ca28eca1c9c13f322d040ae99414598e4774afbc89807019013e310603b5",
+   "in": "release",
+   "assets": [
+    {
+     "name": "imatrix.gguf",
+     "size": 9254912,
+     "sha256": "7411ca28eca1c9c13f322d040ae99414598e4774afbc89807019013e310603b5"
+    }
+   ]
+  }
+ ]
+}

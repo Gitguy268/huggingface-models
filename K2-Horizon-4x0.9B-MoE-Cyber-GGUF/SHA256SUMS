@@ -1,0 +1,15 @@
+fccd7a83c99e0d30e1ee2aeed49ee4059bf5e2ce3365469e1556b2c28b64a2ae  ./browser/K2-Horizon-4x0.9B-MoE-Cyber-Q4_K_M-00001-of-00004.gguf
+dabc576debb623d4d04ffd188d335e48e4efd3fc6544e3cdd56c58af384c1a12  ./browser/K2-Horizon-4x0.9B-MoE-Cyber-Q4_K_M-00002-of-00004.gguf
+0cf966f8ad2961e0c9b0d6fd221fa6871c6510ec00952bb66a399b4eabbc8b4d  ./browser/K2-Horizon-4x0.9B-MoE-Cyber-Q4_K_M-00003-of-00004.gguf
+49a59a9da78b1ba3c5b85a192c450483f43d4e731b697d4d126834ae1a076b01  ./browser/K2-Horizon-4x0.9B-MoE-Cyber-Q4_K_M-00004-of-00004.gguf
+a0fd7c52a209b84d5428850b7863dc930efe978e9c58eb0c39101708291134a6  ./browser/K2-Horizon-4x0.9B-MoE-Cyber-Q5_K_M-00001-of-00005.gguf
+ce6645fe8ac56a0e29d104763eb776576aa2b9222e60f9df7bacfe6464fa90c4  ./browser/K2-Horizon-4x0.9B-MoE-Cyber-Q5_K_M-00002-of-00005.gguf
+86745ee00633047c0993a204c0723083eceef97f9f3f93bfe2c16f9d6dab6fb8  ./browser/K2-Horizon-4x0.9B-MoE-Cyber-Q5_K_M-00003-of-00005.gguf
+aba890d9c90066248b12d0cf06cad87e1b6906524ebef40fdc0ad6eded0a189a  ./browser/K2-Horizon-4x0.9B-MoE-Cyber-Q5_K_M-00004-of-00005.gguf
+4b62bce802e4130d858e1b4264151d0d6c2962e8ed3eb671dcf40a42ca0e48f8  ./browser/K2-Horizon-4x0.9B-MoE-Cyber-Q5_K_M-00005-of-00005.gguf
+7411ca28eca1c9c13f322d040ae99414598e4774afbc89807019013e310603b5  ./imatrix.gguf
+f9e6a57e5f9a323ee5290e42129d637373bb90649c0f45fc53272edd0d6daf1b  ./K2-Horizon-4x0.9B-MoE-Cyber-BF16.gguf
+3ac4b853435763af6ec00b1b1deb9906981422f262845c0103c4a91a31a9702f  ./K2-Horizon-4x0.9B-MoE-Cyber-Q4_K_M.gguf
+7adbd45a9572421ad19964f10f32afedf245231b3fffedc63625b8b81866dbbe  ./K2-Horizon-4x0.9B-MoE-Cyber-Q5_K_M.gguf
+dff9cfcf7de8f0ff2ca0f1d562f5e9246d00e50a85c2f2ae966e7dfddb58c05a  ./K2-Horizon-4x0.9B-MoE-Cyber-Q6_K.gguf
+9caeed2eb7f26427f74120a5b68b632c712aa522189277db0e08e3137c1eac84  ./K2-Horizon-4x0.9B-MoE-Cyber-Q8_0.gguf
