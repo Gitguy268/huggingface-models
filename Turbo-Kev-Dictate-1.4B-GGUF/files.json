@@ -1,0 +1,130 @@
+{
+ "name": "Turbo-Kev-Dictate-1.4B-GGUF",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/Turbo-Kev-Dictate-1.4B-GGUF",
+ "revision": "a3ad0b185d305dd3165126364c0dccd8a23bcff4",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "LICENSE-whisper-MIT.txt",
+   "size": 1063,
+   "sha256": "b5d65a59060e68c4ff940e1eddfa6f94b2d68fdf58ed7f4dd57721c997e35e9d",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 960,
+   "sha256": "7f892305085c3f67f290a6bc7f48eecfb7adb83dfba464e9a87bf8b61608f2a7",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 4041,
+   "sha256": "908d27678f78ee15699a320e0b1291cd9f2bae2278c414b44a152318d5d75044",
+   "in": "git"
+  },
+  {
+   "path": "Turbo-Kev-Dictate-BF16.gguf",
+   "size": 1557655040,
+   "sha256": "4b91614c40e7e6095ea218645731f35e27ebffcab9801c762dddcb735dede360",
+   "in": "release",
+   "assets": [
+    {
+     "name": "Turbo-Kev-Dictate-BF16.gguf",
+     "size": 1557655040,
+     "sha256": "4b91614c40e7e6095ea218645731f35e27ebffcab9801c762dddcb735dede360"
+    }
+   ]
+  },
+  {
+   "path": "Turbo-Kev-Dictate-Q5_K_M.gguf",
+   "size": 592629248,
+   "sha256": "29db58e10d387b2f2932911d618b04bdaa4bf3e2db34343b778af9cff92881db",
+   "in": "release",
+   "assets": [
+    {
+     "name": "Turbo-Kev-Dictate-Q5_K_M.gguf",
+     "size": 592629248,
+     "sha256": "29db58e10d387b2f2932911d618b04bdaa4bf3e2db34343b778af9cff92881db"
+    }
+   ]
+  },
+  {
+   "path": "Turbo-Kev-Dictate-Q6_K.gguf",
+   "size": 646533120,
+   "sha256": "8920b183f3c533db58943a3864fe71f08ea233b466e64a6049deaad658f5f0a2",
+   "in": "release",
+   "assets": [
+    {
+     "name": "Turbo-Kev-Dictate-Q6_K.gguf",
+     "size": 646533120,
+     "sha256": "8920b183f3c533db58943a3864fe71f08ea233b466e64a6049deaad658f5f0a2"
+    }
+   ]
+  },
+  {
+   "path": "Turbo-Kev-Dictate-Q8_0.gguf",
+   "size": 833584640,
+   "sha256": "44a4d98de13393c302a407631dc51ff7ba23a6568b18674d6ad74f5a4c6dd3c1",
+   "in": "release",
+   "assets": [
+    {
+     "name": "Turbo-Kev-Dictate-Q8_0.gguf",
+     "size": 833584640,
+     "sha256": "44a4d98de13393c302a407631dc51ff7ba23a6568b18674d6ad74f5a4c6dd3c1"
+    }
+   ]
+  },
+  {
+   "path": "Turbo-Kev-Dictate-bundle.gguf",
+   "size": 1328447168,
+   "sha256": "7fe992d9d0ebb3a9050eeed636e9a53f10f74114d45aad7fcc5a04ac96beb8fe",
+   "in": "release",
+   "assets": [
+    {
+     "name": "Turbo-Kev-Dictate-bundle.gguf",
+     "size": 1328447168,
+     "sha256": "7fe992d9d0ebb3a9050eeed636e9a53f10f74114d45aad7fcc5a04ac96beb8fe"
+    }
+   ]
+  },
+  {
+   "path": "gguf_bundle.py",
+   "size": 6661,
+   "sha256": "0e405ce3f184f77938617bb6bc5afaaa2647c3d7a6e4682483a22d5df6bef1b3",
+   "in": "git"
+  },
+  {
+   "path": "mmproj-Turbo-Kev-Dictate-f16.gguf",
+   "size": 1366928800,
+   "sha256": "196e812e3d21783ae5c658315f9101357a6761bec7427f77e453ce8842225c85",
+   "in": "release",
+   "assets": [
+    {
+     "name": "mmproj-Turbo-Kev-Dictate-f16.gguf",
+     "size": 1366928800,
+     "sha256": "196e812e3d21783ae5c658315f9101357a6761bec7427f77e453ce8842225c85"
+    }
+   ]
+  },
+  {
+   "path": "mmproj-Turbo-Kev-Dictate-q8_0.gguf",
+   "size": 735817120,
+   "sha256": "f7cc298d156b7fe7b170d050548712b1d120b8b21d8aa5f40282f589d4b998b7",
+   "in": "release",
+   "assets": [
+    {
+     "name": "mmproj-Turbo-Kev-Dictate-q8_0.gguf",
+     "size": 735817120,
+     "sha256": "f7cc298d156b7fe7b170d050548712b1d120b8b21d8aa5f40282f589d4b998b7"
+    }
+   ]
+  }
+ ]
+}

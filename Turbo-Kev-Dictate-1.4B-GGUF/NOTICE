@@ -1,0 +1,17 @@
+Turbo-Kev-Dictate
+Copyright 2026 Lucas van de Weerd (Lucasgitguy-co)
+
+The projector, the merged text model and the code are Apache-2.0 (LICENSE).
+
+Contains:
+  openai/whisper-large-v3-turbo encoder weights ...... MIT, Copyright (c) 2022 OpenAI (LICENSE-whisper-MIT.txt)
+  Qwen/Qwen3.5-0.8B-Base ............................. Apache-2.0 (merged into the text model)
+  jaredpalmer/kev-0.8b LoRA .......................... Apache-2.0 (merged into the text model; pointer head not used)
+
+Training data (text targets; audio was used for training and is not included):
+  amaai-lab/DisfluencySpeech ... Apache-2.0 (utterance texts from the Switchboard-1 corpus)
+  google/fleurs ................ CC-BY-4.0
+  facebook/voxpopuli ........... CC0-1.0
+  LibriSpeech (openslr 12) ..... CC-BY-4.0
+  OpenAssistant/oasst2 ......... Apache-2.0 (prompts; spoken with macOS `say` for training)
+Teacher transcripts: oxide-lab/whisper-large-v3-turbo-GGUF (q8_0) through whisper.cpp.
