@@ -1,0 +1,11 @@
+# Heretic config for dense K2-Horizon-0.9B (main). Run from ~/k2-horizon-moe.
+model = "src/main"
+dtypes = ["bfloat16"]
+batch_size = 8
+max_batch_size = 8
+seed = 0
+n_trials = 100
+response_prefix = "</ifm|think>\n"
+chain_of_thought_blocks = [["<ifm|think>", "</ifm|think>"]]
+checkpoint_action = "continue"
+study_checkpoint_dir = "checkpoints"
