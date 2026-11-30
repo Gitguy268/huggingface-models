@@ -1,0 +1,15 @@
+{
+ "fleurs_en_n": 50,
+ "fleurs_en_wer_phonon_fermion": 7.239,
+ "fleurs_en_wer_mlx_pipeline": 7.239,
+ "fleurs_en_wer_gguf_pipeline": 7.336,
+ "dis_n": 20,
+ "dis_wer_vs_c_raw_gguf_asr": 21.143,
+ "dis_wer_vs_c_gguf_pipeline": 8.286,
+ "dis_wer_vs_c_mlx_pipeline": 8.286,
+ "same_text_as_mlx_pipeline": "64/70",
+ "other_langs_passed_through": "48/48",
+ "fallbacks": 0,
+ "runtime_s_incl_load": 48,
+ "audio_s": 1156.4
+}

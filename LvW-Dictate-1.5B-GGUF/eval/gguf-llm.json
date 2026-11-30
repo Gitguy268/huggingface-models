@@ -1,0 +1,346 @@
+{
+ "converter": "llama.cpp 1b6935b convert_hf_to_gguf.py",
+ "quantizer": "brew llama.cpp llama-quantize",
+ "BF16": {
+  "bytes": 2159435136,
+  "parity": {
+   "n": 442,
+   "exact": 0.9842,
+   "diffs": [
+    {
+     "input": "So you know, he is real happy there. As far as the Rangers are concerned, I think I think they need some definitely need some pitching.",
+     "mlx": "He is real happy there. As far as the Rangers are concerned, I think they need definitely need some pitching.",
+     "gguf": "So he is real happy there. As far as the Rangers are concerned, I think they need definitely need some pitching."
+    },
+    {
+     "input": "And we've already started about, you know, I mean, how young can they start T ball and soccer?",
+     "mlx": "And we've already started how young can they start T ball and soccer?",
+     "gguf": "And we've already started about how young can they start T ball and soccer?"
+    },
+    {
+     "input": "Because too often the acute hospitals will are sending them out much faster than what they are really able to.",
+     "mlx": "Because too often the acute hospitals will sending them out much faster than what they are really able to.",
+     "gguf": "Because too often the acute hospitals will are sending them out much faster than what they are really able to."
+    },
+    {
+     "input": "Uh-huh. What do you think you uh what kind of a car do you think you buy next?",
+     "mlx": "Uh-huh. What kind of a car do you think you buy next?",
+     "gguf": "Uh-huh. What do you think you what kind of a car do you think you buy next?"
+    },
+    {
+     "input": "That's on Plano Road. Uh it's like in Richardson, you go up Plano Road. It's like a little bit past Campbell and Plano Road.",
+     "mlx": "That's on Plano Road. It's in Richardson, you go up Plano Road. It's a little bit past Campbell and Plano Road.",
+     "gguf": "That's on Plano Road. It's like in Richardson, you go up Plano Road. It's a little bit past Campbell and Plano Road."
+    },
+    {
+     "input": "If it's a limited edition usually, no matter what it is, if it's a limited edition, it's usually worth something later on.",
+     "mlx": "If it's a limited edition, it's usually worth something later on.",
+     "gguf": "If it's a limited edition no matter what it is, if it's a limited edition, it's usually worth something later on."
+    },
+    {
+     "input": "Um oh gosh, I don't I can't think off my head. Do you know which one yours was?",
+     "mlx": "Gosh, I can't think off my head. Do you know which one yours was?",
+     "gguf": "Gosh, I don't I can't think off my head. Do you know which one yours was?"
+    }
+   ]
+  },
+  "gates": {
+   "G1": true,
+   "G2": true,
+   "G3": true,
+   "G4": true
+  },
+  "G1_clean_wer_vs_c": 7.137,
+  "G2": {
+   "fleurs-en-test": 6.503,
+   "ls-clean-300": 1.905
+  },
+  "G3_within": 0.9897,
+  "keep": true
+ },
+ "Q8_0": {
+  "bytes": 1148624256,
+  "parity": {
+   "n": 442,
+   "exact": 0.9864,
+   "diffs": [
+    {
+     "input": "And we've already started about, you know, I mean, how young can they start T ball and soccer?",
+     "mlx": "And we've already started how young can they start T ball and soccer?",
+     "gguf": "And we've already started about how young can they start T ball and soccer?"
+    },
+    {
+     "input": "Because too often the acute hospitals will are sending them out much faster than what they are really able to.",
+     "mlx": "Because too often the acute hospitals will sending them out much faster than what they are really able to.",
+     "gguf": "Because too often the acute hospitals will are sending them out much faster than what they are really able to."
+    },
+    {
+     "input": "Uh-huh. What do you think you uh what kind of a car do you think you buy next?",
+     "mlx": "Uh-huh. What kind of a car do you think you buy next?",
+     "gguf": "Uh-huh. What do you think you what kind of a car do you think you buy next?"
+    },
+    {
+     "input": "If it's a limited edition usually, no matter what it is, if it's a limited edition, it's usually worth something later on.",
+     "mlx": "If it's a limited edition, it's usually worth something later on.",
+     "gguf": "If it's a limited edition no matter what it is, if it's a limited edition, it's usually worth something later on."
+    },
+    {
+     "input": "Um oh gosh, I don't I can't think off my head. Do you know which one yours was?",
+     "mlx": "Gosh, I can't think off my head. Do you know which one yours was?",
+     "gguf": "Gosh, I don't I can't think off my head. Do you know which one yours was?"
+    },
+    {
+     "input": "for a school project please explain what the goal of Open Assistant is, and how it compares to ChatGPT",
+     "mlx": "for a school project please explain what the goal of Open Assistant is, and how it compares to ChatGPT",
+     "gguf": "For a school project please explain what the goal of Open Assistant is, and how it compares to ChatGPT"
+    }
+   ]
+  },
+  "gates": {
+   "G1": true,
+   "G2": true,
+   "G3": true,
+   "G4": true
+  },
+  "G1_clean_wer_vs_c": 7.157,
+  "G2": {
+   "fleurs-en-test": 6.503,
+   "ls-clean-300": 1.925
+  },
+  "G3_within": 0.9897,
+  "keep": true
+ },
+ "Q6_K": {
+  "bytes": 887498112,
+  "parity": {
+   "n": 442,
+   "exact": 0.9819,
+   "diffs": [
+    {
+     "input": "So you know, he is real happy there. As far as the Rangers are concerned, I think I think they need some definitely need some pitching.",
+     "mlx": "He is real happy there. As far as the Rangers are concerned, I think they need definitely need some pitching.",
+     "gguf": "So he is real happy there. As far as the Rangers are concerned, I think they need definitely need some pitching."
+    },
+    {
+     "input": "Um, so it's really, you know, it's it's fun to to do that. Uh, I think that's unbelievable.",
+     "mlx": "So it's fun to do that. I think that's unbelievable.",
+     "gguf": "So it's really it's fun to do that. I think that's unbelievable."
+    },
+    {
+     "input": "And we've already started about, you know, I mean, how young can they start T ball and soccer?",
+     "mlx": "And we've already started how young can they start T ball and soccer?",
+     "gguf": "And we've already started about how young can they start T ball and soccer?"
+    },
+    {
+     "input": "Because too often the acute hospitals will are sending them out much faster than what they are really able to.",
+     "mlx": "Because too often the acute hospitals will sending them out much faster than what they are really able to.",
+     "gguf": "Because too often the acute hospitals will are sending them out much faster than what they are really able to."
+    },
+    {
+     "input": "So when we get like a a a 12 pack, then that's like 12 cents back.",
+     "mlx": "So when we get a 12 pack, then that's like 12 cents back.",
+     "gguf": "So when we get a 12 pack, then that's 12 cents back."
+    },
+    {
+     "input": "Oh yeah. Well, mine is uh down at UT Austin at college and the other one is in high school.",
+     "mlx": "Yeah. Mine is down at UT Austin college and the other one is in high school.",
+     "gguf": "Yeah. Mine is down at UT Austin at college and the other one is in high school."
+    },
+    {
+     "input": "If it's a limited edition usually, no matter what it is, if it's a limited edition, it's usually worth something later on.",
+     "mlx": "If it's a limited edition, it's usually worth something later on.",
+     "gguf": "If it's a limited edition no matter what it is, if it's a limited edition, it's usually worth something later on."
+    },
+    {
+     "input": "Right, they did they had like, um, the the crawlers, the babies that didn't walk in one room.",
+     "mlx": "Right, they had the crawlers, the babies that didn't walk in one room.",
+     "gguf": "Right, they did they had the crawlers, the babies that didn't walk in one room."
+    }
+   ]
+  },
+  "gates": {
+   "G1": true,
+   "G2": true,
+   "G3": true,
+   "G4": true
+  },
+  "G1_clean_wer_vs_c": 7.02,
+  "G2": {
+   "fleurs-en-test": 6.503,
+   "ls-clean-300": 1.925
+  },
+  "G3_within": 0.9897,
+  "keep": true
+ },
+ "Q5_K_M": {
+  "bytes": 773493120,
+  "parity": {
+   "n": 442,
+   "exact": 0.9796,
+   "diffs": [
+    {
+     "input": "Once once you've seen one that's a suspenseful type movie like that, then it's it's not good for a second watching particularly.",
+     "mlx": "Once you've seen one that's a suspenseful type movie like that, then it's not good for a second watching particularly.",
+     "gguf": "Once once you've seen one that's a suspenseful type movie like that, then it's not good for a second watching particularly."
+    },
+    {
+     "input": "So you know, he is real happy there. As far as the Rangers are concerned, I think I think they need some definitely need some pitching.",
+     "mlx": "He is real happy there. As far as the Rangers are concerned, I think they need definitely need some pitching.",
+     "gguf": "So he is real happy there. As far as the Rangers are concerned, I think they need definitely need some pitching."
+    },
+    {
+     "input": "Um, so it's really, you know, it's it's fun to to do that. Uh, I think that's unbelievable.",
+     "mlx": "So it's fun to do that. I think that's unbelievable.",
+     "gguf": "So it's really it's fun to do that. I think that's unbelievable."
+    },
+    {
+     "input": "Yeah, I hope I'm going to do it this year because I'm uh having a kid this fall, so it's like so much for going to lots of baseball games.",
+     "mlx": "Yeah, I hope I'm going to do it this year because I'm having a kid this fall, so it's so much for going to lots of baseball games.",
+     "gguf": "Yeah, I hope I'm going to do it this year because I'm having a kid this fall, so it's like so much for going to lots of baseball games."
+    },
+    {
+     "input": "Because too often the acute hospitals will are sending them out much faster than what they are really able to.",
+     "mlx": "Because too often the acute hospitals will sending them out much faster than what they are really able to.",
+     "gguf": "Because too often the acute hospitals will are sending them out much faster than what they are really able to."
+    },
+    {
+     "input": "Uh-huh. What do you think you uh what kind of a car do you think you buy next?",
+     "mlx": "Uh-huh. What kind of a car do you think you buy next?",
+     "gguf": "Uh-huh. What do you think you what kind of a car do you think you buy next?"
+    },
+    {
+     "input": "So when we get like a a a 12 pack, then that's like 12 cents back.",
+     "mlx": "So when we get a 12 pack, then that's like 12 cents back.",
+     "gguf": "So when we get a 12 pack, then that's 12 cents back."
+    },
+    {
+     "input": "Oh yeah. Well, mine is uh down at UT Austin at college and the other one is in high school.",
+     "mlx": "Yeah. Mine is down at UT Austin college and the other one is in high school.",
+     "gguf": "Yeah. Mine is down at UT Austin at college and the other one is in high school."
+    },
+    {
+     "input": "If it's a limited edition usually, no matter what it is, if it's a limited edition, it's usually worth something later on.",
+     "mlx": "If it's a limited edition, it's usually worth something later on.",
+     "gguf": "If it's a limited edition no matter what it is, if it's a limited edition, it's usually worth something later on."
+    }
+   ]
+  },
+  "gates": {
+   "G1": true,
+   "G2": true,
+   "G3": true,
+   "G4": true
+  },
+  "G1_clean_wer_vs_c": 7.118,
+  "G2": {
+   "fleurs-en-test": 6.503,
+   "ls-clean-300": 1.925
+  },
+  "G3_within": 0.9897,
+  "keep": true
+ },
+ "Q4_K_M": {
+  "bytes": 666194304,
+  "parity": {
+   "n": 442,
+   "exact": 0.9661,
+   "diffs": [
+    {
+     "input": "I'll be thinking in mind the address is um is there anything you can do about that like give out a phony phone number?",
+     "mlx": "I'll be thinking in mind the address is there anything you can do about that like give out a phony phone number?",
+     "gguf": "I'll be thinking in mind the address is there anything you can do about that give out a phony phone number?"
+    },
+    {
+     "input": "Yeah, Steve Smum finally, uh finally s you know, said that that God will take care of us when it's our time.",
+     "mlx": "Yeah, Steve Smum finally s said that God will take care of us when it's our time.",
+     "gguf": "Yeah, Steve Smum s said that God will take care of us when it's our time."
+    },
+    {
+     "input": "Um, so it's really, you know, it's it's fun to to do that. Uh, I think that's unbelievable.",
+     "mlx": "So it's fun to do that. I think that's unbelievable.",
+     "gguf": "So it's really, it's fun to do that. I think that's unbelievable."
+    },
+    {
+     "input": "I'm not I mean I I like all ranges of movies, but I like that where they run tense.",
+     "mlx": "I like all ranges of movies, but I like where they run tense.",
+     "gguf": "I'm not I like all ranges of movies, but I like where they run tense."
+    },
+    {
+     "input": "And we've already started about, you know, I mean, how young can they start T ball and soccer?",
+     "mlx": "And we've already started how young can they start T ball and soccer?",
+     "gguf": "And we've already started about how young can they start T ball and soccer?"
+    },
+    {
+     "input": "Yeah, I hope I'm going to do it this year because I'm uh having a kid this fall, so it's like so much for going to lots of baseball games.",
+     "mlx": "Yeah, I hope I'm going to do it this year because I'm having a kid this fall, so it's so much for going to lots of baseball games.",
+     "gguf": "Yeah, I hope I'm going to do it this year because I'm having a kid this fall, so it's like so much for going to lots of baseball games."
+    },
+    {
+     "input": "Because too often the acute hospitals will are sending them out much faster than what they are really able to.",
+     "mlx": "Because too often the acute hospitals will sending them out much faster than what they are really able to.",
+     "gguf": "Because too often the acute hospitals will are sending them out much faster than what they are really able to."
+    },
+    {
+     "input": "Uh-huh. What do you think you uh what kind of a car do you think you buy next?",
+     "mlx": "Uh-huh. What kind of a car do you think you buy next?",
+     "gguf": "Uh-huh. What do you think you what kind of a car do you think you buy next?"
+    },
+    {
+     "input": "So what are you guys having up there? I haven't been up there since, oh Lord, forty eight, I guess?",
+     "mlx": "So what are you guys having up there? I haven't been up there since, Lord, forty eight, I guess?",
+     "gguf": "So what are you guys having up there? I haven't been up there since, oh Lord, forty eight, I guess?"
+    },
+    {
+     "input": "I mean, I'm not not saying at all that Hussein wasn't quite willing to ga enter that fight.",
+     "mlx": "I'm not saying at all that Hussein wasn't quite willing to enter that fight.",
+     "gguf": "I'm not saying at all that Hussein wasn't quite willing to ga enter that fight."
+    },
+    {
+     "input": "But uh but boy, once it gets over 70, 75 degrees, that it just dries up, shrivels up and dies. But anyway.",
+     "mlx": "But but once it gets over 70, 75 degrees, that it just dries up, shrivels up and dies. But anyway.",
+     "gguf": "But boy, once it gets over 70, 75 degrees, that it just dries up, shrivels up and dies. But anyway."
+    },
+    {
+     "input": "Um oh gosh, I don't I can't think off my head. Do you know which one yours was?",
+     "mlx": "Gosh, I can't think off my head. Do you know which one yours was?",
+     "gguf": "Gosh, I don't I can't think off my head. Do you know which one yours was?"
+    },
+    {
+     "input": "I do too. Dirty dancing and crossing Dilancy are two of my favorite. So, well, what business are you in?",
+     "mlx": "I do too. Dirty dancing and crossing Dilancy are two of my favorite. What business are you in?",
+     "gguf": "I do too. Dirty dancing and crossing Dilancy are two of my favorite. So, what business are you in?"
+    },
+    {
+     "input": "What does the following idiom mean? \"A bird in uh the hand is worth so, two in the bush.\"",
+     "mlx": "What does the following idiom mean? \"A bird in the hand is worth two in the bush.\"",
+     "gguf": "What does the following idiom mean? \"A bird in the hand is worth so, two in the bush.\""
+    },
+    {
+     "input": "propose a strategy to implement in order to merge 3 software companies during the process of a uh, you know, merge and acquisition. Provide as much detail as possible considering all the the different stakeholders.",
+     "mlx": "Propose a strategy to implement in order to merge 3 software companies during the process of a merge and acquisition. Provide as much detail as possible considering all the different stakeholders.",
+     "gguf": "propose a strategy to implement in order to merge 3 software companies during the process of a merge and acquisition. Provide as much detail as possible considering all the different stakeholders."
+    }
+   ]
+  },
+  "gates": {
+   "G1": true,
+   "G2": true,
+   "G3": true,
+   "G4": true
+  },
+  "G1_clean_wer_vs_c": 7.02,
+  "G2": {
+   "fleurs-en-test": 6.503,
+   "ls-clean-300": 1.925
+  },
+  "G3_within": 0.9897,
+  "keep": true
+ },
+ "kept": [
+  "BF16",
+  "Q8_0",
+  "Q6_K",
+  "Q5_K_M",
+  "Q4_K_M"
+ ]
+}

@@ -1,0 +1,371 @@
+{
+ "reference_wer_en": 6.95,
+ "fermion_wer_en": 7.239,
+ "F32": {
+  "file": "phonon-2.5-F32.gguf",
+  "bytes": 2508435808,
+  "exact_vs_reference": 0.9915,
+  "wer_en_padded": 7.432,
+  "wer_en_plain": 6.853,
+  "exact_padded_vs_fermion": 0.8898,
+  "mismatches": [
+   {
+    "id": "en_us-1703",
+    "ref": "Martelly scored in a new provisional electoral cancer of nine members yesterday.",
+    "gguf": "Martelly swore in a new provisional electoral cancer of nine members yesterday."
+   }
+  ]
+ },
+ "G5": {
+  "exact": 0.9915,
+  "pass": true
+ },
+ "quant_wer_limit": 7.804,
+ "kept": [
+  "F32",
+  "F16",
+  "Q8_0",
+  "Q6_K",
+  "Q5_K_M",
+  "Q4_K_M"
+ ],
+ "F16": {
+  "file": "phonon-2.5-F16.gguf",
+  "bytes": 1255870048,
+  "exact_vs_reference": 1.0,
+  "wer_en_padded": 7.432,
+  "wer_en_plain": 6.95,
+  "exact_padded_vs_fermion": 0.8898,
+  "mismatches": [],
+  "keep": true
+ },
+ "Q8_0": {
+  "file": "phonon-2.5-Q8_0.gguf",
+  "bytes": 739508768,
+  "exact_vs_reference": 0.9492,
+  "wer_en_padded": 7.336,
+  "wer_en_plain": 7.046,
+  "exact_padded_vs_fermion": 0.8729,
+  "mismatches": [
+   {
+    "id": "en_us-1753",
+    "ref": "While it is often an inaccurate stereotype, the best way to get along in Paris is to still be on your best behavior. Acting like somebody who is a beyond élevé, well brought up. It will make getting about considerably easier.",
+    "gguf": "While it is often an inaccurate stereotype, the best way to get along in Paris is to still be on your best behavior, acting like somebody who is a beyond elever, well brought up. It will make getting about considerably easier."
+   },
+   {
+    "id": "en_us-1819",
+    "ref": "Ancient China had a unique way of showing different periods. Each stage of China, or each family that was in power, was a distinctive dynasty.",
+    "gguf": "Ancient China had a unique way of showing different periods. Each stage of China or each family that was in power was a distinctive dynasty."
+   },
+   {
+    "id": "it_it-1832",
+    "ref": "Tra gli sport più diffusi ci sono: calcio, basket, pallavolo, pallanuoto, scherma, ragby, ciclismo, hockey su ghiaccio, hockey su pista e gare automobilistiche di Formula 1.",
+    "gguf": "Tra i sport più diffusi ci sono: calcio, basket, pallavolo, pallanuoto, scherma, ragby, ciclismo, hockey su ghiaccio, hockey su pista e gare automobilistiche di Formula 1."
+   },
+   {
+    "id": "lt_lt-1732",
+    "ref": "Epoche, kurioje vyko šie įvykai paprastai vadinama branžais džiais viduramžiais Europos istorijos periodu XVI-VI ir XV a. 1300 m.",
+    "gguf": "Epoche, kurioje vyko šie įvykai paprastai vadinama branžiais džiais viduramžiais Europos istorijos periodu XVI-VI ir XV a. 1300 m."
+   },
+   {
+    "id": "el_gr-1793",
+    "ref": "Εάν δεν είστε συντισισμένα να οδηγείτε σε παρχειακούσ δρόμουσ, έχετε τα μάτια σασ ανοιχτά. Κυριαρχούν δρόμοι με μεγάλεσ κλίσεισ τενέστει, λωρίδεσ και απότομεσ τροφέσ.",
+    "gguf": "Εάν δεν είστε συντισμένα να οδηγείτε σε παρχειακούσ δρόμουσ, έχετε τα μάτια σασ ανοιχτά. Κυριαρχούν δρόμοι με μεγάλεσ κλίσεισ, τενέτ λωρίδεσ και απότομεσ τροφέσ."
+   },
+   {
+    "id": "el_gr-1738",
+    "ref": "Πραγματοποιούσε επιθέσεισ σε οτιδήποτε εισερχόταν στο νερό μέχρι και ο γιγαντιαίοσ Δηνόσαυροσ, ο Τυρανόσαυροσ δεν θα αποτελούσε αντίπαλο για αυτόν.",
+    "gguf": "Πραγματοποιούσε επιθέσεισ σε οτιδήποτε εισερχόταν στο νερό μέχρι και ο γιγαντιαίοσ δεινόσαυροσ, ο Τυρανόσαυροσ δεν θα αποτελούσε αντίπαλο για αυτόν."
+   }
+  ],
+  "keep": true
+ },
+ "Q6_K": {
+  "file": "phonon-2.5-Q6_K.gguf",
+  "bytes": 610342432,
+  "exact_vs_reference": 0.8983,
+  "wer_en_padded": 7.239,
+  "wer_en_plain": 6.95,
+  "exact_padded_vs_fermion": 0.8559,
+  "mismatches": [
+   {
+    "id": "en_us-1765",
+    "ref": "Since the foundation of Ansuncion in 1537, Paraguay has managed to keep a lot of its indigenous character and identity.",
+    "gguf": "Since the foundation of Ansunción in 1537, Paraguay has managed to keep a lot of its indigenous character and identity."
+   },
+   {
+    "id": "en_us-1876",
+    "ref": "The Northern Marianas emergency management office said that there were no damages reported in the nation.",
+    "gguf": "The Northern Mariana's emergency management office said that there were no damages reported in the nation."
+   },
+   {
+    "id": "de_de-1675",
+    "ref": "Alle Substantive beginnen neben dem Wort sie für you immer mit einem Großbuchstaben, auch in der Mitte eines Satzes.",
+    "gguf": "Alle Substantive beginnen neben dem Wort sie für immer mit einem Großbuchstaben, auch in der Mitte eines Satzes."
+   },
+   {
+    "id": "it_it-1832",
+    "ref": "Tra gli sport più diffusi ci sono: calcio, basket, pallavolo, pallanuoto, scherma, ragby, ciclismo, hockey su ghiaccio, hockey su pista e gare automobilistiche di Formula 1.",
+    "gguf": "Tra i sport più diffusi ci sono: calcio, basket, pallavolo, pallanuoto, scherma, ragby, ciclismo, hockey su ghiaccio, hockey su pista e gare automobilistiche di Formula 1."
+   },
+   {
+    "id": "cs_cz-1945",
+    "ref": "Kasablanka je jedním z nejméně zajímavých míst v nakování v celém Maroku.",
+    "gguf": "Casablanka je jedním z nejméně zajímavých míst v nakování v celém Maroku."
+   },
+   {
+    "id": "sk_sk-1795",
+    "ref": "Od roku 1988 musia byť volebné urny priehľadné, aby voličia a pozorovateľia videli, že na začiatku hlasovania nie sú vnútri žiadne obálky a že sa nepridávajú žiadne obálky okrem tých, ktoré vhádzajú riadne overení a spočítaní voliči.",
+    "gguf": "Od roku 1988 musia byť volebné urny priehľadné, aby voličia a pozorovateľia videli, že na začiatku hlasovania nie sú vnútri žiadne obálky a že sa nepridávajú žiadne obálky okrem tých, ktoré vhadzujú riadne overení a spočítaní voliči."
+   },
+   {
+    "id": "da_dk-1814",
+    "ref": "Printioner er protoner, som har fået deres elektroner fjernet, eftersom brinsatomet består af en proton og en elektron.",
+    "gguf": "Brintioner er protoner, som har fået deres elektroner fjernet, eftersom brinsatomet består af en proton og en elektron."
+   },
+   {
+    "id": "lt_lt-1732",
+    "ref": "Epoche, kurioje vyko šie įvykai paprastai vadinama branžais džiais viduramžiais Europos istorijos periodu XVI-VI ir XV a. 1300 m.",
+    "gguf": "Epoche, kurioje vyko šį įvykį paprastai vadinama branžiais džiais viduramžiais Europos istorijos periodu XVI-VI ir XV a. 1300 m."
+   },
+   {
+    "id": "lt_lt-1847",
+    "ref": "Jį pasitiko Singapūro ministro pirmininko pavadotojas Vong Sang, o prekybos ir terorizmo problemas jis aptarė su Singapūro ministru pirmininku Leen Long.",
+    "gguf": "Jį pasitiko Singapūro ministro pirmininko pavadotojas Von Jeng Sang, o prekybos ir terorizmo problemas jis aptarė su Singapūro ministru pirmininku Lee Xen Long."
+   },
+   {
+    "id": "hu_hu-2003",
+    "ref": "A Hongkongra nyúl lehető legjobb kilátáshoz hagyja el a szigetet és menjen a szemben található Kóloni Winsparthoz.",
+    "gguf": "A Hongkongra nyúl lehető legjobb kilátáshoz hagyja el a szigetet és menjen a szemben található Kowlon-Vinparthoz."
+   },
+   {
+    "id": "el_gr-1793",
+    "ref": "Εάν δεν είστε συντισισμένα να οδηγείτε σε παρχειακούσ δρόμουσ, έχετε τα μάτια σασ ανοιχτά. Κυριαρχούν δρόμοι με μεγάλεσ κλίσεισ τενέστει, λωρίδεσ και απότομεσ τροφέσ.",
+    "gguf": "Εάν δεν είστε συντισισμένα να οδηγείτε σε παρχειακούσ δρόμουσ, έχετε τα μάτια σασ ανοιχτά. Κυριαρχούν δρόμοι με μεγάλεσ κλίσεισ, τενέτ λωρίδεσ και απότομεσ τροφέσ."
+   },
+   {
+    "id": "el_gr-1738",
+    "ref": "Πραγματοποιούσε επιθέσεισ σε οτιδήποτε εισερχόταν στο νερό μέχρι και ο γιγαντιαίοσ Δηνόσαυροσ, ο Τυρανόσαυροσ δεν θα αποτελούσε αντίπαλο για αυτόν.",
+    "gguf": "Πραγματοποιούσε επιθέσεισ σε οτιδήποτε εισερχόταν στο νερό μέχρι και ο γιγαντιαίοσ δεινόσαυροσ, ο Τυρανόσαυροσ δεν θα αποτελούσε αντίπαλο για αυτόν."
+   }
+  ],
+  "keep": true
+ },
+ "Q5_K_M": {
+  "file": "phonon-2.5-Q5_K_M.gguf",
+  "bytes": 548946464,
+  "exact_vs_reference": 0.839,
+  "wer_en_padded": 7.239,
+  "wer_en_plain": 6.853,
+  "exact_padded_vs_fermion": 0.7712,
+  "mismatches": [
+   {
+    "id": "en_us-1891",
+    "ref": "Lakha Singh presented the Chappan blog Bajan as well. Singer Rajhu Kandelwal was accompanying him.",
+    "gguf": "Lakha Singh presented the Chappan blog Bajan as well. Singer Rajuk Kandelwal was accompanying him."
+   },
+   {
+    "id": "en_us-1753",
+    "ref": "While it is often an inaccurate stereotype, the best way to get along in Paris is to still be on your best behavior. Acting like somebody who is a beyond élevé, well brought up. It will make getting about considerably easier.",
+    "gguf": "While it is often an inaccurate stereotype, the best way to get along in Paris is to still be on your best behavior, acting like somebody who is a beyond élevé, well brought up. It will make getting about considerably easier."
+   },
+   {
+    "id": "en_us-1995",
+    "ref": "Virtual scaffolds are internalized in the software and are meant to question, prompt and explain procedures that may have been too challenging for the student to handle alone.",
+    "gguf": "Virtual scaffolds are internalized in the software and are meant to question, prompt, and explain procedures that may have been too challenging for the student to handle alone."
+   },
+   {
+    "id": "en_us-1978",
+    "ref": "For the Springboks, it ended a 5-metch losing streak.",
+    "gguf": "For the Springboks, it ended a 5-match losing streak."
+   },
+   {
+    "id": "de_de-1675",
+    "ref": "Alle Substantive beginnen neben dem Wort sie für you immer mit einem Großbuchstaben, auch in der Mitte eines Satzes.",
+    "gguf": "Alle Substantive beginnen neben dem Wort sie für u immer mit einem Großbuchstaben, auch in der Mitte eines Satzes."
+   },
+   {
+    "id": "it_it-1832",
+    "ref": "Tra gli sport più diffusi ci sono: calcio, basket, pallavolo, pallanuoto, scherma, ragby, ciclismo, hockey su ghiaccio, hockey su pista e gare automobilistiche di Formula 1.",
+    "gguf": "Tra i sport più diffusi ci sono: calcio, basket, pallavolo, pallanuoto, scherma, rugby, ciclismo, hockey su ghiaccio, hockey su pista e gare automobilistiche di Formula 1."
+   },
+   {
+    "id": "pt_br-1859",
+    "ref": "Pelo fim da Idade Média, a Europa Ocidental iniciou o desenvolvimento de seu próprio estilo. Um dos maiores avanços para a época foi que, como resultado das cruzadas, as pessoas passaram a utilizar botões para fechar suas vestimentas.",
+    "gguf": "Pelo fim da Idade Média, a Europa ocidental iniciou o desenvolvimento de seu próprio estilo. Um dos maiores avanços para a época foi que, como resultado das cruzadas, as pessoas passaram a utilizar botões para fechar suas vestimentas."
+   },
+   {
+    "id": "cs_cz-1945",
+    "ref": "Kasablanka je jedním z nejméně zajímavých míst v nakování v celém Maroku.",
+    "gguf": "Kasablanka je jedním z neméně zajímavých míst v nakování v celém Maroku."
+   },
+   {
+    "id": "bg_bg-1881",
+    "ref": "Споделянето на екскурзия на практика също е чудесен начин за отразяване на пътуване и споделя на без бъдещи класове.",
+    "gguf": "Споделянето на екскурзия на практика също е чудесен начин за отразяване на пътуване и споделяне на без бъдещи класове."
+   },
+   {
+    "id": "da_dk-1814",
+    "ref": "Printioner er protoner, som har fået deres elektroner fjernet, eftersom brinsatomet består af en proton og en elektron.",
+    "gguf": "Brintioner er protoner, som har fået deres elektroner fjernet, eftersom brinsatomet består af en proton og en elektron."
+   },
+   {
+    "id": "fi_fi-1863",
+    "ref": "Tiibetiläisen meditaation keskus on jumaluusjoga. Jumaluksien visualisoiminen puhdistaa energiakanavia, aktivoi sakroja ja kehittää tietoisuutta valaistumisesta.",
+    "gguf": "Tiibetiläisen meditaation keskus on jumaluus-jouga. Jumaluksien visualisoiminen puhdistaa energiakanavia, aktivoi chagroja ja kehittää tietoisuutta valaistumisesta."
+   },
+   {
+    "id": "et_ee-1732",
+    "ref": "Ajastut, mil need sündmused toimusid, nimetatakse kõrgeskajaks ja see oli Euroopa ajaloo periood 11.12. ja 13. sajandil ehk Anno toomini 1000 kuni 1300.",
+    "gguf": "Ajastut, mil need sündmused toimusid, nimetatakse kõrg keskajaks ja see oli Euroopa ajaloo periood 11.12. ja 13. sajandil ehk Anno toomini 1000 kuni 1300."
+   },
+   {
+    "id": "lt_lt-1732",
+    "ref": "Epoche, kurioje vyko šie įvykai paprastai vadinama branžais džiais viduramžiais Europos istorijos periodu XVI-VI ir XV a. 1300 m.",
+    "gguf": "Epocha, kurioje vyko šie įvykai paprastai vadinama branžais džiais viduramžiais Europos istorijos periodu XVI-VI ir XVI a. 1300 m."
+   },
+   {
+    "id": "lt_lt-1847",
+    "ref": "Jį pasitiko Singapūro ministro pirmininko pavadotojas Vong Sang, o prekybos ir terorizmo problemas jis aptarė su Singapūro ministru pirmininku Leen Long.",
+    "gguf": "Jį pasitiko Singapūro ministro pirmininko pavadotojas Von Jeng Sang, o prekybos ir terorizmo problemas jis aptarė su Singapūro ministru pirmininku Lee Xen Long."
+   },
+   {
+    "id": "hu_hu-2003",
+    "ref": "A Hongkongra nyúl lehető legjobb kilátáshoz hagyja el a szigetet és menjen a szemben található Kóloni Winsparthoz.",
+    "gguf": "A Hongkongra nyúl lehető legjobb kilátáshoz hagyja el a szigetet és menjen a szemben található Crawling parthoz."
+   },
+   {
+    "id": "el_gr-1738",
+    "ref": "Πραγματοποιούσε επιθέσεισ σε οτιδήποτε εισερχόταν στο νερό μέχρι και ο γιγαντιαίοσ Δηνόσαυροσ, ο Τυρανόσαυροσ δεν θα αποτελούσε αντίπαλο για αυτόν.",
+    "gguf": "Πραγματοποιούσε επιθέσεισ σε οτιδήποτε εισερχόταν στο νερό μέχρι και ο γιγαντιαίοσ δεινόσαυροσ, ο Τυρανόσαυροσ δεν θα αποτελούσε αντίπαλο για αυτόν."
+   },
+   {
+    "id": "dis-test-0000-00001",
+    "ref": "Well, McNew and Larra, I guess is leaving. One of them is leaving.",
+    "gguf": "Well, McNeil and Larra, I guess is leaving. One of them is leaving."
+   },
+   {
+    "id": "dis-test-0000-00007",
+    "ref": "what it is for us to make Markov models, you know. It's like, Jesus Christ.",
+    "gguf": "what it is for us to make markov models, you know. It's like, Jesus Christ."
+   },
+   {
+    "id": "dis-test-0000-00009",
+    "ref": "And uh the baby just screams. I mean, the baby is like 17 months and she just screams.",
+    "gguf": "And uh the baby just screams. I mean, the baby is like seventeen months and she just screams."
+   }
+  ],
+  "keep": true
+ },
+ "Q4_K_M": {
+  "file": "phonon-2.5-Q4_K_M.gguf",
+  "bytes": 485425696,
+  "exact_vs_reference": 0.7373,
+  "wer_en_padded": 7.239,
+  "wer_en_plain": 7.046,
+  "exact_padded_vs_fermion": 0.7458,
+  "mismatches": [
+   {
+    "id": "en_us-1891",
+    "ref": "Lakha Singh presented the Chappan blog Bajan as well. Singer Rajhu Kandelwal was accompanying him.",
+    "gguf": "Lakha Singh presented the Chappan blog Bajan as well. Singer Rajuk Kandelwal was accompanying him."
+   },
+   {
+    "id": "en_us-1986",
+    "ref": "The presence of a true invisible team, Larson and Lafasso 1989 page 109 is also a unique component of a virtual team.",
+    "gguf": "The presence of a true invisible team, Larson and Lafaso 1989 page 109 is also a unique component of a virtual team."
+   },
+   {
+    "id": "en_us-1915",
+    "ref": "You can use Boda Boda motorcycle taxi to get around Goma. The normal local price is 500 Condolis francs for the short ride.",
+    "gguf": "You can use Boda Boda motorcycle taxi to get around Goma. The normal local price is 500 Condolis France for the short ride."
+   },
+   {
+    "id": "en_us-1753",
+    "ref": "While it is often an inaccurate stereotype, the best way to get along in Paris is to still be on your best behavior. Acting like somebody who is a beyond élevé, well brought up. It will make getting about considerably easier.",
+    "gguf": "While it is often an inaccurate stereotype, the best way to get along in Paris is to still be on your best behavior, acting like somebody who is a beyond elevat, well brought up. It will make getting about considerably easier."
+   },
+   {
+    "id": "en_us-1997",
+    "ref": "However, the percentage of XDRTB in the entire group of people with tuberculosis still seems to be low, 6,000 of the total 330,000 people infected at any particular moment in South Africa.",
+    "gguf": "However, the percentage of XdrTB in the entire group of people with tuberculosis still seems to be low, 6,000 of the total 330,000 people infected at any particular moment in South Africa."
+   },
+   {
+    "id": "en_us-1978",
+    "ref": "For the Springboks, it ended a 5-metch losing streak.",
+    "gguf": "For the Springboks, it ended a 5-match losing streak."
+   },
+   {
+    "id": "en_us-1858",
+    "ref": "Danielle Lancegue, a UN expert on the disease, stated the outbreak was likely caused by the peacekeepers.",
+    "gguf": "Danielle Lantegue, a UN expert on the disease, stated the outbreak was likely caused by the peacekeepers."
+   },
+   {
+    "id": "en_us-1765",
+    "ref": "Since the foundation of Ansuncion in 1537, Paraguay has managed to keep a lot of its indigenous character and identity.",
+    "gguf": "Since the foundation of Ansunción in 1537, Paraguay has managed to keep a lot of its indigenous character and identity."
+   },
+   {
+    "id": "it_it-1832",
+    "ref": "Tra gli sport più diffusi ci sono: calcio, basket, pallavolo, pallanuoto, scherma, ragby, ciclismo, hockey su ghiaccio, hockey su pista e gare automobilistiche di Formula 1.",
+    "gguf": "Tra gli sport più diffusi ci sono: calcio, basket, pallavolo, pallanuoto, scherma, rugby, ciclismo, hockey su ghiaccio, hockey su pista e gare automobilistiche di Formula 1."
+   },
+   {
+    "id": "nl_nl-1830",
+    "ref": "Momenteel is de Swapo Zuidwest-Afrikaanse volksorganisatie de regeringspartij met overwicht tijdens de verkiezingen voor het parlement.",
+    "gguf": "Momenteel is de Swapo-Zuidwest-Afrikaanse volksorganisatie de regeringspartij met overwicht tijdens de verkiezingen voor het parlement."
+   },
+   {
+    "id": "ro_ro-1952",
+    "ref": "Cine va conduce la atitudini înalte sau prin pasuri montane trebuie să ia în considerare posibia prezența zăpezii, gheții sau temperaturilor de îngheță.",
+    "gguf": "Cine va conduce la diunii înalte sau prin pasuri montane trebuie să ia în considerare posibia prezența zăpezii, gheții sau temperaturilor de îngheță."
+   },
+   {
+    "id": "cs_cz-1945",
+    "ref": "Kasablanka je jedním z nejméně zajímavých míst v nakování v celém Maroku.",
+    "gguf": "Kasablanka je jedním z méně zajímavých míst na kopování v celém Maroku."
+   },
+   {
+    "id": "sk_sk-1795",
+    "ref": "Od roku 1988 musia byť volebné urny priehľadné, aby voličia a pozorovateľia videli, že na začiatku hlasovania nie sú vnútri žiadne obálky a že sa nepridávajú žiadne obálky okrem tých, ktoré vhádzajú riadne overení a spočítaní voliči.",
+    "gguf": "Od roku 1988 musia byť volebné urny priehľadné, aby voličia a pozorovateľia videli, že na začiatku hlasovania nie sú vnútri žiadne obálky a že sa nepridávajú žiadne obálky okrem tých, ktoré vhadzujú riadne overení a spočítaní voliči."
+   },
+   {
+    "id": "bg_bg-1924",
+    "ref": "Четири жени от групата на седящите ски не завършиха кръговете си, а 45 от общо 117 скеори в големия Суал не успяха да се класират на състезанието.",
+    "gguf": "Четири жени от групата на седящите ски не завършиха кръговете си, а 45 от ощо 117 скеори в големия Суал не успяха да се класират на състезанието."
+   },
+   {
+    "id": "bg_bg-1881",
+    "ref": "Споделянето на екскурзия на практика също е чудесен начин за отразяване на пътуване и споделя на без бъдещи класове.",
+    "gguf": "Споделянето на екскурзия на практика също е чудесен начин за отразяване на пътуване и споделяне на без бъдещи класове."
+   },
+   {
+    "id": "hr_hr-1660",
+    "ref": "U romantizmu postajao je jak element kulturnog determinizma od pisaca kao što su gete, fihte i šlegel.",
+    "gguf": "U romantizmu postajao je jak element kulturnog determinizma od pisaca kao što su sugete, fichte i šlegel."
+   },
+   {
+    "id": "sv_se-1713",
+    "ref": "Goma är tämligen säkert, men ska man avlägga visit utanför Goma, bör man undersöka hur det ser ut med stridigheterna i norra Kiv-provinsen.",
+    "gguf": "Goma är tämligen säkert, men ska man avlägga visit utanför Goma bör man undersöka hur det ser ut med stridigheterna i norra Kiv-provinsen."
+   },
+   {
+    "id": "da_dk-1814",
+    "ref": "Printioner er protoner, som har fået deres elektroner fjernet, eftersom brinsatomet består af en proton og en elektron.",
+    "gguf": "Brintioner er protoner, som har fået deres elektroner fjernet, eftersom brinsatomet består af en proton og en elektron."
+   },
+   {
+    "id": "fi_fi-1884",
+    "ref": "Erityisesti on väitetty, että tulkitsemalla mikroilmeitä oikein on mahdollista tunnistaa valehteleeko henkilö.",
+    "gguf": "Erityisesti on väitetty, että tulkitsemalla mikroilmeitä oikein on mahdollista tunnistaa, valehteleeko henkilö."
+   },
+   {
+    "id": "fi_fi-1863",
+    "ref": "Tiibetiläisen meditaation keskus on jumaluusjoga. Jumaluksien visualisoiminen puhdistaa energiakanavia, aktivoi sakroja ja kehittää tietoisuutta valaistumisesta.",
+    "gguf": "Tiibetilisen meditaation keskus on jumaluusjoga. Jumaluksien visualisoiminen puhdistaa energiakanavia, aktivoi sakroja ja kehittää tietoisuutta valaistumisesta."
+   }
+  ],
+  "keep": true
+ }
+}

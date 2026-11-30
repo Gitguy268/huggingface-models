@@ -1,0 +1,192 @@
+{
+ "name": "LvW-Dictate-1.5B-GGUF",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/LvW-Dictate-1.5B-GGUF",
+ "revision": "deaf42b7628834a8fafd2325c49057626adacfc1",
+ "license": "cc-by-4.0-and-apache-2.0",
+ "files": [
+  {
+   "path": "LICENSE-Apache-2.0.txt",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "LICENSE-CC-BY-4.0.txt",
+   "size": 18657,
+   "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+   "in": "git"
+  },
+  {
+   "path": "LvW-Dictate-Cleanup-0.9B-BF16.gguf",
+   "size": 2159435136,
+   "sha256": "d1abeea39a69e430c99216805c7ab67fe3e1e037263dfe4d199046051fa858ab",
+   "in": "release",
+   "assets": [
+    {
+     "name": "LvW-Dictate-Cleanup-0.9B-BF16.gguf.part00",
+     "size": 1900000000,
+     "sha256": "5bb0603b42e38472f03c90a529b96cefafd78d90b9971bfa55d673145e0a9212"
+    },
+    {
+     "name": "LvW-Dictate-Cleanup-0.9B-BF16.gguf.part01",
+     "size": 259435136,
+     "sha256": "020adeb3ad189442f6703e1c1b1c52907335f855d0f17b354784ac25341820c9"
+    }
+   ]
+  },
+  {
+   "path": "LvW-Dictate-Cleanup-0.9B-Q4_K_M.gguf",
+   "size": 666194304,
+   "sha256": "a2d83b2755f3cbbe4cd225d43d3dba2151c5a2e2254889b762b2284108a73385",
+   "in": "release",
+   "assets": [
+    {
+     "name": "LvW-Dictate-Cleanup-0.9B-Q4_K_M.gguf",
+     "size": 666194304,
+     "sha256": "a2d83b2755f3cbbe4cd225d43d3dba2151c5a2e2254889b762b2284108a73385"
+    }
+   ]
+  },
+  {
+   "path": "LvW-Dictate-Cleanup-0.9B-Q5_K_M.gguf",
+   "size": 773493120,
+   "sha256": "1ac87c51cbf772e44e7fa68df8287cf4eb17e9cc3f99e5c1cf75ffb4288fc66d",
+   "in": "release",
+   "assets": [
+    {
+     "name": "LvW-Dictate-Cleanup-0.9B-Q5_K_M.gguf",
+     "size": 773493120,
+     "sha256": "1ac87c51cbf772e44e7fa68df8287cf4eb17e9cc3f99e5c1cf75ffb4288fc66d"
+    }
+   ]
+  },
+  {
+   "path": "LvW-Dictate-Cleanup-0.9B-Q6_K.gguf",
+   "size": 887498112,
+   "sha256": "e7c4c92869aaf0463e72eaa3979abddf665f86fe8c5026db9d023c59c42ff1ab",
+   "in": "release",
+   "assets": [
+    {
+     "name": "LvW-Dictate-Cleanup-0.9B-Q6_K.gguf",
+     "size": 887498112,
+     "sha256": "e7c4c92869aaf0463e72eaa3979abddf665f86fe8c5026db9d023c59c42ff1ab"
+    }
+   ]
+  },
+  {
+   "path": "LvW-Dictate-Cleanup-0.9B-Q8_0.gguf",
+   "size": 1148624256,
+   "sha256": "ae880d2c0a58fd9f13d5856f4abb3b16da8a5b121fa2055a0ab22b72f838cf69",
+   "in": "release",
+   "assets": [
+    {
+     "name": "LvW-Dictate-Cleanup-0.9B-Q8_0.gguf",
+     "size": 1148624256,
+     "sha256": "ae880d2c0a58fd9f13d5856f4abb3b16da8a5b121fa2055a0ab22b72f838cf69"
+    }
+   ]
+  },
+  {
+   "path": "NOTICE",
+   "size": 3553,
+   "sha256": "ba419d9e8579c0c4b384a32f4ae1b0c70e9fac1de82936de42025e75d630377e",
+   "in": "git"
+  },
+  {
+   "path": "Phonon-2.5-F16.gguf",
+   "size": 1255870048,
+   "sha256": "1e8662f98369b1ab25a53f4bb40a8ee96f0c141974bbf4c0be676eb7fb44f69b",
+   "in": "release",
+   "assets": [
+    {
+     "name": "Phonon-2.5-F16.gguf",
+     "size": 1255870048,
+     "sha256": "1e8662f98369b1ab25a53f4bb40a8ee96f0c141974bbf4c0be676eb7fb44f69b"
+    }
+   ]
+  },
+  {
+   "path": "Phonon-2.5-Q4_K_M.gguf",
+   "size": 485425696,
+   "sha256": "e17a01d4c26e07197078a4a9a10c269f4ee4abb79981c8ed8ea09436360fe4c9",
+   "in": "release",
+   "assets": [
+    {
+     "name": "Phonon-2.5-Q4_K_M.gguf",
+     "size": 485425696,
+     "sha256": "e17a01d4c26e07197078a4a9a10c269f4ee4abb79981c8ed8ea09436360fe4c9"
+    }
+   ]
+  },
+  {
+   "path": "Phonon-2.5-Q5_K_M.gguf",
+   "size": 548946464,
+   "sha256": "6373eca7e5face6de67a2817f4138ae80b129b668e40daca710ccc41c5c861b3",
+   "in": "release",
+   "assets": [
+    {
+     "name": "Phonon-2.5-Q5_K_M.gguf",
+     "size": 548946464,
+     "sha256": "6373eca7e5face6de67a2817f4138ae80b129b668e40daca710ccc41c5c861b3"
+    }
+   ]
+  },
+  {
+   "path": "Phonon-2.5-Q6_K.gguf",
+   "size": 610342432,
+   "sha256": "44346993f5dd21c818023ec3dae613f8e4b617ccc1e483083d0e7bdaf0977e90",
+   "in": "release",
+   "assets": [
+    {
+     "name": "Phonon-2.5-Q6_K.gguf",
+     "size": 610342432,
+     "sha256": "44346993f5dd21c818023ec3dae613f8e4b617ccc1e483083d0e7bdaf0977e90"
+    }
+   ]
+  },
+  {
+   "path": "Phonon-2.5-Q8_0.gguf",
+   "size": 739508768,
+   "sha256": "3f298040c52fc3c5724e854b19cc12383ca843fbecefb2eddaccfb222a4f050a",
+   "in": "release",
+   "assets": [
+    {
+     "name": "Phonon-2.5-Q8_0.gguf",
+     "size": 739508768,
+     "sha256": "3f298040c52fc3c5724e854b19cc12383ca843fbecefb2eddaccfb222a4f050a"
+    }
+   ]
+  },
+  {
+   "path": "README.md",
+   "size": 5282,
+   "sha256": "823b1c63c5741bcdf71c654e6c47dcc23d49e5a38fd971e622371e83b9f29f7d",
+   "in": "git"
+  },
+  {
+   "path": "dictate_gguf.py",
+   "size": 17429,
+   "sha256": "19118e37a62a7797c94caac7370a928f668d629b947ea1aa88dd838ef026f9a9",
+   "in": "git"
+  },
+  {
+   "path": "eval/e2e-gguf-q8.json",
+   "size": 410,
+   "sha256": "04d11f6c617adce6f55b8508b05f92f47b73480dee1b49f156fdb3880cdb776a",
+   "in": "git"
+  },
+  {
+   "path": "eval/gguf-asr.json",
+   "size": 23346,
+   "sha256": "ac2a7b73b6c1828b59faa191fde753f0921a563837d0a8c11b22a3b646388631",
+   "in": "git"
+  },
+  {
+   "path": "eval/gguf-llm.json",
+   "size": 17296,
+   "sha256": "78ebc48477f85c7f483ed57703a0d1f66a72d8e27e619e4cc8e3eb8f6f69905e",
+   "in": "git"
+  }
+ ]
+}
