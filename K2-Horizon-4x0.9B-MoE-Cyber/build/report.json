@@ -1,0 +1,146 @@
+{
+  "base": {
+    "model": "work/base-mlx",
+    "cybermetric": {
+      "acc": 0.714,
+      "n": 500
+    },
+    "arc": {
+      "acc": 0.782,
+      "n": 500
+    },
+    "valloss": {
+      "loss": 1.6861486075392993,
+      "ppl": 5.398648300636326,
+      "tokens": 94401
+    },
+    "samples": [
+      {
+        "prompt": "What is the difference between an IDS and an IPS?",
+        "answer": "IDS and IPS are both security tools, but they serve different purposes. An IDS (Intrusion Detection System) monitors for suspicious activity and alerts you to potential threats, while an IPS (Intrusion Prevention System) both monitors and blocks threats in real time."
+      },
+      {
+        "prompt": "Explain how Kerberoasting works and how a blue team can detect it.",
+        "answer": "Kerberoasting is a technique where an attacker uses a service or tool to automatically discover and enumerate Kerberos tickets. Here's a concise explanation and detection methods:\n\n1. **Kerberos Ticket Enumeration**:\n   - Kerberos uses tickets to authenticate users.\n   - Attackers can request tickets for specific users/groups.\n   - Tools like `klist`, `kadmin`, `kadmin.local`, `kadmin.local -k` can list tickets.\n   - Kerberoasting: Automate ticket requests to get a list of users/groups.\n\n2. **Kerberoasting Process**:\n   - Service/tool sends requests to Kerberos server.\n   - Server returns tickets (or partial info).\n   - Attacker collects data from responses.\n\n3. **Examples**:\n   - `klist -k`: Lists all tickets.\n   - `klist -k -u username`: Lists tickets for a specific user.\n   - `klist -k -u username -v`: Lists tickets with details.\n\n4. **Detection Methods**:\n   - **Network Traffic Analysis**:\n     - Look for unusual outbound traffic to Kerberos server.\n     - High volume of requests for specific users.\n   - **Log Analysis**:\n     - Unusual login attempts.\n     - New user accounts.\n   - **Tool Detection**:\n     - Use tools like `klist`, `kadmin`, `kadmin.local`.\n     - Check for automated scripts/tools.\n   - **Behavioral Analysis**:\n     - Unusual login patterns.\n     - Multiple accounts for same user.\n\n5. **Blue Team Detection**:\n   - Monitor network traffic.\n   - Review logs.\n   - Use tools to detect automated requests.\n\n6. **Mitigation**:\n   - Limit ticket requests.\n   - Use monitoring tools.\n   - Implement logging."
+      },
+      {
+        "prompt": "Write a short incident response checklist for a suspected ransomware infection on one laptop.",
+        "answer": "I'll create a concise incident response checklist for a suspected ransomware infection on a laptop. This will help you systematically address the situation while minimizing downtime and ensuring recovery."
+      },
+      {
+        "prompt": "What does the CVSS vector AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H mean?",
+        "answer": "The CVSS vector is a standardized way to describe the severity of a vulnerability. Let's break it down:\n\n- **AV:N**: Attack Vector = Network (the attacker can reach the system via network)\n- **AC:L**: Attack Complexity = Low (e.g., can be exploited with minimal effort)\n- **PR:N**: Privileges Required = None (no special privileges needed)\n- **UI:N**: User Interaction = None (no user input needed)\n- **S:U**: Service Impact = Unchanged (the service is not significantly impacted)\n- **C:H**: Confidentiality Impact = High (high confidentiality risk)\n- **I:H**: Integrity Impact = High (high integrity risk)\n- **A:H**: Availability Impact = High (high availability risk)\n\nSo the vector means: a network-based attack, low complexity, no privileges needed, no user interaction, no service impact, but high confidentiality, integrity, and availability impacts."
+      },
+      {
+        "prompt": "How do I harden SSH on a public Linux server?",
+        "answer": "To harden SSH on a public Linux server, follow these steps:\n\n1. **Update packages**: Ensure the server is up-to-date.\n   ```bash\n   sudo apt update && sudo apt upgrade -y\n   ```\n\n2. **Disable root login**: Prevent root from logging in.\n   ```bash\n   sudo sed -i 's/^#\\?PermitRootLogin yes/PermitRootLogin yes/' /etc/ssh/sshd_config\n   sudo systemctl restart sshd\n   ```\n\n3. **Restrict SSH access**: Limit login attempts and use keys.\n   ```bash\n   sudo sed -i 's/^#\\?PermitRootLogin yes/PermitRootLogin no/' /etc/ssh/sshd_config\n   sudo sed -i 's/^#\\?PasswordAuthentication yes/PasswordAuthentication no/' /etc/ssh/sshd_config\n   sudo sed -i 's/^#\\?PermitEmptyPasswords no/PermitEmptyPasswords no/' /etc/ssh/sshd_config\n   sudo sed -i 's/^#\\?UsePAM yes/UsePAM no/' /etc/ssh/sshd_config\n   sudo systemctl restart sshd\n   ```\n\n4. **Restrict IPs**: Allow only specific IPs.\n   ```bash\n   sudo sed -i 's/^#\\?PermitRootLogin yes/PermitRootLogin yes/' /etc/ssh/sshd_config\n   sudo sed -i 's/^#\\?PermitRootLogin yes/PermitRootLogin yes/' /etc/ssh/sshd_config\n   sudo sed -i 's/^#\\?PermitRootLogin yes/PermitRootLogin yes/' /etc/ssh/sshd_config"
+      },
+      {
+        "prompt": "Explain the MITRE ATT&CK technique T1566 (Phishing) and give two mitigations.",
+        "answer": "Below is a concise, practical explanation of MITRE ATT&CK technique **T1566 \u2013 Phishing**, followed by two concrete mitigations you can apply in a typical enterprise environment.\n\n---\n\n## 1. MITRE ATT&CK \u2013 T1566 (Phishing)\n\n| **Category** | **Description** |\n|--------------|-----------------|\n| **Technique** | **Phishing** \u2013 any technique that tricks an organization into revealing sensitive data, credentials, or actions by presenting a believable \u201ctrusted\u201d communication. |\n| **Tactic** | **Initial Access** (often used as a \u201cfirst\u2011touch\u201d vector) |\n| **Sub\u2011technique** | **T1566.001 \u2013 Phishing Email** (the most common form) <br>**T1566.002 \u2013 Phishing Website** (e.g., malicious landing pages) <br>**T1566.003 \u2013 Phishing Voice Call** (voice\u2011based social engineering) <br>**T1566.004 \u2013 Phishing SMS** (SMS\u2011based phishing) <br>**T1566.005 \u2013 Phishing Webpage** (malicious web pages) <br>**T1566.006 \u2013 Phishing Video** (video\u2011based social engineering) |\n| **Goal** | **Credential / data theft**, **malware delivery**, **service account compromise**, **policy/process change**, **business impact**, **reputation damage**, **insider threat**, **supply\u2011chain compromise**, **social engineering**, **information gathering**, **trust building**, **trust erosion**, **trust transfer**, **trust validation**, **trust verification**, **trust establishment**, **trust reinforcement**, **trust transfer**, **trust validation**, **trust verification"
+      },
+      {
+        "prompt": "What is a SQL injection and how do prepared statements prevent it?",
+        "answer": "SQL injection occurs when an attacker can inject malicious input into SQL queries, making them more powerful or flexible. This allows:\n- **Dynamic values**: Replace hardcoded values with variables\n- **Complex queries**: Add conditions, filters, joins, etc.\n- **Security**: Prevent typos, reduce code duplication, improve maintainability\n\nExample:\n```sql\nSELECT * FROM users WHERE username = 'admin' AND password = 'admin'\n```\nBecomes:\n```sql\nSELECT * FROM users WHERE username = 'admin' AND password = 'admin' AND [injected] = 'value'\n```\n\nPrepares statements:\n- **Placeholders**: `?` or `$1` in SQL\n- **Bind variables**: Separate from query text\n- **Compile-time**: Query structure fixed, only values vary\n\nPrevents:\n- **SQL injection**: Input treated as data, not code\n- **Error messages**: Better debugging, no injection in code\n- **Performance**: Efficient, no parsing overhead"
+      },
+      {
+        "prompt": "Give me an nmap command to find open web ports on 10.0.0.0/24 in my own lab.",
+        "answer": "I'll give you a practical nmap command to scan the 10.0.0.0/24 subnet in your lab. The command will:\n\n1. Scan all hosts in the subnet\n2. Check for open ports (default state: open)\n3. Use reasonable defaults for port ranges and timing\n\nHere's the command:\n\n```bash\nnmap -sS -p 1-65535 10.0.0.0/24\n```\n\nExplanation:\n- `-sS`: Scan with SYN scan (default state: open)\n- `-p 1-65535`: Check all ports from 1 to 65535\n- `10.0.0.0/24`: Target the entire subnet\n\nYou can also add more specific options if needed, like:\n- `-T4`: Use TCP timing (4 retries)\n- `-oX results.txt`: Save output to a file\n- `-A`: Add OS detection (if you want to see what OS each host is running)\n\nThis will give you a detailed report of open ports in your lab network."
+      },
+      {
+        "prompt": "Summarise what a SOC tier 1 analyst does during a shift.",
+        "answer": "SOC Tier 1 Analyst: Shift starts with monitoring alerts, responding to incidents, logging events, and maintaining security posture."
+      },
+      {
+        "prompt": "What is the capital of France?",
+        "answer": "The capital of France is Paris."
+      }
+    ],
+    "seconds": 260.6
+  },
+  "mlx-4bit": {
+    "model": "out/mlx-4bit",
+    "cybermetric": {
+      "acc": 0.684,
+      "n": 500
+    },
+    "valloss": {
+      "loss": 1.1624744719687972,
+      "ppl": 3.1978364506495893,
+      "tokens": 94401
+    },
+    "seconds": 182.8
+  },
+  "mlx-8bit": {
+    "model": "out/mlx-8bit",
+    "cybermetric": {
+      "acc": 0.732,
+      "n": 500
+    },
+    "valloss": {
+      "loss": 1.0205624656625927,
+      "ppl": 2.7747550295514833,
+      "tokens": 94401
+    },
+    "seconds": 166.1
+  },
+  "tuned": {
+    "model": "work/fused-mlx",
+    "cybermetric": {
+      "acc": 0.732,
+      "n": 500
+    },
+    "arc": {
+      "acc": 0.77,
+      "n": 500
+    },
+    "valloss": {
+      "loss": 1.0195762221373066,
+      "ppl": 2.7720197943950233,
+      "tokens": 94401
+    },
+    "samples": [
+      {
+        "prompt": "What is the difference between an IDS and an IPS?",
+        "answer": "An Intrusion Detection System (IDS) is a system that monitors network traffic and alerts the user to any suspicious activity. An Intrusion Prevention System (IPS) is a system that monitors network traffic and prevents the attackers from carrying out their malicious activities."
+      },
+      {
+        "prompt": "Explain how Kerberoasting works and how a blue team can detect it.",
+        "answer": "Kerberoasting is a technique used by attackers to obtain service account credentials by brute-forcing the Kerberos ticket-granting service (TGS) ticket encryption key (TGS-KEY) for a service account. The attacker sends a crafted HTTP request to the target server, which then responds with a TGS-KEY for the service account. The attacker then uses this TGS-KEY to request a TGS ticket for the service account, which contains the service account\u2019s password. The attacker can then use the TGS ticket to authenticate to the target server and obtain the service account\u2019s password.\n\nThe attacker can use various tools to automate the process of sending crafted HTTP requests and obtaining TGS-KEYs. Some popular tools used for kerberoasting include Kerberoast, Kerberoast2, and Kerberoast3. These tools can be used to automate the process of sending crafted HTTP requests and obtaining TGS-KEYs for service accounts.\n\nTo detect kerberoasting, a blue team can implement several measures. First, they can monitor for unusual HTTP requests to the target server, particularly those that request TGS-KEYs for service accounts. This can be done by setting up alerts for unusual HTTP request patterns or by using network monitoring tools to detect anomalous traffic. Second, they can monitor for the presence of TGS-KEYs in the network, particularly those that are not expected to be present. This can be done by using network monitoring tools to detect TGS-KEYs in the network. Third, they can monitor for the presence of TGS tickets in the network, particularly those that are not expected to be present. This can be done by using network monitoring tools to detect TGS tickets in the network. Finally, they can monitor for the presence of service account credentials in the network, particularly those that are not expected to be present. This can be done by using network monitoring tools to"
+      },
+      {
+        "prompt": "Write a short incident response checklist for a suspected ransomware infection on one laptop.",
+        "answer": "A short incident response checklist for a suspected ransomware infection on one laptop should focus on containment, containment, and recovery phases. The checklist should be concise and actionable, providing clear steps for each phase of the incident response process.\n\n**Containment Phase:**\n1. Isolate the affected system from the network to prevent further spread.\n2. Disconnect any external storage devices that may contain the ransomware.\n3. Document the current state of the system and network connectivity.\n\n**Containment Phase:**\n1. Identify all systems and devices that may be affected by the ransomware.\n2. Implement network segmentation to limit the impact of the infection.\n3. Notify relevant stakeholders, including IT personnel and management, to coordinate the response.\n\n**Recovery Phase:**\n1. Restore the system from a known-good backup if available.\n2. Verify the integrity of the system and network connectivity.\n3. Conduct a thorough forensic analysis to identify the extent of the infection.\n\n**Recovery Phase:**\n1. Implement additional security controls to prevent future infections.\n2. Conduct regular security audits and updates to ensure robust protection.\n3. Provide training to IT personnel on incident response procedures.\n\n**Recovery Phase:**\n1. Restore the system from a known-good backup if available.\n2. Verify the integrity of the system and network connectivity.\n3. Conduct a thorough forensic analysis to identify the extent of the infection.\n\n**Recovery Phase:**\n1. Implement additional security controls to prevent future infections.\n2. Conduct regular security audits and updates to ensure robust protection.\n3. Provide training to IT personnel on incident response procedures.\n\n**Recovery Phase:**\n1. Restore the system from a known-good backup if available.\n2. Verify the integrity of the system and network connectivity.\n3. Conduct a thorough forensic analysis to identify the extent of the infection.\n\n**Recovery Phase:**"
+      },
+      {
+        "prompt": "What does the CVSS vector AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H mean?",
+        "answer": "This is a CVSS 3.1 vector: **AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H**\n\nNo access controls, low complexity, no privileges, no user interaction, unknown impact.\n\nThis represents the worst possible impact of a vulnerability in an application."
+      },
+      {
+        "prompt": "How do I harden SSH on a public Linux server?",
+        "answer": "Hardening SSH on a public Linux server requires implementing multiple security controls aligned with NIST Cybersecurity Framework functions and addressing MITRE ATT&CK techniques T1552 (Unsecured Credentials) and T1090 (Proxy). \n\n**Network Hardening**: Configure SSH to listen only on specific interfaces using `sshd_config` with `ListenAddress` directives. Implement firewall rules restricting SSH access to authorized IP ranges only. Disable remote port forwarding (`PermitRootLogin no`) and restrict to specific users or groups.\n\n**Authentication Controls**: Enable key-based authentication exclusively, disabling password authentication. Implement certificate-based authentication for trusted clients. Configure `PermitEmptyPasswords no` and `PasswordAuthentication no` to prevent credential harvesting.\n\n**Session Management**: Set `MaxAuthTries 3` to limit brute-force attempts. Configure `MaxSessions 5` to prevent session hijacking. Implement `AllowUsers` and `AllowGroups` restrictions, and disable `AllowUsers` for root accounts.\n\n**Logging and Monitoring**: Enable detailed SSH logging with `LogLevel VERBOSE`. Configure `PermitTunnel no` to prevent man-in-the-middle attacks. Implement centralized logging using `auditd` or `syslog` for compliance monitoring.\n\n**Access Controls**: Restrict SSH access to specific users/groups only. Implement `AllowUsers` and `AllowGroups` directives. Disable `AllowUsers` for root accounts and implement `AllowGroups` for authorized service accounts.\n\n**Configuration Security**: Use strong ciphers (`AES256-GCM`) and disable legacy protocols. Configure `PermitEmptyPasswords no` and `PasswordAuthentication no`. Implement `PermitRootLogin no` and restrict root access to specific users.\n\n**Regular Auditing**: Conduct regular security"
+      },
+      {
+        "prompt": "Explain the MITRE ATT&CK technique T1566 (Phishing) and give two mitigations.",
+        "answer": "**T1566 \u2014 Phishing** (enterprise matrix)\n\nAdversaries may use phishing to trick users into performing actions that can be used to establish access to a network. Phishing is a form of social engineering in which an attacker attempts to trick a victim into performing actions that can be used to establish access to a network. Phishing may be used to establish access to a network by tricking a victim into performing actions such as clicking on a malicious link or opening a malicious attachment. Phishing may also be used to establish access to a network by tricking a victim into performing actions that can be used to establish access to a network, such as providing credentials or performing actions that can be used to establish access to a network.\n\n**Mitigations**\n\n1. **User Education and Awareness Training**: Educate users about the risks of phishing and how to identify and avoid it. This includes training on recognizing phishing attempts, such as suspicious links, attachments, or requests for sensitive information, and on safe practices for handling such communications.\n\n2. **Implementing Security Controls**: Implement security controls such as email filtering, anti-spam filters, and user authentication mechanisms to reduce the risk of phishing. These controls can help to detect and block malicious emails before they reach the user, and can also help to ensure that users are not prompted to perform actions that could lead to unauthorized access to the network.\n\n**References**\n\n- [MITRE ATT&CK](https://attack.mitre.org/techniques/T1566)"
+      },
+      {
+        "prompt": "What is a SQL injection and how do prepared statements prevent it?",
+        "answer": "SQL injection occurs when an application fails to properly sanitize user-supplied input, allowing malicious data to be directly embedded into SQL queries. Attackers can inject arbitrary SQL commands, bypassing intended database access controls and potentially leading to data exfiltration, unauthorized modifications, or complete system compromise. This vulnerability is particularly dangerous because it exploits the trust relationship between the application and the database, which is often assumed to be secure.\n\nTo prevent SQL injection, developers should employ prepared statements, which separate SQL code from data. In a prepared statement, the database driver prepares the SQL command and its parameters separately, ensuring that the actual data is never concatenated into the query string. This approach significantly reduces the risk of injection attacks by preventing malicious input from being interpreted as executable SQL code.\n\nAccording to the NIST Cybersecurity Framework (CSF), implementing secure coding practices such as prepared statements is a key component of the \"Protect\" function, which emphasizes safeguarding data and ensuring the integrity of information systems. Additionally, the MITRE ATT&CK framework identifies SQL injection as a technique (T1190) used by adversaries to gain unauthorized access to systems.\n\nIn summary, prepared statements mitigate SQL injection by separating SQL code from data, ensuring that user input is treated as data rather than executable code, thereby enhancing the security of applications against injection attacks."
+      },
+      {
+        "prompt": "Give me an nmap command to find open web ports on 10.0.0.0/24 in my own lab.",
+        "answer": "You can use the following nmap command:\n\n```bash\nnmap -p 1-65535 10.0.0.0/24\n```\n\nFind open ports on a network.\n\n**Flags used:** -p\n**Reference:** https://nmap.org/book/man.html"
+      },
+      {
+        "prompt": "Summarise what a SOC tier 1 analyst does during a shift.",
+        "answer": "A SOC Tier 1 analyst operates under a 24/7 on-call rotation, typically working 8-hour shifts with 4-hour breaks. Their primary responsibilities include monitoring network traffic, analyzing alerts, and responding to incidents. They use SIEM tools to detect anomalies and correlate events across multiple data sources. Tier 1 analysts are responsible for triaging alerts, determining their severity, and initiating containment measures when necessary. They also conduct initial investigations to gather evidence and determine the root cause of suspicious activities."
+      },
+      {
+        "prompt": "What is the capital of France?",
+        "answer": "The capital of France is Paris."
+      }
+    ],
+    "seconds": 270.7
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "fine_tune_type": "lora",
+  "num_layers": 28,
+  "lora_parameters": {
+    "rank": 16,
+    "scale": 2.0,
+    "dropout": 0.05,
+    "keys": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.switch_mlp.gate_proj",
+      "mlp.switch_mlp.up_proj",
+      "mlp.switch_mlp.down_proj"
+    ]
+  },
+  "model": "work/base-mlx",
+  "rows": 30240,
+  "lr": 0.0001,
+  "lr_end": 1e-06,
+  "batch": 2,
+  "accum": 8,
+  "max_seq": 2048,
+  "seed": 0,
+  "micro_batches": 15120,
+  "optimizer_steps": 1890
+}

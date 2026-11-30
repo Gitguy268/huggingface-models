@@ -1,0 +1,95 @@
+{
+ "revisions": {
+  "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-heretic": "9df56e4e2c0a1a3ec3163d00902d5d1e0dae600a",
+  "Voidreaper2026/cybersec-master-dataset": "ab9722491852c72fad81badaa7651561f1361e48",
+  "Vyber07/cyber-security": "bc7a780571cb67d482250649ab573908b9557873",
+  "tihanyin/CyberMetric": "32759c2fa90274706219e1cf946cadff93da52e3",
+  "allenai/ai2_arc": "210d026faf9955653af8916fad021475a3f00453"
+ },
+ "files": {
+  "data/raw/eval/ARC-Easy/test-00000-of-00001.parquet": {
+   "bytes": 346257,
+   "sha256": "4160597d618ae851c7eb04e281574f3f654776216ac6b6641588d64527b47177"
+  },
+  "data/raw/eval/CyberMetric-500-v1.json": {
+   "bytes": 219448,
+   "sha256": "036747c989da9f38f39a6b33fa2d5ab14147c928df0274217bbecab20be88faa"
+  },
+  "data/raw/voidreaper/cybersec_master.jsonl": {
+   "bytes": 2680132507,
+   "sha256": "5e80bfaa6e85839ee87d053718270a5c1255710ece30062da048e1ddeebcc3ff"
+  },
+  "data/raw/vyber07/220426-CyberSec-Dataset_escaped.jsonl": {
+   "bytes": 431319841,
+   "sha256": "d73a23535be04d77b08ef157ace6bab58bc8270baff92ce3099d6e587d2b4544"
+  },
+  "data/raw/vyber07/CyberSec-Dataset_escaped.jsonl": {
+   "bytes": 195078189,
+   "sha256": "429b1026b8205409732a9bd4391f08c794c6597fee4198dd81a9e785d668f387"
+  },
+  "work/base-hf/.gitattributes": {
+   "bytes": 1519,
+   "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+  },
+  "work/base-hf/README.md": {
+   "bytes": 6142,
+   "sha256": "3d61585b6fb51470e9a2ab29cc433e701d2f452a7143776e28998a6e449dfa95"
+  },
+  "work/base-hf/chat_template.jinja": {
+   "bytes": 53141,
+   "sha256": "0fd4bbacc4bd55bd24763ae463e5bdccbbe126794f5072eee3f9df3c090d0948"
+  },
+  "work/base-hf/config.json": {
+   "bytes": 1857,
+   "sha256": "6dab75a31c358d47fd569dd9b3e56c7c517ac92cd7bf710ad010559bfe1fdb91"
+  },
+  "work/base-hf/configuration_k2_horizon.py": {
+   "bytes": 3529,
+   "sha256": "5c2f993c1053d9462ebea6dea416c897fddfbb4a5edd904e486936b20d4badc5"
+  },
+  "work/base-hf/generation_config.json": {
+   "bytes": 45,
+   "sha256": "03dc0a9172940c92ad99d4a439c9e82cff735665c4ee502c7be52055665f7ff5"
+  },
+  "work/base-hf/ifm_tokenizer_manifest.json": {
+   "bytes": 1951,
+   "sha256": "836518137e19b6f966b8ea72221bdd64cca69b54e55f32d071a4eb8f76635965"
+  },
+  "work/base-hf/model-00001-of-00004.safetensors": {
+   "bytes": 2015129640,
+   "sha256": "27d157145a5965d7287f1e2b4f0c811af1493bff8c525e2313df4ca0b7495355"
+  },
+  "work/base-hf/model-00002-of-00004.safetensors": {
+   "bytes": 2013405624,
+   "sha256": "b8418b7d0c370fa27370dd47518c5bd9db8cd4fd20ab7a30f50854804bfc2c8d"
+  },
+  "work/base-hf/model-00003-of-00004.safetensors": {
+   "bytes": 2013418064,
+   "sha256": "59d0a7670c968f1fcaf158cca0651dd305db9f4a09dfdb19be59dbaf51869128"
+  },
+  "work/base-hf/model-00004-of-00004.safetensors": {
+   "bytes": 78643840,
+   "sha256": "b04a25ccab652ad713119ee55fb9a7f2712cedc09ae9826437205c43e0bf2227"
+  },
+  "work/base-hf/model.safetensors.index.json": {
+   "bytes": 46328,
+   "sha256": "91f068667b5948e2dd0f94110fcf1574ef2113297e165d74cc79a6644f09d507"
+  },
+  "work/base-hf/modeling_k2_horizon.py": {
+   "bytes": 49620,
+   "sha256": "5bb3ae46a8a64387f34042b63027a2fc9fffc6912178f29d7952ea1cdb1c65fb"
+  },
+  "work/base-hf/special_tokens_map.json": {
+   "bytes": 116,
+   "sha256": "9eed1a02fb143b0adef73772d48ab811d3ad11117b7272480b38d6fd10f1fff4"
+  },
+  "work/base-hf/tokenizer.json": {
+   "bytes": 4948077,
+   "sha256": "7a42bd219df0b747f000ca3e39f8eca9b93e965707e8be0b6603cac56aaad738"
+  },
+  "work/base-hf/tokenizer_config.json": {
+   "bytes": 49028,
+   "sha256": "0465b8c8c981ba6a2562ab096393551d2cc7cf57228e97ed181142a55b048b4b"
+  }
+ }
+}

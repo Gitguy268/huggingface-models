@@ -1,0 +1,11 @@
+{
+  "rows": 30240,
+  "hours": null,
+  "source": "modal plan (Modal rows + local rows)",
+  "modal_tokens_per_s": 2104.3,
+  "modal_rows_est": 16122,
+  "local_rows": 14128,
+  "mean_tokens": 522.4,
+  "gpu": "L40S",
+  "time": "2026-11-24 07:04:37"
+}

@@ -1,0 +1,78 @@
+{
+ "counts": {
+  "void_rows": 1807941,
+  "stackexchange_link": 66,
+  "void_skipped": 102538,
+  "dup": 11,
+  "bad_format": 10,
+  "vyber_rows": 153071,
+  "dup_vyber": 143863,
+  "vyber_unique": 9202,
+  "unique_cve": 698888,
+  "unique_osv": 467145,
+  "unique_ghsa": 357856,
+  "unique_causal": 2736,
+  "unique_defense": 97112,
+  "unique_kev": 1587,
+  "unique_mitre": 2153,
+  "unique_kali": 631,
+  "unique_vulners": 86416,
+  "too_long": 187,
+  "answer_too_short": 24,
+  "exhausted_kali_at": 15562,
+  "exhausted_causal_at": 16857,
+  "exhausted_mitre_at": 17527,
+  "exhausted_kev_at": 18602,
+  "exhausted_osv_at": 24808,
+  "exhausted_ghsa_at": 24811,
+  "exhausted_cve_at": 27464,
+  "exhausted_vulners_at": 31751,
+  "exhausted_defense_at": 34892
+ },
+ "train_rows": 34892,
+ "valid_rows": 200,
+ "train_by_cat": {
+  "defense": 16620,
+  "causal": 2704,
+  "vulners": 6494,
+  "mitre": 2129,
+  "kev": 1571,
+  "cve": 2351,
+  "kali": 623,
+  "osv": 1200,
+  "ghsa": 1200
+ },
+ "first_10k_by_cat": {
+  "defense": 3600,
+  "causal": 1600,
+  "vulners": 1400,
+  "mitre": 1200,
+  "kev": 800,
+  "cve": 500,
+  "kali": 400,
+  "osv": 250,
+  "ghsa": 250
+ },
+ "tokens_total_p50_p90_p99_max": [
+  438,
+  1121,
+  1742,
+  2045
+ ],
+ "answer_tokens_p50_p90": [
+  365,
+  1037
+ ],
+ "mean_tokens": 522.4374641751691,
+ "weights": {
+  "defense": 0.36,
+  "causal": 0.16,
+  "mitre": 0.12,
+  "kev": 0.08,
+  "kali": 0.04,
+  "vulners": 0.14,
+  "cve": 0.05,
+  "osv": 0.025,
+  "ghsa": 0.025
+ }
+}
