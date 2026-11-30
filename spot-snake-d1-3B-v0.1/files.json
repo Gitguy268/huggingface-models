@@ -1,0 +1,329 @@
+{
+ "name": "spot-snake-d1-3B-v0.1",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/spot-snake-d1-3B-v0.1",
+ "revision": "bfb8475b3d0db88fc12464571fc74500312a3822",
+ "license": "lvw-license-snake-1.0",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 655,
+   "sha256": "52c67ea7e3c83fe8f6ac895a26c8c40de99f3d5e49e232d2b76edddd664e402e",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 357,
+   "sha256": "ec6f080d2a053dfd5833e0b14e53e5129ae4de0f4527ce6f4767c034650ba529",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 4333,
+   "sha256": "716accba9a80dc1b97411e91510ff98ced05573e5c0f9da8b9b95fec156936d2",
+   "in": "git"
+  },
+  {
+   "path": "adapter/adapter.safetensors",
+   "size": 1229232,
+   "sha256": "dd5c8b0cf69dac034c86822c8072ab7708e7409b934548638dcae130abc4c8de",
+   "in": "release",
+   "assets": [
+    {
+     "name": "adapter__adapter.safetensors",
+     "size": 1229232,
+     "sha256": "dd5c8b0cf69dac034c86822c8072ab7708e7409b934548638dcae130abc4c8de"
+    }
+   ]
+  },
+  {
+   "path": "adapter/config.json",
+   "size": 224,
+   "sha256": "0d588bae021a1d9bbfe3b2234b7dce20241b64f280b5227d7210c4a3a3d15f0d",
+   "in": "git"
+  },
+  {
+   "path": "api.py",
+   "size": 3478,
+   "sha256": "94e9f82eabfdf92c4abe1153e9a6dc4dd9821f9cc2fec3221e79e70723d8ada0",
+   "in": "git"
+  },
+  {
+   "path": "chat_template.jinja",
+   "size": 5436,
+   "sha256": "86f4770449a4797c9b4212d110b0cc70fb993c1ce960095bcfb12eea22f61cca",
+   "in": "git"
+  },
+  {
+   "path": "config.json",
+   "size": 2750,
+   "sha256": "9d8530ccb257779a838ff804b7cee581e116c72e4362a1840ef3bf9791f029b3",
+   "in": "git"
+  },
+  {
+   "path": "docs/MODEL_INDEX.md",
+   "size": 9887,
+   "sha256": "1bc40deb445513e42b2f940dbf71ccbb40e79364e02517325cd2535d86c9b6fe",
+   "in": "git"
+  },
+  {
+   "path": "docs/citation.bib",
+   "size": 372,
+   "sha256": "cb22fb6a9ac7fe8569b3c7fa96dde607dd0978b8f068457ca3bd0ec7ee3bc633",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.md",
+   "size": 4416,
+   "sha256": "041c750c966ac8d64888303ac34c666c7f9978c7bf8529020e669f7d6292bce4",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.pdf",
+   "size": 7109,
+   "sha256": "b5aae3822256613e6f67757fad17683d2adad28b109e5c0b8379aa2f2ed9c6ce",
+   "in": "git"
+  },
+  {
+   "path": "docs/source-manifest.json",
+   "size": 1220,
+   "sha256": "6d7e214607353c46b8b93227c63f4acd471f600e2e0fb9b9748094d8df98a722",
+   "in": "git"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 168,
+   "sha256": "14db6db1764b4f299072ee039cc03f609ba054272f1e296e880381480653c68e",
+   "in": "git"
+  },
+  {
+   "path": "gguf-check.json",
+   "size": 236,
+   "sha256": "2ad0cde4fbf382dd7a8600cd17f96d67eafb79e4b65f88fbdee52a1d9f7a2e19",
+   "in": "git"
+  },
+  {
+   "path": "gguf/llama-cpp-revision.txt",
+   "size": 41,
+   "sha256": "c7ec3093ed81dcc90970504cb2961d7ef537bd85bc025653c1dfe23fa3e05e77",
+   "in": "git"
+  },
+  {
+   "path": "gguf/model-Q4_K_M.gguf",
+   "size": 1674456800,
+   "sha256": "f394322036a9afb6f4cfe44dba62b1c929f9455709a0506379c286325a9c4167",
+   "in": "release",
+   "assets": [
+    {
+     "name": "gguf__model-Q4_K_M.gguf",
+     "size": 1674456800,
+     "sha256": "f394322036a9afb6f4cfe44dba62b1c929f9455709a0506379c286325a9c4167"
+    }
+   ]
+  },
+  {
+   "path": "gguf/model-f16.gguf",
+   "size": 5403160288,
+   "sha256": "ea724b1c010953d914f789afae121b05cf1e6886b9fc3149944d05d2fa469524",
+   "in": "release",
+   "assets": [
+    {
+     "name": "gguf__model-f16.gguf.part00",
+     "size": 1900000000,
+     "sha256": "6613a6908d4cb94074f38a5f25ab450b02d64a37def6bfe012ea250ff50e5f82"
+    },
+    {
+     "name": "gguf__model-f16.gguf.part01",
+     "size": 1900000000,
+     "sha256": "d1d59635b2e1e18f710871632a3174564f93fe793ba10de9086ebc944d48f09f"
+    },
+    {
+     "name": "gguf__model-f16.gguf.part02",
+     "size": 1603160288,
+     "sha256": "a20b93668cfc452abb3dd6ca1cab6eb2439ea282e0c64c71c2b343c01db5d022"
+    }
+   ]
+  },
+  {
+   "path": "hybrid.py",
+   "size": 14416,
+   "sha256": "ce579827b952a6978a3560f70e74be9e228f9029de46048996b0c5f58d7f1f39",
+   "in": "git"
+  },
+  {
+   "path": "lfm2_vl.py",
+   "size": 5602,
+   "sha256": "f9e8d3354572a169237865283594b0364209fdb858901121b9f99147328b5d95",
+   "in": "git"
+  },
+  {
+   "path": "licenses/Apache-2.0.txt",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "licenses/d1-3B-LFM-1.0.txt",
+   "size": 10574,
+   "sha256": "4d28ca14dedc0b3d0fcc2b3339f0e79931faa33874f3d24f522183a8fc70068c",
+   "in": "git"
+  },
+  {
+   "path": "metrics.json",
+   "size": 441,
+   "sha256": "ff57687adb3e9e277986d76b5026d4202d17ddc02b5bfe9b3a43c412c32b2777",
+   "in": "git"
+  },
+  {
+   "path": "model-00001-of-00007.safetensors",
+   "size": 998301280,
+   "sha256": "1239bb78fe3b3215649b5b9474873416879e3226554184bbe3f6156a5255d804",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model-00001-of-00007.safetensors",
+     "size": 998301280,
+     "sha256": "1239bb78fe3b3215649b5b9474873416879e3226554184bbe3f6156a5255d804"
+    }
+   ]
+  },
+  {
+   "path": "model-00002-of-00007.safetensors",
+   "size": 992070448,
+   "sha256": "b35900337d83b5a2cb54b15491dbe589e1db65cd5562051ff85613b675696dc0",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model-00002-of-00007.safetensors",
+     "size": 992070448,
+     "sha256": "b35900337d83b5a2cb54b15491dbe589e1db65cd5562051ff85613b675696dc0"
+    }
+   ]
+  },
+  {
+   "path": "model-00003-of-00007.safetensors",
+   "size": 994168296,
+   "sha256": "9b830763a2a877b38e49580e62c3065f052547a242d71a2203d01947147bea99",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model-00003-of-00007.safetensors",
+     "size": 994168296,
+     "sha256": "9b830763a2a877b38e49580e62c3065f052547a242d71a2203d01947147bea99"
+    }
+   ]
+  },
+  {
+   "path": "model-00004-of-00007.safetensors",
+   "size": 956406128,
+   "sha256": "7173e672d96ba2883d9a02252d8e1beb894ca5259b5b6aa5b49bee7de294aa85",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model-00004-of-00007.safetensors",
+     "size": 956406128,
+     "sha256": "7173e672d96ba2883d9a02252d8e1beb894ca5259b5b6aa5b49bee7de294aa85"
+    }
+   ]
+  },
+  {
+   "path": "model-00005-of-00007.safetensors",
+   "size": 968989952,
+   "sha256": "7e1adaa38d015ba94ec2391e0fcacf561e59645edfcdc1d90c3955b1ac555ca7",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model-00005-of-00007.safetensors",
+     "size": 968989952,
+     "sha256": "7e1adaa38d015ba94ec2391e0fcacf561e59645edfcdc1d90c3955b1ac555ca7"
+    }
+   ]
+  },
+  {
+   "path": "model-00006-of-00007.safetensors",
+   "size": 999174768,
+   "sha256": "d1e7fe885681de82fe6cc6187ebee4a56e3a99ddea92eecf458af184bde0ecc3",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model-00006-of-00007.safetensors",
+     "size": 999174768,
+     "sha256": "d1e7fe885681de82fe6cc6187ebee4a56e3a99ddea92eecf458af184bde0ecc3"
+    }
+   ]
+  },
+  {
+   "path": "model-00007-of-00007.safetensors",
+   "size": 337953320,
+   "sha256": "9bfc35bbf0caef27e1c03b8005ebf54e6c00c1815456d64d3bb972a5b625c240",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model-00007-of-00007.safetensors",
+     "size": 337953320,
+     "sha256": "9bfc35bbf0caef27e1c03b8005ebf54e6c00c1815456d64d3bb972a5b625c240"
+    }
+   ]
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 74844,
+   "sha256": "a9c87678f72cf1f20bf86f0b9e07e0bc16e80d300fc6aae257563d1b3243c272",
+   "in": "git"
+  },
+  {
+   "path": "modeling_d1.py",
+   "size": 1335,
+   "sha256": "7fc6a001f80fc2d146f2a51128478f3b3bd4f1423a3ac129bc10f3fd0caf1d98",
+   "in": "git"
+  },
+  {
+   "path": "processor_config.json",
+   "size": 824,
+   "sha256": "b9b82ad34a69e2f70a9033741e11f82b8a98bb5f8e6c13b3b2d5efdd3935d916",
+   "in": "git"
+  },
+  {
+   "path": "prompt.py",
+   "size": 12478,
+   "sha256": "a20b5f52e41a6d29e694bb8c861a5a4803ce3eb69364edad79511ccf8edb5c31",
+   "in": "git"
+  },
+  {
+   "path": "recovery.json",
+   "size": 198,
+   "sha256": "ba4d617ca30d42e3e2356d41ae8513aecc0a82d7012ae289f3732cd53739c883",
+   "in": "git"
+  },
+  {
+   "path": "reload-check.json",
+   "size": 2651,
+   "sha256": "6649c91a9357400a5c17ace8a3ae1c623ace42dfefcae7f94d33021ed3aa7739",
+   "in": "git"
+  },
+  {
+   "path": "runner.py",
+   "size": 11776,
+   "sha256": "24d3ae718e9f9717771c0df39c93d324d00aa27bf3e12bab085c0922096cb0dd",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 17905589,
+   "sha256": "c4687c0046da6579aba6f9aa713e9bed61e5fd210b0e012028ae57751d028689",
+   "in": "git"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 507,
+   "sha256": "ef6770d12dd9ac58d334e979bf160c5cdfd41f13d205fd5d5516857645feb0ea",
+   "in": "git"
+  },
+  {
+   "path": "training.json",
+   "size": 324,
+   "sha256": "0eb13bee7716d7e1d2e803d1cd7ce12ea0c72f463b7f1f0ff71cd4ba8a21825c",
+   "in": "git"
+  }
+ ]
+}

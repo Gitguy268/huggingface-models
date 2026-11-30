@@ -1,0 +1,11 @@
+LvW-license-Snake-1.0
+
+This model is a modified version of LiquidAI/d1-3B. Two licences apply together:
+
+1. LFM Open License v1.0 (licenses/d1-3B-LFM-1.0.txt) covers the model as a whole, because it is
+   derived from Liquid AI weights. Its conditions carry over, including the commercial-use limit
+   for organisations with annual revenue of USD 10 million or more (Section 5).
+2. Apache-2.0 (licenses/Apache-2.0.txt) covers the new Spot Snake contributions: the trained adapter,
+   training settings, metrics and model card. Copyright (c) 2026 Lucas Van De Weerd.
+
+Apache-2.0 does not replace the LFM Open License for the Liquid AI weights. See NOTICE.

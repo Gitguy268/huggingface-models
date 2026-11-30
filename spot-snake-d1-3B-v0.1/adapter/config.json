@@ -1,0 +1,8 @@
+{
+  "format": "spot-snake-custom-lora-v1",
+  "base_model": "LiquidAI/d1-3B",
+  "revision": "051bcc464b01b9f92942b364d9586b0ef5912432",
+  "module": "model.language_model.layers.-1.feed_forward",
+  "rank": 8,
+  "scale": 2.0
+}

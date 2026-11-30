@@ -1,0 +1,7 @@
+{
+  "source": "models/spot-snake-d1-3B-v0.1-failed-save",
+  "base_model": "LiquidAI/d1-3B",
+  "base_revision": "051bcc464b01b9f92942b364d9586b0ef5912432",
+  "retrained": false,
+  "eval_limit": 32
+}
