@@ -1,0 +1,144 @@
+{
+ "name": "minicpm-mermaid-heretic-trial65-gguf",
+ "type": "model",
+ "source": "https://huggingface.co/Lucasgitguy-co/minicpm-mermaid-heretic-trial65-gguf",
+ "revision": "600d0d1f4f8ef43da31f3df5c65cec2b7c9972db",
+ "license": "apache-2.0",
+ "files": [
+  {
+   "path": "CHANGELOG.md",
+   "size": 293,
+   "sha256": "b399b682573e0b01bdd0948549a838f475650cdc9f0633e6db30e2b05056a673",
+   "in": "git"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "in": "git"
+  },
+  {
+   "path": "NOTICE",
+   "size": 368,
+   "sha256": "35aa8bd0e850b11177649ac877b43ef7e7ff158b01a6d984a3c2d51faa2377a7",
+   "in": "git"
+  },
+  {
+   "path": "README.md",
+   "size": 4259,
+   "sha256": "ee926ebc71427c2332bdfc19de13a32a0bfc2b9216bd384defeb2649fd59c121",
+   "in": "git"
+  },
+  {
+   "path": "docs/FILE_STRUCTURE.md",
+   "size": 822,
+   "sha256": "4bf31f06cde60197798474475d2ac4f13cd2d9cbf063916dc5e72a83481bdd72",
+   "in": "git"
+  },
+  {
+   "path": "docs/MODEL_INDEX.md",
+   "size": 9887,
+   "sha256": "1bc40deb445513e42b2f940dbf71ccbb40e79364e02517325cd2535d86c9b6fe",
+   "in": "git"
+  },
+  {
+   "path": "docs/PROVENANCE.md",
+   "size": 1260,
+   "sha256": "b08eb7fddd9f7b8dc32cdc3b7fa0b123ef727db13d74d7db6aecd3983f4eafa1",
+   "in": "git"
+  },
+  {
+   "path": "docs/USAGE.md",
+   "size": 5170,
+   "sha256": "51ae8b4bfa20d78c097c4adaa192efca68617c978204610c7633edb5e4029316",
+   "in": "git"
+  },
+  {
+   "path": "docs/citation.bib",
+   "size": 390,
+   "sha256": "8cd9c9deb0621bb6f1dbdb6e11bc33e66115cbef1fc5c76453ba9927e7a46021",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.md",
+   "size": 3843,
+   "sha256": "8de246fcd57b4abbb909aba4890feb470f9c711c4d4cfa91261a6d041bdc26a0",
+   "in": "git"
+  },
+  {
+   "path": "docs/paper.pdf",
+   "size": 6346,
+   "sha256": "538383f69512d8eb007f1b28140515f7c8b9c7af6dbdbf66458fa4fa25ff4193",
+   "in": "git"
+  },
+  {
+   "path": "docs/source-manifest.json",
+   "size": 1021,
+   "sha256": "ee461d407742674929cffa1eab2b6d391939704056429046cccb95e5b5971dfd",
+   "in": "git"
+  },
+  {
+   "path": "gguf_bundle.py",
+   "size": 6661,
+   "sha256": "0e405ce3f184f77938617bb6bc5afaaa2647c3d7a6e4682483a22d5df6bef1b3",
+   "in": "git"
+  },
+  {
+   "path": "minicpm-mermaid-heretic-trial65-bundle.gguf",
+   "size": 1780767840,
+   "sha256": "47465350a66dbc2e686f301ec0bbe7a2edd59bd3f2725bffc6aa5a2489aada0c",
+   "in": "release",
+   "assets": [
+    {
+     "name": "minicpm-mermaid-heretic-trial65-bundle.gguf",
+     "size": 1780767840,
+     "sha256": "47465350a66dbc2e686f301ec0bbe7a2edd59bd3f2725bffc6aa5a2489aada0c"
+    }
+   ]
+  },
+  {
+   "path": "mmproj-model-f16.gguf",
+   "size": 1108763264,
+   "sha256": "26e9ee5f3ea36e8cbee62d40a5a6de7ad48009688dced8f4b169b941c3c5628d",
+   "in": "release",
+   "assets": [
+    {
+     "name": "mmproj-model-f16.gguf",
+     "size": 1108763264,
+     "sha256": "26e9ee5f3ea36e8cbee62d40a5a6de7ad48009688dced8f4b169b941c3c5628d"
+    }
+   ]
+  },
+  {
+   "path": "model-Q4_K_M.gguf",
+   "size": 672003776,
+   "sha256": "26246fda8cdbf702210479bf149e0f0080bfb710982eca41e5a0b4106fcd9b06",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model-Q4_K_M.gguf",
+     "size": 672003776,
+     "sha256": "26246fda8cdbf702210479bf149e0f0080bfb710982eca41e5a0b4106fcd9b06"
+    }
+   ]
+  },
+  {
+   "path": "model-f16.gguf",
+   "size": 2024372416,
+   "sha256": "04e91bf7233dc1e2682daa755d66b358bc8861d6afe001b31f7495c0bcf585a1",
+   "in": "release",
+   "assets": [
+    {
+     "name": "model-f16.gguf.part00",
+     "size": 1900000000,
+     "sha256": "e1e5406482587c2af9658a68fe9164b9746695d1351a1202cec171c16bbbf3b9"
+    },
+    {
+     "name": "model-f16.gguf.part01",
+     "size": 124372416,
+     "sha256": "ef1e98ff2d13f7c00a212152644833ec53bad941f70103ef538b5b3cb4446b70"
+    }
+   ]
+  }
+ ]
+}

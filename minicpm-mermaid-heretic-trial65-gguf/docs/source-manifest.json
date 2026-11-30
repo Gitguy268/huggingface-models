@@ -1,0 +1,22 @@
+{
+  "repo": "Lucasgitguy-co/minicpm-mermaid-heretic-trial65-gguf",
+  "reviewed_revision": "c487fa22912797d5cea03767806c2ee94b5c40d1",
+  "review_date": "2026-11-07",
+  "sources": [
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/minicpm-mermaid-heretic-trial65-gguf/blob/c487fa22912797d5cea03767806c2ee94b5c40d1/README.md",
+      "sha256": "c918d9266dd6751d4c0fb0cdc178b66061889b3e32f192afa007872de2fe2acf"
+    },
+    {
+      "path": "docs/PROVENANCE.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/minicpm-mermaid-heretic-trial65-gguf/blob/c487fa22912797d5cea03767806c2ee94b5c40d1/docs/PROVENANCE.md",
+      "sha256": "b08eb7fddd9f7b8dc32cdc3b7fa0b123ef727db13d74d7db6aecd3983f4eafa1"
+    },
+    {
+      "path": "docs/USAGE.md",
+      "url": "https://huggingface.co/Lucasgitguy-co/minicpm-mermaid-heretic-trial65-gguf/blob/c487fa22912797d5cea03767806c2ee94b5c40d1/docs/USAGE.md",
+      "sha256": "51ae8b4bfa20d78c097c4adaa192efca68617c978204610c7633edb5e4029316"
+    }
+  ]
+}
