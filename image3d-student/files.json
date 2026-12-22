@@ -2,7 +2,7 @@
  "name": "image3d-student",
  "type": "model",
  "source": "https://huggingface.co/Lucasgitguy-co/image3d-student",
- "revision": "118d0ca61d1422cbc7598ccee0c22d616e43e1a4",
+ "revision": "fd13b4fa306645a36f043f8d1bbbe6e149c40252",
  "license": "apache-2.0",
  "files": [
   {
@@ -31,14 +31,14 @@
   },
   {
    "path": "README.md",
-   "size": 10853,
-   "sha256": "3113d3c06607d9806e2924583e527337443bc727a33530bc4dbf624f3c06c7fb",
+   "size": 11680,
+   "sha256": "cf9ba37f8c5b3f8c8548507c981e095d4b2b7a4bd8163c926a4b552fb297843b",
    "in": "git"
   },
   {
    "path": "SHA256SUMS",
    "size": 5951,
-   "sha256": "ed05ec34e02bed56e7efd7455fac67caf2cbdf955ba3e10db4fab698e6533a37",
+   "sha256": "46e1a1c939ec143ff9bb0d72c1aea7011b372abd8cfd48cab2b192b1b85f7668",
    "in": "git"
   },
   {
@@ -51,6 +51,12 @@
    "path": "VERIFICATION.md",
    "size": 2595,
    "sha256": "3180b6089fea90fba33dd0e1981e0624bb1c21104aaa8fc5ed7a1cfa02cca983",
+   "in": "git"
+  },
+  {
+   "path": "calibration/README.md",
+   "size": 325,
+   "sha256": "9a1c80962edac59aa29db32c7da9385a4e703b82ae85bd977b72878509fe0dfd",
    "in": "git"
   },
   {
@@ -403,6 +409,12 @@
    "in": "git"
   },
   {
+   "path": "meta.yaml",
+   "size": 289,
+   "sha256": "805f336c774219bb749abf93b8809e3dcee87437951ad552cf87734b3f114b27",
+   "in": "git"
+  },
+  {
    "path": "pyproject.toml",
    "size": 840,
    "sha256": "bc8e9ef80c84c150f9768d0caa5c1d2302267ac98f8193549c73459ae0f8c2c8",
@@ -411,7 +423,7 @@
   {
    "path": "requirements-tested.txt",
    "size": 962,
-   "sha256": "ca8882c02bbaf27c4a1c1ee7c050ffa0fd2146466b9572ca25c008acdf11667a",
+   "sha256": "517bb49da724b1c30daabc6d1710c2e994a512b4303b7d54c6b078d7f5f25a32",
    "in": "git"
   },
   {
@@ -484,6 +496,12 @@
    "path": "tests/test_pipeline.py",
    "size": 5809,
    "sha256": "b9970d623f102e6a88908b425da846700af501b7e3fb976e70d00d8684ad6a1b",
+   "in": "git"
+  },
+  {
+   "path": "training/README.md",
+   "size": 292,
+   "sha256": "d4b998c52f2bed048e7c0e7d0efe52b99f7a2028895808b6afd5cae5c3674b46",
    "in": "git"
   }
  ]

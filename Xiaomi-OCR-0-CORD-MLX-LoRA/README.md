@@ -8,6 +8,7 @@ tags:
 - mlx
 - lora
 - receipt-extraction
+pipeline_tag: image-text-to-text
 ---
 
 <!-- model-research-publication -->
@@ -15,7 +16,6 @@ tags:
 
 **Collection:** [OCR and document extraction](https://huggingface.co/collections/Lucasgitguy-co/ocr-and-document-extraction-6aef2dccec54b8ce4d273468)
 <!-- /model-research-publication -->
-
 
 # Xiaomi OCR receipt extraction adapter
 
@@ -72,3 +72,19 @@ the quantized base representation. See evaluate.py for prompt and image usage.
 ## Licence
 
 The adapter is Apache-2.0 (see `LICENSE` and `NOTICE`). The base model Xiaomi-OCR-0 is Apache-2.0. The CORD v2 training data is CC BY 4.0, by NAVER CLOVA, and is not included.
+
+## Benchmark
+
+From the evaluation files already in this repo (`baseline.json`, `quantized-baseline.json`, `finetuned.json`), measured when the adapter was trained: 100 examples of the CORD v2 test split, resized and length-filtered, so not the official CORD benchmark. Leaf micro F1 compares every JSON path and value exactly (menu order counts).
+
+| Model | Valid JSON | Exact JSON match | Leaf micro F1 |
+|---|---:|---:|---:|
+| Xiaomi-OCR-0 | 66% | 0% | 0.040 |
+| Xiaomi-OCR-0, quantized | 67% | 0% | 0.002 |
+| Xiaomi-OCR-0 + this adapter | 59% | 9% | 0.294 |
+
+The adapter makes far more fields come out right, but slightly fewer answers parse as JSON. Collected into this card on 2026-12-08; nothing was rerun.
+
+## Calibration and training
+
+`calibration/README.md` explains which calibration applies to this repo. `training/` explains how the model was trained and how to fine-tune it. Tooling: [lvw-calibrate](https://github.com/Gitguy268/lvw-calibrate).

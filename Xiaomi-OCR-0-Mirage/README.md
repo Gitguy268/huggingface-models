@@ -94,3 +94,7 @@ calibration data (OCRBench, OmniDocBench, CORD v2 CC BY 4.0, DocVQA, TextVQA) ar
 
 How everything was made, step by step: `GUIDE.md`. Part of the [OCR and document extraction](https://huggingface.co/collections/Lucasgitguy-co/ocr-and-document-extraction-6aef2dccec54b8ce4d273468) collection.
 Related: the receipt LoRA [Xiaomi-OCR-0-CORD-MLX-LoRA](https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA).
+
+## Calibration and training
+
+`calibration/` holds the calibration set, held-out set, results and commands for the dynamic GGUF quants. `training/` explains how the model was trained and how to fine-tune it. Tooling: [lvw-calibrate](https://github.com/Gitguy268/lvw-calibrate).

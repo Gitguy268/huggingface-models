@@ -1,0 +1,7 @@
+{
+"Q3_K_M": {"plain": {"size_mib": 459.1, "ppl": 28.240946, "kld": 0.100931, "same_top_p": 80.87}, "dyn": {"size_mib": 440.7, "ppl": 28.348904, "kld": 0.066563, "same_top_p": 83.946, "file": "dyn/Xiaomi-OCR-0-Mirage-dyn-Q3_K_M.gguf"}, "keep": true}
+,
+"Q4_K_M": {"plain": {"size_mib": 522.0, "ppl": 28.735547, "kld": 0.028018, "same_top_p": 89.669}, "dyn": {"size_mib": 532.0, "ppl": 27.52106, "kld": 0.018508, "same_top_p": 91.422, "file": "dyn/Xiaomi-OCR-0-Mirage-dyn-Q4_K_M.gguf"}, "keep": true}
+,
+"Q5_K_M": {"plain": {"size_mib": 567.8, "ppl": 27.821051, "kld": 0.008964, "same_top_p": 93.909}, "dyn": {"size_mib": 654.8, "ppl": 27.416525, "kld": 0.003916, "same_top_p": 96.213, "file": "dyn/Xiaomi-OCR-0-Mirage-dyn-Q5_K_M.gguf"}, "keep": true}
+}

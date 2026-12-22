@@ -2,7 +2,7 @@
  "name": "Xiaomi-OCR-0-Mirage",
  "type": "model",
  "source": "https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-Mirage",
- "revision": "b8cca5412d8e1359cefe8e635898aeef05bec88a",
+ "revision": "bdc0e09ab97dd3d5790aea08c2b2dcf7ef537af9",
  "license": "apache-2.0",
  "files": [
   {
@@ -25,8 +25,44 @@
   },
   {
    "path": "README.md",
-   "size": 6604,
-   "sha256": "0e20b356370259fda2d4989d9f70d9c27ce5a44f20beb4473c081132a2995d3e",
+   "size": 6882,
+   "sha256": "727f745ceec68c5b94121da1a166bdc73f295482d8938fad84dd0a7d323ba34c",
+   "in": "git"
+  },
+  {
+   "path": "calibration/README.md",
+   "size": 839,
+   "sha256": "09e50ba244f7b31225bdf7f7bd6f035e0e33be4c6fd1387fe479fb077372f4b0",
+   "in": "git"
+  },
+  {
+   "path": "calibration/calibration.txt",
+   "size": 401590,
+   "sha256": "7a53f73fecf0b428a598c6a625ae279a9508e5ea080cb1f5088c9f9e8a9725e5",
+   "in": "git"
+  },
+  {
+   "path": "calibration/commands.sh",
+   "size": 562,
+   "sha256": "df590d7f1684bf28bda9d03dd2606055ee09daf4558b7dea35956d4f128a904d",
+   "in": "git"
+  },
+  {
+   "path": "calibration/heldout.txt",
+   "size": 120661,
+   "sha256": "c9e273cd1c7fcece11b40f4ed895e52032987cb47554a336632e88fc7c8628b4",
+   "in": "git"
+  },
+  {
+   "path": "calibration/manifest.json",
+   "size": 512,
+   "sha256": "b98bd55cbfd2eaf24ec1fcd59844974c20b42576b161cd91de5a1f2188526090",
+   "in": "git"
+  },
+  {
+   "path": "calibration/results.json",
+   "size": 750,
+   "sha256": "db51802f1f002e46f0cf7d9a5c1082976597bfbe45ff1096c88abbf8edeb2409",
    "in": "git"
   },
   {
@@ -68,8 +104,8 @@
   },
   {
    "path": "requirements.txt",
-   "size": 829,
-   "sha256": "9360a9d45a4a25dd0b70c6068a7a153c95faf374b44b7d03e06d1e943fcb46fe",
+   "size": 827,
+   "sha256": "bb1c868c798e830a0fde9e2bc682cad53eab3ca79517159bb0bf2486c3de3e79",
    "in": "git"
   },
   {
@@ -82,6 +118,24 @@
    "path": "tokenizer_config.json",
    "size": 1165,
    "sha256": "792fa3f0cb88b111e54ef3134c873531008c4df471d108da17903426e308aa7b",
+   "in": "git"
+  },
+  {
+   "path": "training/README.md",
+   "size": 646,
+   "sha256": "812bcf5a2571bf4681356ec3b62d982920a2a0d62a6453a9b26cdbd95aa2725d",
+   "in": "git"
+  },
+  {
+   "path": "training/lora_mlx.sh",
+   "size": 729,
+   "sha256": "e5f0c46e3b7b8dbb6d2bb421e1a10613d5dfa3c84838909eef8baa43c5c09428",
+   "in": "git"
+  },
+  {
+   "path": "training/lora_peft.py",
+   "size": 2534,
+   "sha256": "069ef5035d49738c31f899f2ae58a50d8665533343d2ae956c2e87c3f2205183",
    "in": "git"
   }
  ]
