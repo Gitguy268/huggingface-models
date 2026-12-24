@@ -1,0 +1,24 @@
+{
+  "seed": 0,
+  "own_sources": [
+    "train.jsonl"
+  ],
+  "own_share": 0.5,
+  "general_source": {
+    "dataset": "HuggingFaceFW/fineweb-edu",
+    "config": "sample-10BT",
+    "split": "train",
+    "offset": 0,
+    "license": "ODC-By 1.0"
+  },
+  "files": {
+    "calibration.txt": {
+      "chars": 322380,
+      "sha256": "cf02513ccda2144bcfc2e2b228f38a12b23bcc9962c554eb42e351ebde7396d7"
+    },
+    "heldout.txt": {
+      "chars": 101208,
+      "sha256": "d25f660668b03844ff9dbb4efa1f6046f0c340ee024dadba260a16c516c2b52f"
+    }
+  }
+}

@@ -165,3 +165,14 @@ python -m modal run scripts/modal_train.py --budget-usd 2.75 --local-rows N   # 
 - [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) (see the licence note above).
 - [tihanyin/CyberMetric](https://huggingface.co/datasets/tihanyin/CyberMetric) and [allenai/ai2_arc](https://huggingface.co/datasets/allenai/ai2_arc) for evaluation only.
 - [MLX / mlx-lm](https://github.com/ml-explore/mlx-lm), [llama.cpp](https://github.com/ggml-org/llama.cpp), [wllama](https://github.com/ngxson/wllama).
+
+## Calibration and training
+
+`calibration/` holds the calibration set, held-out set, results and commands for the dynamic GGUF quants. `training/` explains how the model was trained and how to fine-tune it. Tooling: [lvw-calibrate](https://github.com/Gitguy268/lvw-calibrate).
+
+## Other formats
+
+- [K2-Horizon-4x0.9B-MoE-Cyber-GGUF](https://huggingface.co/Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-Cyber-GGUF)
+- [K2-Horizon-4x0.9B-MoE-Cyber-MLX-4bit](https://huggingface.co/Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-Cyber-MLX-4bit)
+- [K2-Horizon-4x0.9B-MoE-Cyber-MLX-8bit](https://huggingface.co/Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-Cyber-MLX-8bit)
+- [K2-Horizon-4x0.9B-MoE-Cyber-OpenVINO](https://huggingface.co/Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-Cyber-OpenVINO)

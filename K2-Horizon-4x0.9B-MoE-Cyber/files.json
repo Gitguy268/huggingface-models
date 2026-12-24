@@ -2,13 +2,13 @@
  "name": "K2-Horizon-4x0.9B-MoE-Cyber",
  "type": "model",
  "source": "https://huggingface.co/Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-Cyber",
- "revision": "73c3cd664d80eda8f66b7b2d5e6f3a8f788a3624",
+ "revision": "ead9e086948a2f399af1bef84de904b9089d2ed2",
  "license": "apache-2.0",
  "files": [
   {
    "path": "README.md",
-   "size": 11063,
-   "sha256": "cd46f378e44f1a665c253f3bf4147e6391aab1015871f827d28a72d81708221a",
+   "size": 11820,
+   "sha256": "d014805bd0c68f80dfac6be8c0db8d006c26ff92988a0676f2403dd7c9f18422",
    "in": "git"
   },
   {
@@ -122,7 +122,7 @@
   {
    "path": "build/requirements.txt",
    "size": 222,
-   "sha256": "a2f71a496db1a607abfed9a25cde7c812f12e9f8f21f43e4c277e2974e226cd3",
+   "sha256": "d670b2eb72e901a5e9815d1332bd88f663811852972cac12423d9ddf0935f7f5",
    "in": "git"
   },
   {
@@ -183,6 +183,42 @@
    "path": "build/write_cards.py",
    "size": 20985,
    "sha256": "99e30e114c06474666465bddfdbd33a1ca29542bf4fb1b70be4bc30f069eb2dc",
+   "in": "git"
+  },
+  {
+   "path": "calibration/README.md",
+   "size": 860,
+   "sha256": "763e9ac90f67feb1c3e0beee714430408e9417d72b19a8512ab35be45706bac8",
+   "in": "git"
+  },
+  {
+   "path": "calibration/calibration.txt",
+   "size": 324315,
+   "sha256": "cf02513ccda2144bcfc2e2b228f38a12b23bcc9962c554eb42e351ebde7396d7",
+   "in": "git"
+  },
+  {
+   "path": "calibration/commands.sh",
+   "size": 899,
+   "sha256": "1e05751f3ec8e8d9e41c3e5546afcbf195c8d826b9ab24654ce1e0bd37f70b97",
+   "in": "git"
+  },
+  {
+   "path": "calibration/heldout.txt",
+   "size": 101522,
+   "sha256": "d25f660668b03844ff9dbb4efa1f6046f0c340ee024dadba260a16c516c2b52f",
+   "in": "git"
+  },
+  {
+   "path": "calibration/manifest.json",
+   "size": 533,
+   "sha256": "789a28015044135805d6961336598e00a9080c0fc856944823018f1d1258c7b5",
+   "in": "git"
+  },
+  {
+   "path": "calibration/results.json",
+   "size": 773,
+   "sha256": "1c552530d2936f67acdc2205128167ef3c695e8ea0d5e8ec6045bde55df499ef",
    "in": "git"
   },
   {
@@ -310,6 +346,24 @@
    "path": "tokenizer_config.json",
    "size": 49028,
    "sha256": "0465b8c8c981ba6a2562ab096393551d2cc7cf57228e97ed181142a55b048b4b",
+   "in": "git"
+  },
+  {
+   "path": "training/README.md",
+   "size": 698,
+   "sha256": "e526f9524e0f7e5212b80722d5e54840ff351e7bc755e3d852fca2d845bc6435",
+   "in": "git"
+  },
+  {
+   "path": "training/lora_mlx.sh",
+   "size": 729,
+   "sha256": "e5f0c46e3b7b8dbb6d2bb421e1a10613d5dfa3c84838909eef8baa43c5c09428",
+   "in": "git"
+  },
+  {
+   "path": "training/lora_peft.py",
+   "size": 2534,
+   "sha256": "069ef5035d49738c31f899f2ae58a50d8665533343d2ae956c2e87c3f2205183",
    "in": "git"
   }
  ]

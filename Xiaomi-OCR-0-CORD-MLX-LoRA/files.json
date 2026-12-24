@@ -2,7 +2,7 @@
  "name": "Xiaomi-OCR-0-CORD-MLX-LoRA",
  "type": "model",
  "source": "https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-CORD-MLX-LoRA",
- "revision": "ff9766b2bae3c8c89fde5a11a1b801a7ccb5c15d",
+ "revision": "9fb1fe63456c26abe1545dc058bb5cad513f00bc",
  "license": "apache-2.0",
  "files": [
   {
@@ -19,8 +19,8 @@
   },
   {
    "path": "README.md",
-   "size": 3368,
-   "sha256": "d8b084ce8e7cca1c8573ecb3f5a1197ab1388957e1420aae8e940f7c43ff64fd",
+   "size": 4359,
+   "sha256": "7b6de84afcc51deec6821924161672277932fe070f33ac0f14797dd812783e8e",
    "in": "git"
   },
   {
@@ -39,6 +39,12 @@
    "path": "baseline.json",
    "size": 367,
    "sha256": "774caf3c604dafa89a2ee84d87501fd3abba9a6555d23353b2e5e44592ea2fcb",
+   "in": "git"
+  },
+  {
+   "path": "calibration/README.md",
+   "size": 325,
+   "sha256": "9a1c80962edac59aa29db32c7da9385a4e703b82ae85bd977b72878509fe0dfd",
    "in": "git"
   },
   {
@@ -84,6 +90,12 @@
    "in": "git"
   },
   {
+   "path": "meta.yaml",
+   "size": 271,
+   "sha256": "dbd75b718c1882e52f5a7b38816082b66c53bd8b7b21194421bdfe7fdd9607c7",
+   "in": "git"
+  },
+  {
    "path": "preparation.json",
    "size": 234,
    "sha256": "592c37642fbdf4284f104e9821bdf74465197b43633de125c83b3e72df394dc6",
@@ -104,7 +116,7 @@
   {
    "path": "requirements-lock.txt",
    "size": 1357,
-   "sha256": "acb5f5b03b807deb5387be97da25195d96bf3e7c6887cb1c05710b7b6376d311",
+   "sha256": "edfa9d68abddc30142fb8f50cc0365e346ea6a7d96fa54d6af81e25b209a3b0e",
    "in": "git"
   },
   {
@@ -117,6 +129,12 @@
    "path": "train.json",
    "size": 522,
    "sha256": "6cf1416dd30a3f36d76102d692e90b042b1ae5e36543ebc6b984e8c3f16d8479",
+   "in": "git"
+  },
+  {
+   "path": "training/README.md",
+   "size": 261,
+   "sha256": "8f08a603ec9a0dfa5e2cabbbd6f8282fe31d979fbce20cc0d47b464ea0f1bd10",
    "in": "git"
   },
   {

@@ -1,0 +1,6 @@
+# Root metadata. The Hugging Face Hub counts downloads through a root config.json,
+# config.yaml, hyperparams.yaml, params.json or meta.yaml; this repo had none.
+name: image3d-student
+library: none
+license: apache-2.0
+folders: [calibration, docs, examples, licenses, src, tests, training]

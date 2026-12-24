@@ -1,0 +1,7 @@
+{
+"Q3_K_M": {"plain": {"size_mib": 1423.7, "ppl": 8.479324, "kld": 0.220115, "same_top_p": 78.468}, "dyn": {"size_mib": 1528.9, "ppl": 7.485367, "kld": 0.092598, "same_top_p": 85.686, "file": "dyn/K2-Horizon-4x0.9B-MoE-Cyber-dyn-Q3_K_M.gguf"}, "keep": true}
+,
+"Q4_K_M": {"plain": {"size_mib": 1780.3, "ppl": 7.423737, "kld": 0.092269, "same_top_p": 85.38}, "dyn": {"size_mib": 1911.6, "ppl": 6.995524, "kld": 0.020934, "same_top_p": 92.819, "file": "dyn/K2-Horizon-4x0.9B-MoE-Cyber-dyn-Q4_K_M.gguf"}, "keep": true}
+,
+"Q5_K_M": {"plain": {"size_mib": 2079.5, "ppl": 7.050254, "kld": 0.02481, "same_top_p": 92.157}, "dyn": {"size_mib": 2329.1, "ppl": 6.98472, "kld": 0.005924, "same_top_p": 96.605, "file": "dyn/K2-Horizon-4x0.9B-MoE-Cyber-dyn-Q5_K_M.gguf"}, "keep": true}
+}
